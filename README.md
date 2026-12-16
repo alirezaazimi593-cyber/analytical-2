@@ -6,6 +6,8 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 
 ## One-bolt status
 
+[Stage 29 — Optimal edge distance and opening](docs/29_EDGE_LOCATION_AND_CONTACT.md) gives a finite transverse exclusion for an explicit spring range, the sharp large-width optimal stress deficit, uniqueness of the oriented critical mode at each optimum for sufficiently wide unequal plates in that range, and a bounded strip containing possible contact away from the supports. A separate fixed-site result includes hard normal and shear ties. The precise general optimum coordinates and contact boundary remain unresolved.
+
 [Stage 28 — Interacting edge fields](docs/28_EDGE_INTERACTION.md) proves a finite-width stress bound, non-algebraicity in width alone for a fixed positive spring family, a uniform exponential limit including hard connectors, and a sufficient strip-opening test for unequal thicknesses. The full finite-width contact boundary and general maximizing coordinates remain open.
 
 [Stage 27 — Critical fields and limits of algebraic closure](docs/27_GENERAL_PROJECTION_AND_WIDTH.md) gives a projection test at any spectral index, error bounds for gap recovery, an elementary upper trial and a wide-plate limit uniform in site and stiffness. It proves that the general optimum stress cannot be a finite piecewise algebraic function of the inputs, even for strictly positive normal and axial stiffness. This does not exclude transcendental special functions.
@@ -44,6 +46,7 @@ The strongest current placement bounds are in [Stage 23](docs/23_ONE_BOLT_COMMON
 - [Stage 22 — Common-mode compliance and optimal placement](docs/22_COMMON_MODE_PLACEMENT.md): closed shear elimination for both contact signs, an inverse placement law and sharper strong-stiffness bounds of 191 < x < 392 mm, |y| < 66 mm and 0.523 < optimal stress < 0.590 MPa.
 - [Stage 23 — One bolt at the common stress](docs/23_ONE_BOLT_COMMON_POLE.md): common-stress shear threshold, finite-face stiffness paths, critical-ray count and sharper placement exclusions.
 - [Stage 24 — One-bolt series](docs/24_ONE_BOLT_SERIES.md): root-free stress series, coordinate selection, all tied locations and contact-field reconstruction.
+- [Stage 29 — Edge location and contact](docs/29_EDGE_LOCATION_AND_CONTACT.md) and [dimensionless calculator](verification/location29.py).
 - [Stage 28 — Edge interaction and opening](docs/28_EDGE_INTERACTION.md) and [width checks](verification/edge28.py).
 - [Stage 27 — General projection and width theorem](docs/27_GENERAL_PROJECTION_AND_WIDTH.md) and [projection checks](verification/projection27.py).
 - [Stage 26 — General common-field elimination](docs/26_GENERAL_ONE_BOLT.md) and [rational modal checks](verification/general26.py).
@@ -73,6 +76,6 @@ The strongest current placement bounds are in [Stage 23](docs/23_ONE_BOLT_COMMON
 - [Cell transfer checks](verification/cell_transfer_checks.py): executed symbolic and numerical identities for the radial cell and explicit dual bound.
 - [Singular and site checks](verification/singular_site_checks.py): symbolic configurational integral and rational nineteen-harmonic expansion / Bernstein tests (requires SymPy).
 
-These are research notes reconstructed from the two preceding chat stages, not verbatim UI transcripts or independently peer-reviewed theorems. Equations and numerical tables are retained; interactive figures are represented by their underlying formulas. Stages 3–28 extend the original notes; their final sections distinguish closed formulas, exact convergent solutions and remaining open classifications.
+These are research notes reconstructed from the two preceding chat stages, not verbatim UI transcripts or independently peer-reviewed theorems. Equations and numerical tables are retained; interactive figures are represented by their underlying formulas. Stages 3–29 extend the original notes; their final sections distinguish closed formulas, exact convergent solutions and remaining open classifications.
 
 Related earlier project: [analytical-1](https://github.com/alirezaazimi593-cyber/analytical-1). The partially overlapping periodic model in that repository is distinct from this finite, fully overlapping model.
