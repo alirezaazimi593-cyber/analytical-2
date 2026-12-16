@@ -15,6 +15,7 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 - [Stage 7 — Local hard-pin structure and site exclusion](docs/07_LOCAL_CONTACT_AND_HARD_SITE.md): exact local operator split, finite-force/isolated-zero equivalence, logarithmic gap, ordinary pressure non-atomicity, moving-critical force law, and elementary hard-site exclusion.
 - [Stage 8 — Radial singularity restrictions and improved hard-site bounds](docs/08_RADIAL_CONTACT_AND_SITE_BOUNDS.md): exact circular-mean transform, slow-growth exclusion, strict comparison of alternative hard sites and five-harmonic quartic design bounds.
 - [Stage 9 — Infinite hard reactions and singular site sensitivity](docs/09_SINGULAR_CONTACT_AND_SITE_SENSITIVITY.md): exact site derivative, global existence of infinite-force sites, homogeneous 3/2 slit classification, local cell saturation and nineteen-harmonic hard bounds.
+- [Stage 10 — Global slit transfer and optimal-site saturation](docs/10_GLOBAL_SLIT_TRANSFER_AND_SELECTION.md): exact radial cell optimizer, explicit unrestricted bounds, completed cell, two-sided transfer under strong annular slit convergence, and exact optimized inverse-stiffness selection.
 - [Verification and scope](verification/README.md): reference numerical checks and limitations.
 - [Original reproduction script](verification/reference.py): independent floating-point calculation (NumPy/SciPy).
 - [Advanced checks](verification/advanced.py): contact-free bound, hard bilateral roots, explicit upper trials and one-contact-point relaxations.
@@ -22,8 +23,9 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 - [Finite phase checks](verification/finite_phase_checks.py): bilateral hard coefficients, truncation-controlled contact witness and algebraic identities.
 - [Local contact checks](verification/local_contact_checks.py): circular mean identity, admissible three-harmonic upper trial, reference central Green sign and site exclusion.
 - [Radial and site checks](verification/radial_and_site_checks.py): radial integral, five-harmonic expansion, quartic and Bernstein sign diagnostics.
+- [Cell transfer checks](verification/cell_transfer_checks.py): executed symbolic and numerical identities for the radial cell and explicit dual bound.
 - [Singular and site checks](verification/singular_site_checks.py): symbolic configurational integral and rational nineteen-harmonic expansion / Bernstein tests (requires SymPy).
 
-These are research notes reconstructed from the two preceding chat stages, not verbatim UI transcripts or independently peer-reviewed theorems. Equations and numerical tables are retained; interactive figures are represented by their underlying formulas. Stages 3–9 extend the original notes; their final sections distinguish closed formulas, exact convergent solutions and remaining open classifications.
+These are research notes reconstructed from the two preceding chat stages, not verbatim UI transcripts or independently peer-reviewed theorems. Equations and numerical tables are retained; interactive figures are represented by their underlying formulas. Stages 3–10 extend the original notes; their final sections distinguish closed formulas, exact convergent solutions and remaining open classifications.
 
 Related earlier project: [analytical-1](https://github.com/alirezaazimi593-cyber/analytical-1). The partially overlapping periodic model in that repository is distinct from this finite, fully overlapping model.
