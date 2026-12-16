@@ -1,0 +1,34 @@
+# Verification and scope
+
+## Reproduction
+
+Run `OPENBLAS_NUM_THREADS=1 python verification/reference.py` with Python, NumPy and SciPy. The method solves the free transcendental equation using Brent's method and then the bilateral scalar secular equation using the exact transverse Green solution in an edge-anchored exponential basis. It uses the first 1000 and 4000 longitudinal harmonics. It does not use finite elements.
+
+## Executed check
+
+An equivalent script (same numerical expressions, with the main block unwrapped) was executed during the import on 2026-12-16. It produced the following values; the deposited script adds input checks and assertions. Both sets of values agree to less than 3.1e-11 MPa at the displayed points.
+
+| k (N/mm) | site (mm) | M=1000 | M=4000 |
+|---:|---|---:|---:|
+| 0.0001 | (500,70) | 0.1650375494740804 | 0.1650375494740773 |
+| 0.0001 | (500,0) | 0.1650356592502646 | 0.1650356592502615 |
+| 0.0001 | (250,70) | 0.1649694290704948 | 0.1649694290704932 |
+| 0.001 | (500,70) | 0.1662614214696420 | 0.1662614214693268 |
+| 0.001 | (500,0) | 0.1662430046011617 | 0.1662430046008507 |
+| 0.001 | (250,70) | 0.1655814200345631 | 0.1655814200344055 |
+| 0.005 | (500,70) | 0.1716506009192623 | 0.1716506009115023 |
+| 0.005 | (500,0) | 0.1715691542944355 | 0.1715691542867549 |
+| 0.005 | (250,70) | 0.1682774562777276 | 0.1682774562738441 |
+| 0.01 | (500,70) | 0.1782714958535392 | 0.1782714958230964 |
+| 0.01 | (500,0) | 0.1781345075102523 | 0.1781345074800091 |
+| 0.01 | (250,70) | 0.1715929714138222 | 0.1715929713985678 |
+
+Free root 0.9551212297233042; free critical stress 0.16490130757743543 MPa; J1 0.7323254143764154. These confirm the reference numbers in the two chats at the stated rounding.
+
+## Limitations
+
+- Floating-point convergence comparison is not a certified truncation bound or a proof of correctness of every continuum claim.
+- No numerical whole-domain gap test was performed for these roots. They are bilateral results and lower bounds to the unilateral minimum. The small-stiffness analytic contact theorem supplies existence of a valid interval, not a certified endpoint.
+- The example code is restricted to real nondegenerate transverse roots. The general matrix exponential formula in Stage 2 covers other roots, but its implementation and verification are not supplied here.
+- No FE, experiments, physical screw calibration, active-contact numerical solve or independent peer review.
+- The original chat's interactive diagrams are not executable in GitHub Markdown. Their formulas and numerical data are retained in the technical notes. No claim of verbatim transcript.
