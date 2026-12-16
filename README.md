@@ -17,9 +17,11 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 - [Stage 9 — Infinite hard reactions and singular site sensitivity](docs/09_SINGULAR_CONTACT_AND_SITE_SENSITIVITY.md): exact site derivative, global existence of infinite-force sites, homogeneous 3/2 slit classification, local cell saturation and nineteen-harmonic hard bounds.
 - [Stage 10 — Global slit transfer and optimal-site saturation](docs/10_GLOBAL_SLIT_TRANSFER_AND_SELECTION.md): exact radial cell optimizer, explicit unrestricted bounds, completed cell, two-sided transfer under strong annular slit convergence, and exact optimized inverse-stiffness selection.
 - [Stage 11 — Exact unrestricted slit cell and contact-release length](docs/11_EXACT_SLIT_CELL_AND_RELEASE.md): elementary nonradial solution, exact universal coefficient, global variational certificate, finite-disk error, conditional strong field and contact convergence, and explicit stress/location/release laws.
+- [Stage 12 — Direct global normal–shear placement](docs/12_DIRECT_ONE_CONNECTOR_OPTIMUM.md): exact coupled target comparison, uniform contact certificate, closed Green derivative bounds and strict global location proof. For the reference geometry, every 0 < kn <= .001 N/mm and 0 <= ksx <= 4000 kn has precisely the two alternative optimal sites (500,+/-70) mm, with interval-checked inequalities. Strict weak-stiffness corner and balancing selection also developed.
 - [Verification and scope](verification/README.md): reference numerical checks and limitations.
 - [Original reproduction script](verification/reference.py): independent floating-point calculation (NumPy/SciPy).
 - [Advanced checks](verification/advanced.py): contact-free bound, hard bilateral roots, explicit upper trials and one-contact-point relaxations.
+- [One-connector optimum interval certificate](verification/one_connector_optimum_interval.py): standalone executed mpmath interval verification of the finite normal–shear reference wedge and optimal stress bracket.
 - [Placement checks](verification/placement_checks.py): executed closed-form matrix and optimizer checks for the joint near-equality regime.
 - [Finite phase checks](verification/finite_phase_checks.py): bilateral hard coefficients, truncation-controlled contact witness and algebraic identities.
 - [Local contact checks](verification/local_contact_checks.py): circular mean identity, admissible three-harmonic upper trial, reference central Green sign and site exclusion.
@@ -28,6 +30,6 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 - [Cell transfer checks](verification/cell_transfer_checks.py): executed symbolic and numerical identities for the radial cell and explicit dual bound.
 - [Singular and site checks](verification/singular_site_checks.py): symbolic configurational integral and rational nineteen-harmonic expansion / Bernstein tests (requires SymPy).
 
-These are research notes reconstructed from the two preceding chat stages, not verbatim UI transcripts or independently peer-reviewed theorems. Equations and numerical tables are retained; interactive figures are represented by their underlying formulas. Stages 3–11 extend the original notes; their final sections distinguish closed formulas, exact convergent solutions and remaining open classifications.
+These are research notes reconstructed from the two preceding chat stages, not verbatim UI transcripts or independently peer-reviewed theorems. Equations and numerical tables are retained; interactive figures are represented by their underlying formulas. Stages 3–12 extend the original notes; their final sections distinguish closed formulas, exact convergent solutions and remaining open classifications.
 
 Related earlier project: [analytical-1](https://github.com/alirezaazimi593-cyber/analytical-1). The partially overlapping periodic model in that repository is distinct from this finite, fully overlapping model.

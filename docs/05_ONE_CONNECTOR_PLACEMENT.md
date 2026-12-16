@@ -245,3 +245,6 @@ Closed-form results: dimensionless invariants, finite-stiffness two-carrier uppe
 
 
 **Stage 6 update:** [Finite phase criteria and hard saturation](06_FINITE_PHASE_AND_SATURATION.md) gives the exact coupled gap reduction below the common ceiling, target inverse shear and inactive-contact criteria, a local finite-stiffness midpoint curvature threshold, and a sharp conditional hard-saturation law. It does not yet establish a universal finite elementary global optimizer or hard contact-force regularity.
+
+
+**Stage 12 update:** [Direct global normal–shear placement](12_DIRECT_ONE_CONNECTOR_OPTIMUM.md) proves exact finite-stiffness coordinates in a nonempty reference region, with both normal and axial shear work retained for competitors. The sufficient interval-certified wedge is 0<kn<=.001 N/mm and 0<=ksx<=4000 kn, with only (500,+/-70) mm maximizing. It also proves exact finite-small persistence of the strict weak phases and resolves hinge/roller selection by elementary membrane compliance comparisons. The general finite/hard active-contact optimizer is still open; the new certificate is not the entire phase diagram.
