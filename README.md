@@ -27,6 +27,8 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 - [Stage 19 — Joint Bernstein and coupled above-ceiling placement](docs/19_JOINT_BERNSTEIN_PLACEMENT.md): strict first-jump interval 18.75<x<43.25 mm and 20.14<B_min<20.21, exact two-amplitude pinned-gap trial above the normal ceiling, central exclusion 437<=x<=570 in the large-stiffness regime, and an a posteriori membrane derivative bound.
 - [Stage 20 — Analytic stationary sites and hard placement](docs/20_STATIONARY_AND_HARD_PLACEMENT.md): analytic finite stationary-root reduction, compliance curvature and full-contact site derivatives, signed capacity above the common ceiling, 21<x_jump<39.75 mm and 20.1686<B_min<20.208, .523 MPa hard-regime witness and wider two-coordinate exclusions.
 - [Stage 21 — Strict reflection selection and adaptive gap placement](docs/21_STRICT_REFLECTION_PLACEMENT.md): strict shear improvement above the common ceiling, rational full-interval membrane reflection inequality, complete elimination of the roller-side branch, and new global hard-regime localization 180<x<395 mm, |y|<69 mm (230<x<325 for |y|>=60).
+- [Stage 22 — Common-mode compliance and optimal placement](docs/22_COMMON_MODE_PLACEMENT.md): closed shear elimination for both contact signs, an inverse placement law and sharper strong-stiffness bounds of 191 < x < 392 mm, |y| < 66 mm and 0.523 < optimal stress < 0.590 MPa.
+- [Stage 22 interval certificates](verification/placement22.py) and [rational cone checks](verification/cone22.py).
 - [Verification and scope](verification/README.md): reference numerical checks and limitations.
 - [Original reproduction script](verification/reference.py): independent floating-point calculation (NumPy/SciPy).
 - [Advanced checks](verification/advanced.py): contact-free bound, hard bilateral roots, explicit upper trials and one-contact-point relaxations.
@@ -50,6 +52,6 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 - [Cell transfer checks](verification/cell_transfer_checks.py): executed symbolic and numerical identities for the radial cell and explicit dual bound.
 - [Singular and site checks](verification/singular_site_checks.py): symbolic configurational integral and rational nineteen-harmonic expansion / Bernstein tests (requires SymPy).
 
-These are research notes reconstructed from the two preceding chat stages, not verbatim UI transcripts or independently peer-reviewed theorems. Equations and numerical tables are retained; interactive figures are represented by their underlying formulas. Stages 3–21 extend the original notes; their final sections distinguish closed formulas, exact convergent solutions and remaining open classifications.
+These are research notes reconstructed from the two preceding chat stages, not verbatim UI transcripts or independently peer-reviewed theorems. Equations and numerical tables are retained; interactive figures are represented by their underlying formulas. Stages 3–22 extend the original notes; their final sections distinguish closed formulas, exact convergent solutions and remaining open classifications.
 
 Related earlier project: [analytical-1](https://github.com/alirezaazimi593-cyber/analytical-1). The partially overlapping periodic model in that repository is distinct from this finite, fully overlapping model.
