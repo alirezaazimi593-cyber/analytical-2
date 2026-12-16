@@ -23,9 +23,11 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 - [Stage 15 — Discontinuous global transition](docs/15_WEAK_TRANSITION_JUMP.md): exact transverse reduction for bounded weak ratios, uniform second-order global price/location law, reference discontinuous first departure theorem with interval checks, safe membrane resultant bound, and stronger large-stiffness witness above .49070 MPa.
 - [Stage 16 — Hinge-side jump and eventual corner](docs/16_JUMP_LOCATION_AND_CORNER.md): stronger analytical membrane residual bound, nonsingular Fourier phase objective, global interval exclusion to 5<=x<215 mm, jump exceeding 285 mm, bracket 19.4<B_min<22.773, monotone leading phase envelope and exact finite-small hinge corner for fixed delta>=100000.
 - [Stage 17 — Interior first jump and ceiling crossing](docs/17_INTERIOR_JUMP_AND_CEILING.md): exact complementary Airy stress certificates, coupled membrane lower bound, first-jump localization 8<x<110 mm and 19.4<B_min<20.30, strict attainable stress above .500 MPa in the large-normal/shear regime, and exclusion of the full 467<=x<=533 strip.
+- [Stage 18 — Cellwise membrane and above-ceiling placement](docs/18_CELLWISE_AND_ABOVE_CEILING.md): exact two-component primal membrane cell bounds, first-jump localization 13<x<70 mm, .503 MPa coupled stress witness and two-harmonic transverse-dependent central exclusion (all-y strip 454<=x<=546).
 - [Verification and scope](verification/README.md): reference numerical checks and limitations.
 - [Original reproduction script](verification/reference.py): independent floating-point calculation (NumPy/SciPy).
 - [Advanced checks](verification/advanced.py): contact-free bound, hard bilateral roots, explicit upper trials and one-contact-point relaxations.
+- [Cellwise and above-ceiling checks](verification/cellwise_placement.py): exact rational membrane cell work and interval Green/above-ceiling trial comparisons.
 - [Interior jump and ceiling certificates](verification/interior_jump_and_ceiling.py): rational Airy energies and interval checks of the new location, .500 MPa witness and central-strip exclusion.
 - [Jump location certificates](verification/jump_location_certificates.py): executed equivalent 55-digit interval checks of the new location, reflection and corner sufficient bounds.
 - [Weak transition jump checks](verification/weak_transition_jump.py): 1024-mode interval comparisons of midpoint and corner transition coefficients and stronger coupled stress witness.
@@ -40,6 +42,6 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 - [Cell transfer checks](verification/cell_transfer_checks.py): executed symbolic and numerical identities for the radial cell and explicit dual bound.
 - [Singular and site checks](verification/singular_site_checks.py): symbolic configurational integral and rational nineteen-harmonic expansion / Bernstein tests (requires SymPy).
 
-These are research notes reconstructed from the two preceding chat stages, not verbatim UI transcripts or independently peer-reviewed theorems. Equations and numerical tables are retained; interactive figures are represented by their underlying formulas. Stages 3–17 extend the original notes; their final sections distinguish closed formulas, exact convergent solutions and remaining open classifications.
+These are research notes reconstructed from the two preceding chat stages, not verbatim UI transcripts or independently peer-reviewed theorems. Equations and numerical tables are retained; interactive figures are represented by their underlying formulas. Stages 3–18 extend the original notes; their final sections distinguish closed formulas, exact convergent solutions and remaining open classifications.
 
 Related earlier project: [analytical-1](https://github.com/alirezaazimi593-cyber/analytical-1). The partially overlapping periodic model in that repository is distinct from this finite, fully overlapping model.
