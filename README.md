@@ -10,10 +10,12 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 - [Stage 2 — One connector](docs/02_ONE_CONNECTOR.md): exact Green representation, scalar secular equation, weak-stiffness optimal placement, hard ceiling, full contact reduction and simple shear extension.
 - [Stage 3 — All stiffnesses, contact and design recovery](docs/03_ALL_STIFFNESS_CONTACT.md): strict monotonicity, explicit contact-free bound, exact algebraic contact projection, hard ceilings and convergent global site recovery.
 - [Stage 4 — Normal and shear](docs/04_ONE_CONNECTOR_SHEAR.md): exact membrane condensation, midpoint theorem and weak-stiffness location phase boundary.
+- [Stage 5 — General one-connector placement](docs/05_ONE_CONNECTOR_PLACEMENT.md): exact equal-thickness sector split, joint thickness/stiffness phase law, quadratic contrast law and two-sided global site recovery, including hard normal pins.
 - [Verification and scope](verification/README.md): reference numerical checks and limitations.
 - [Original reproduction script](verification/reference.py): independent floating-point calculation (NumPy/SciPy).
 - [Advanced checks](verification/advanced.py): contact-free bound, hard bilateral roots, explicit upper trials and one-contact-point relaxations.
+- [Placement checks](verification/placement_checks.py): executed closed-form matrix and optimizer checks for the joint near-equality regime.
 
-These are research notes reconstructed from the two preceding chat stages, not verbatim UI transcripts or independently peer-reviewed theorems. Equations and numerical tables are retained; interactive figures are represented by their underlying formulas. Stages 3–4 extend the original notes; their final sections distinguish closed formulas, exact convergent solutions and remaining open classifications.
+These are research notes reconstructed from the two preceding chat stages, not verbatim UI transcripts or independently peer-reviewed theorems. Equations and numerical tables are retained; interactive figures are represented by their underlying formulas. Stages 3–5 extend the original notes; their final sections distinguish closed formulas, exact convergent solutions and remaining open classifications.
 
 Related earlier project: [analytical-1](https://github.com/alirezaazimi593-cyber/analytical-1). The partially overlapping periodic model in that repository is distinct from this finite, fully overlapping model.

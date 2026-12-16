@@ -96,3 +96,6 @@ For $n_0>0$, the first-order optimum is mid-length when $s_0^{\rm sh}/n_0<R_{\rm
 ## 7. Scope and remaining work
 
 The simple linear shear model has been condensed exactly, including support rigid modes, with an exact convergent membrane compliance representation. The midpoint theorem and the weak-stiffness phase boundary are closed-form results. The all-stiffness coupled contact problem has a provably convergent finite algebraic representation, not a finite elementary solution for arbitrary site and geometry. Specific physical restraints, footprint and screw calibration remain design inputs. The full coupled optimizer and contact topology are not analytically classified; independent experimental or high-fidelity numerical validation remains open.
+
+
+**Stage 5 update:** [General placement](05_ONE_CONNECTOR_PLACEMENT.md) resolves the equal-thickness sector split and the joint near-equal-thickness/weak-stiffness phase transition, and gives two-sided optimizer recovery. The fixed-contrast phase law above is not uniform as the thickness contrast vanishes.
