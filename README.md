@@ -4,6 +4,12 @@ A new research track for two coincident rectangular plates of equal plan dimensi
 
 The work retains the full plate fields, frictionless unilateral contact and strictly interior discrete connectors. It uses classical linear Kirchhoff–Love buckling with prescribed common axial stress, not a postbuckling or ultimate-strength model.
 
+## One-bolt status
+
+The strongest current placement bounds are in [Stage 23](docs/23_ONE_BOLT_COMMON_POLE.md). For the reference plates and normal stiffness at least 100000 N/mm and axial shear stiffness at least 500000 N/mm, including hard limits, the optimum stress lies strictly between 0.523 and 0.583 MPa. Every optimal point has 195 < x < 388 mm and |y| < 61 mm. The site (325,0) is a lower-bound witness only.
+
+[Stage 24](docs/24_ONE_BOLT_SERIES.md) gives exact series for box stresses, optimizer coordinates with ties, and signed critical fields. These involve infinite limits. The finite closed-form continuum optimizer, the evaluated hard-pin contact boundary and the full weak-jump root classification are still open. No uniqueness is assumed.
+
 ## Research stages
 
 - [Stage 1 — Zero connectors](docs/01_ZERO_CONNECTORS.md): exact Lévy solution, first-mode proof, contact theorem and reference calculation.
@@ -28,6 +34,9 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 - [Stage 20 — Analytic stationary sites and hard placement](docs/20_STATIONARY_AND_HARD_PLACEMENT.md): analytic finite stationary-root reduction, compliance curvature and full-contact site derivatives, signed capacity above the common ceiling, 21<x_jump<39.75 mm and 20.1686<B_min<20.208, .523 MPa hard-regime witness and wider two-coordinate exclusions.
 - [Stage 21 — Strict reflection selection and adaptive gap placement](docs/21_STRICT_REFLECTION_PLACEMENT.md): strict shear improvement above the common ceiling, rational full-interval membrane reflection inequality, complete elimination of the roller-side branch, and new global hard-regime localization 180<x<395 mm, |y|<69 mm (230<x<325 for |y|>=60).
 - [Stage 22 — Common-mode compliance and optimal placement](docs/22_COMMON_MODE_PLACEMENT.md): closed shear elimination for both contact signs, an inverse placement law and sharper strong-stiffness bounds of 191 < x < 392 mm, |y| < 66 mm and 0.523 < optimal stress < 0.590 MPa.
+- [Stage 23 — One bolt at the common stress](docs/23_ONE_BOLT_COMMON_POLE.md): common-stress shear threshold, finite-face stiffness paths, critical-ray count and sharper placement exclusions.
+- [Stage 24 — One-bolt series](docs/24_ONE_BOLT_SERIES.md): root-free stress series, coordinate selection, all tied locations and contact-field reconstruction.
+- [Placement bounds](verification/placement23.py), [common stress and contact changes](verification/pole23.py), [series checks](verification/series24.py).
 - [Stage 22 interval certificates](verification/placement22.py) and [rational cone checks](verification/cone22.py).
 - [Verification and scope](verification/README.md): reference numerical checks and limitations.
 - [Original reproduction script](verification/reference.py): independent floating-point calculation (NumPy/SciPy).
@@ -52,6 +61,6 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 - [Cell transfer checks](verification/cell_transfer_checks.py): executed symbolic and numerical identities for the radial cell and explicit dual bound.
 - [Singular and site checks](verification/singular_site_checks.py): symbolic configurational integral and rational nineteen-harmonic expansion / Bernstein tests (requires SymPy).
 
-These are research notes reconstructed from the two preceding chat stages, not verbatim UI transcripts or independently peer-reviewed theorems. Equations and numerical tables are retained; interactive figures are represented by their underlying formulas. Stages 3–22 extend the original notes; their final sections distinguish closed formulas, exact convergent solutions and remaining open classifications.
+These are research notes reconstructed from the two preceding chat stages, not verbatim UI transcripts or independently peer-reviewed theorems. Equations and numerical tables are retained; interactive figures are represented by their underlying formulas. Stages 3–24 extend the original notes; their final sections distinguish closed formulas, exact convergent solutions and remaining open classifications.
 
 Related earlier project: [analytical-1](https://github.com/alirezaazimi593-cyber/analytical-1). The partially overlapping periodic model in that repository is distinct from this finite, fully overlapping model.
