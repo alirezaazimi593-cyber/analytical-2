@@ -112,5 +112,40 @@ def main():
         sig=brentq(lambda sig:1+k*H(sig,s,s,4000),s0+1e-10,hard(s,4000),xtol=1e-13)
         print('finite k, bilateral stress, gap per force at edge',k,sig,-H(sig,s,t,4000))
         if k==100:assert -H(sig,s,t,4000)<0
+
+def tail_bound(N):
+    total=0.
+    for D,t in [(D1,t1),(D2,t2)]:
+        lam=D/t*c*((N+1)*q)**2
+        assert lam>cap
+        total+=1/(D*(1-cap/lam))
+    return 4/(L*c)*(L/np.pi)**3*(1/(2*N**2)+L/(b*np.pi)/(3*N**3))*total
+
+def truncation_checks():
+    N=4000
+    T=tail_bound(N)
+    print('analytical Green tail bound',T)
+    for s in [(500,0),(500,70),(250,70)]:
+        sig=hard(s,N)
+        lo,hi=sig-1e-6,sig+1e-6
+        f0,f1=H(lo,s,s,N),H(hi,s,s,N)
+        assert f0<-T and f1>T
+        print('hard residual bracket',s,lo,hi,f0,f1)
+    s,t=(500,70),(500,75)
+    k=36.
+    sig=brentq(lambda sig:1+k*H(sig,s,s,N),s0+1e-10,hard(s,N),xtol=1e-13)
+    lo,hi=sig-1e-6,sig+1e-6
+    f0,f1=1+k*H(lo,s,s,N),1+k*H(hi,s,s,N)
+    assert f0<-k*T and f1>k*T
+    d1=H(hi,s,s,N)-H(lo,s,s,N)
+    d2=H(hi,t,t,N)-H(lo,t,t,N)
+    cross=H(lo,s,t,N)
+    margin=cross-T-np.sqrt((d1+2*T)*(d2+2*T))
+    assert margin>0
+    print('k=36 root bracket, residuals, cross, variation inputs, margin',lo,hi,f0,f1,cross,d1,d2,margin)
+    # Assertions compare floating-point finite sums with the analytic truncation
+    # allowance. They are not directed-rounding verification of those sums.
+
 if __name__=='__main__':
     main()
+    truncation_checks()

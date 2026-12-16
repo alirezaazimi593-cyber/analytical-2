@@ -161,3 +161,21 @@ For one sample point $t\ne s$, (A12) has the elementary value $D=\min(b,0)^2/P_k
 | (500,0) | (500,75) | .489741018167 |
 
 The near-edge hard bilateral prediction is .47952717 MPa; enforcing even one free-edge contact inequality raises the relaxed hard prediction to .48702299 MPa. This demonstrates why a determinant without contact cannot generally be used as a hard normal design law. The values are floating-point checks, not interval enclosures. At pin (500,70), the finite bilateral root at k=100 N/mm is approximately .479240938037 MPa, with opening per unit force at (500,75) equal to -.0179489565 mm/N, indicating nonadmissibility. The same point gives positive opening at k=10, but that does not certify the whole gap there. The analytic sufficient inactive interval in (A7) is unaffected. The exact first contact threshold is still not numerically bracketed with a certified upper endpoint.
+
+### Explicit truncation control and reference loss of admissibility
+
+For any fixed $\sigma\in[0,s_C]$ and truncation after $M$ longitudinal harmonics, suppose $\lambda_{i,M+1}=(D_i/t_i)c_0 q_{M+1}^2>s_C$ for both plates. The proof of (A6) bounds every omitted observation pair, without pole subtraction because the omitted modes are stable. Integral tests for $\sum_{m>M}m^{-3}$ and $\sum_{m>M}m^{-4}$ give the uniform bound
+$$
+|H_{\rm full}(u,v;\sigma)-H_M(u,v;\sigma)|\le
+T_M=\frac{4}{L c_0}(L/\pi)^3\left(\frac1{2M^2}+\frac{L}{3b\pi M^3}\right)
+\sum_{i=1}^2\frac1{D_i(1-s_C/\lambda_{i,M+1})}. \tag{A17}
+$$
+Here $H_{\rm full}=G_1+G_2$ denotes the two-point kernel. This also controls the omitted part of the pole-removed kernel. For the reference at $M=4000$, $T_M\simeq2.7221861\,10^{-7}$ mm/N.
+
+On an interval $[\sigma_-,\sigma_+]$ with no free poles, $H_{\rm full}(\sigma_+)-H_{\rm full}(\sigma_-)$ is positive semidefinite: each spectral denominator contributes a positive difference (or integrate the positive resolvent derivative). Hence for any intermediate stress the variation of its off-diagonal entry is at most the square root of the product of its full diagonal increments. Bound each increment by its truncated difference plus $2T_M$. This controls the gap sign without assuming its monotonicity.
+
+Using $k=36$ N/mm, pin $s=(500,70)$ and test point $t=(500,75)$, the bilateral root is bracketed, subject to rounding of the finite-series arithmetic, by
+$$[.47873025387437,.47873225387437]\ {\rm MPa}.$$
+At these endpoints the computed secular residuals are -.00125436322 and +.00125436835, versus the truncation allowance $kT_M<.000009800$. The computed off-diagonal at the lower endpoint is .00011641003 mm/N. The two truncated diagonal increments are .00006968699 and .00006984323 mm/N. Subtracting the bound on variation and $T_M$ leaves a positive off-diagonal margin about .0000458283 mm/N. Thus the evaluated bilateral field has negative gap at the test point; the sign is robust to the analytical truncation estimate, although finite-sum arithmetic has not been enclosed by directed rounding. This improves the numerical upper diagnostic for the first loss of admissibility from 100 to 36 N/mm. It is not the exact onset (earlier negative-gap regions have not been excluded). The lower sufficient analytical bound is still (A7).
+
+For the three bilateral hard roots in §5, the numerical centers plus/minus $10^{-6}$ MPa give residual magnitudes exceeding $2.27\,10^{-5}$ mm/N, also well above $T_M$. This establishes the size of the truncation margins independently of the empirical 1000/4000 comparison. No interval-arithmetic certification of finite matrix solves is claimed. The true unilateral hard root still requires the contact correction in (A13).
