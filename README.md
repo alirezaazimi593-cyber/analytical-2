@@ -25,9 +25,11 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 - [Stage 17 — Interior first jump and ceiling crossing](docs/17_INTERIOR_JUMP_AND_CEILING.md): exact complementary Airy stress certificates, coupled membrane lower bound, first-jump localization 8<x<110 mm and 19.4<B_min<20.30, strict attainable stress above .500 MPa in the large-normal/shear regime, and exclusion of the full 467<=x<=533 strip.
 - [Stage 18 — Cellwise membrane and above-ceiling placement](docs/18_CELLWISE_AND_ABOVE_CEILING.md): exact two-component primal membrane cell bounds, first-jump localization 13<x<70 mm, .503 MPa coupled stress witness and two-harmonic transverse-dependent central exclusion (all-y strip 454<=x<=546).
 - [Stage 19 — Joint Bernstein and coupled above-ceiling placement](docs/19_JOINT_BERNSTEIN_PLACEMENT.md): strict first-jump interval 18.75<x<43.25 mm and 20.14<B_min<20.21, exact two-amplitude pinned-gap trial above the normal ceiling, central exclusion 437<=x<=570 in the large-stiffness regime, and an a posteriori membrane derivative bound.
+- [Stage 20 — Analytic stationary sites and hard placement](docs/20_STATIONARY_AND_HARD_PLACEMENT.md): analytic finite stationary-root reduction, compliance curvature and full-contact site derivatives, signed capacity above the common ceiling, 21<x_jump<39.75 mm and 20.1686<B_min<20.208, .523 MPa hard-regime witness and wider two-coordinate exclusions.
 - [Verification and scope](verification/README.md): reference numerical checks and limitations.
 - [Original reproduction script](verification/reference.py): independent floating-point calculation (NumPy/SciPy).
 - [Advanced checks](verification/advanced.py): contact-free bound, hard bilateral roots, explicit upper trials and one-contact-point relaxations.
+- [Stationary and hard placement checks](verification/stationary_and_hard_placement.py): equivalent separately executed refined rational and interval comparisons for Stage 20.
 - [Joint placement checks](verification/joint_placement_certificates.py): rational Airy/primal and interval joint Bernstein and coupled above-ceiling certificates.
 - [Cellwise and above-ceiling checks](verification/cellwise_placement.py): exact rational membrane cell work and interval Green/above-ceiling trial comparisons.
 - [Interior jump and ceiling certificates](verification/interior_jump_and_ceiling.py): rational Airy energies and interval checks of the new location, .500 MPa witness and central-strip exclusion.
@@ -44,6 +46,6 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 - [Cell transfer checks](verification/cell_transfer_checks.py): executed symbolic and numerical identities for the radial cell and explicit dual bound.
 - [Singular and site checks](verification/singular_site_checks.py): symbolic configurational integral and rational nineteen-harmonic expansion / Bernstein tests (requires SymPy).
 
-These are research notes reconstructed from the two preceding chat stages, not verbatim UI transcripts or independently peer-reviewed theorems. Equations and numerical tables are retained; interactive figures are represented by their underlying formulas. Stages 3–19 extend the original notes; their final sections distinguish closed formulas, exact convergent solutions and remaining open classifications.
+These are research notes reconstructed from the two preceding chat stages, not verbatim UI transcripts or independently peer-reviewed theorems. Equations and numerical tables are retained; interactive figures are represented by their underlying formulas. Stages 3–20 extend the original notes; their final sections distinguish closed formulas, exact convergent solutions and remaining open classifications.
 
 Related earlier project: [analytical-1](https://github.com/alirezaazimi593-cyber/analytical-1). The partially overlapping periodic model in that repository is distinct from this finite, fully overlapping model.
