@@ -45,3 +45,7 @@ A17 adds an analytic remainder bound (uniform in both observation points), and t
 ## Stage 5 — Placement algebra checks
 
 Executed `OPENBLAS_NUM_THREADS=1 python verification/placement_checks.py` on 2026-12-16. The free shape, 2 mm half-dimensions footprint, transition ratio 405288.4756934268, and the 15 leading phase examples in Stage 5 were evaluated. All 300 deterministic-seed randomized two-carrier eigenvalue/optimizer checks and comparisons against a 10001-point grid passed. These are floating-point checks of explicit algebraic formulas, not finite-stiffness continuum design runs, active-contact validation, or interval certificates. The new positive polynomial upper trial density and two-sided design recovery are analytical results; the full solver is not implemented in this script.
+
+## Stage 6 — Finite phase and hard saturation
+
+Equivalent code blocks of `verification/finite_phase_checks.py` were executed locally on 2026-12-16: 1000/4000-harmonic bilateral roots and finite-difference coefficients, a truncation-controlled nonadmissibility witness at 35.82 N/mm, 200 randomized condensation/curvature identity checks and 12 scalar power-law maximization checks. The deposited script combines those blocks with the existing advanced kernel functions; it is not a directed-rounding or continuum active-contact validation. The bilateral hard coefficient is not asserted for an inadmissible hard gap. No numerical finite-stiffness global optimizer, physical footprint calibration, or universal hard-force regularity was established.
