@@ -149,3 +149,15 @@ Any cluster point of maximizing sites is a true optimizer; the full optimizer se
 ## 8. Status
 
 Closed formula: strict no-saturation theorem, explicit inactive-contact stiffness bound, two-dimensional hard upper bound. Exact spectral/algebraic solution: active contact and fields, all-stiffness site optimization and inverse design, including more than one negative direction, with convergence proof. Still unresolved: explicit contact-transition curves and closed elementary hard values/optimal coordinates for arbitrary geometry, numerical certified derivatives for the sharp placement interval, quantified active-set convergence, and independent physical validation. See [Stage 4](04_ONE_CONNECTOR_SHEAR.md) for the membrane/shear extension.
+
+### Additional single-contact-point analytical bounds
+
+For one sample point $t\ne s$, (A12) has the elementary value $D=\min(b,0)^2/P_k(t,t)$ whenever $P_k(t,t)>0$, with multiplier $p=\max(-b,0)/P_k(t,t)$. This is a genuine continuum relaxation (only one contact inequality is retained), so its exact critical root is a lower bound to the true unilateral root. In the hard reference example the following approximate roots were evaluated with 1000 harmonics:
+| pin s | contact test t | relaxed hard root MPa |
+|---|---|---:|
+| (500,70) | (500,75) | .487022989532 |
+| (250,70) | (200,75) | .412269219918 |
+| (250,70) | (200,70) | .410456027431 |
+| (500,0) | (500,75) | .489741018167 |
+
+The near-edge hard bilateral prediction is .47952717 MPa; enforcing even one free-edge contact inequality raises the relaxed hard prediction to .48702299 MPa. This demonstrates why a determinant without contact cannot generally be used as a hard normal design law. The values are floating-point checks, not interval enclosures. At pin (500,70), the finite bilateral root at k=100 N/mm is approximately .479240938037 MPa, with opening per unit force at (500,75) equal to -.0179489565 mm/N, indicating nonadmissibility. The same point gives positive opening at k=10, but that does not certify the whole gap there. The analytic sufficient inactive interval in (A7) is unaffected. The exact first contact threshold is still not numerically bracketed with a certified upper endpoint.

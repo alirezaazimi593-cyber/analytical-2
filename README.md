@@ -8,9 +8,12 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 
 - [Stage 1 — Zero connectors](docs/01_ZERO_CONNECTORS.md): exact Lévy solution, first-mode proof, contact theorem and reference calculation.
 - [Stage 2 — One connector](docs/02_ONE_CONNECTOR.md): exact Green representation, scalar secular equation, weak-stiffness optimal placement, hard ceiling, full contact reduction and simple shear extension.
+- [Stage 3 — All stiffnesses, contact and design recovery](docs/03_ALL_STIFFNESS_CONTACT.md): strict monotonicity, explicit contact-free bound, exact algebraic contact projection, hard ceilings and convergent global site recovery.
+- [Stage 4 — Normal and shear](docs/04_ONE_CONNECTOR_SHEAR.md): exact membrane condensation, midpoint theorem and weak-stiffness location phase boundary.
 - [Verification and scope](verification/README.md): reference numerical checks and limitations.
-- [Reproduction script](verification/reference.py): independent floating-point calculation (NumPy/SciPy).
+- [Original reproduction script](verification/reference.py): independent floating-point calculation (NumPy/SciPy).
+- [Advanced checks](verification/advanced.py): contact-free bound, hard bilateral roots, explicit upper trials and one-contact-point relaxations.
 
-These are research notes reconstructed from the two preceding chat stages, not verbatim UI transcripts or independently peer-reviewed theorems. Equations and numerical tables are retained; interactive figures are represented by their underlying formulas. The open problems are listed at the end of stage 2.
+These are research notes reconstructed from the two preceding chat stages, not verbatim UI transcripts or independently peer-reviewed theorems. Equations and numerical tables are retained; interactive figures are represented by their underlying formulas. Stages 3–4 extend the original notes; their final sections distinguish closed formulas, exact convergent solutions and remaining open classifications.
 
 Related earlier project: [analytical-1](https://github.com/alirezaazimi593-cyber/analytical-1). The partially overlapping periodic model in that repository is distinct from this finite, fully overlapping model.

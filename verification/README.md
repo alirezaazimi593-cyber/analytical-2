@@ -32,3 +32,10 @@ Free root 0.9551212297233042; free critical stress 0.16490130757743543 MPa; J1 0
 - The example code is restricted to real nondegenerate transverse roots. The general matrix exponential formula in Stage 2 covers other roots, but its implementation and verification are not supplied here.
 - No FE, experiments, physical screw calibration, active-contact numerical solve or independent peer review.
 - The original chat's interactive diagrams are not executable in GitHub Markdown. Their formulas and numerical data are retained in the technical notes. No claim of verbatim transcript.
+
+
+## Stages 3–4: additional executed checks (2026-12-16)
+
+Run the advanced script with Python/NumPy/SciPy: `OPENBLAS_NUM_THREADS=1 python verification/advanced.py`. It reproduces the analytical bound (A7), complex-root continuation of the bilateral hard reference, the explicit two-dimensional upper trials, and the single-point contact relaxation. The equivalent numerical code was executed locally during this research turn; no GitHub Actions run is claimed. The reference hard roots differ between 1000 and 4000 harmonics by at most about 1.02e-8 MPa. This is a convergence diagnostic only, not an interval remainder enclosure.
+
+The exact analytical inactive-contact bound evaluates to .006486076611 N/mm (ordinary floating-point evaluation). Thus all earlier bilateral reference results through k=.005 are covered by the theorem. k=.01 is not certified by this sufficient estimate. The Stage 3 hard trial and one-contact-point tables are generated from the same equations; the latter are relaxed continuum lower-bound formulas but their evaluated numbers have not been rounded outward. The hard gradient and finite-gap checks are also numerical diagnostics. No full contact-node convergence experiment, certified active topology, physical shear compliance calculation, FE or experiment has been performed.

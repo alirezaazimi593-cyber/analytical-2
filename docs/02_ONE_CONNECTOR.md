@@ -149,7 +149,9 @@ Take bounded averages of the slip on a fixed small positive-area footprint aroun
 $$2U_c=kg(s_0)^2+k_{sx}\bar s_x^2+k_{sy}\bar s_y^2.$$
 The positive membrane energy must also be retained. If independent relative rigid translations in both directions are admissible and cost no energy, they cancel the average slip of a single screw exactly; the shear contribution condenses to zero and the normal-only buckling solution is unchanged. If one or both relative translations are fixed by the in-plane supports, shear may contribute; its exact effect depends on the support and footprint. This conditional statement does not establish shear irrelevance for the specified hinge/roller without defining their in-plane constraints. For a bilateral model with a fixed membrane reference and bounded observations, a 3x3 Green matrix gives the secular determinant $\det(I+\mathbb H\mathbb K)=0$ away from poles; handle null rigid modes and contact separately.
 
-## 12. Open problems before adding a second screw
+## 12. Open problems at the end of Stage 2
+
+**Update:** [Stage 3](03_ALL_STIFFNESS_CONTACT.md) now provides strict monotonicity, explicit sufficient inactive-contact bound, a convergent active-contact solution and all-stiffness site recovery; [Stage 4](04_ONE_CONNECTOR_SHEAR.md) supplies the membrane condensation and shear theorems. The list below is the historical starting point, not the current status.
 
 1. Obtain explicit certified cutoffs for the inactive-contact and weak-stiffness location intervals, and classify the first occurrence of active contact for general geometry.
 2. Determine the exact optimal site for finite/large stiffness and the hard-ceiling function $\sigma_{R,1}(s_0)$, including possible changes of the optimizer.
