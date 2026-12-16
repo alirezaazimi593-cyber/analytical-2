@@ -10,6 +10,8 @@ The strongest current placement bounds are in [Stage 23](docs/23_ONE_BOLT_COMMON
 
 [Stage 24](docs/24_ONE_BOLT_SERIES.md) gives exact series for box stresses, optimizer coordinates with ties, and signed critical fields. These involve infinite limits. The finite closed-form continuum optimizer, the evaluated hard-pin contact boundary and the full weak-jump root classification are still open. No uniqueness is assumed.
 
+[Stage 25](docs/25_FORCE_SIGNS_AND_CONTACT.md) gives the force signs on both critical rays, a contact exclusion at one shear-patch edge, non-atomic pressure at the patch perimeter, a fixed-site normal saturation criterion and a quantitative optimal shear-gain bound. These results retain the full unilateral model.
+
 ## Research stages
 
 - [Stage 1 — Zero connectors](docs/01_ZERO_CONNECTORS.md): exact Lévy solution, first-mode proof, contact theorem and reference calculation.
@@ -36,6 +38,7 @@ The strongest current placement bounds are in [Stage 23](docs/23_ONE_BOLT_COMMON
 - [Stage 22 — Common-mode compliance and optimal placement](docs/22_COMMON_MODE_PLACEMENT.md): closed shear elimination for both contact signs, an inverse placement law and sharper strong-stiffness bounds of 191 < x < 392 mm, |y| < 66 mm and 0.523 < optimal stress < 0.590 MPa.
 - [Stage 23 — One bolt at the common stress](docs/23_ONE_BOLT_COMMON_POLE.md): common-stress shear threshold, finite-face stiffness paths, critical-ray count and sharper placement exclusions.
 - [Stage 24 — One-bolt series](docs/24_ONE_BOLT_SERIES.md): root-free stress series, coordinate selection, all tied locations and contact-field reconstruction.
+- [Stage 25 — Force signs and contact](docs/25_FORCE_SIGNS_AND_CONTACT.md) and [interval and sign checks](verification/signs25.py).
 - [Placement bounds](verification/placement23.py), [common stress and contact changes](verification/pole23.py), [series checks](verification/series24.py).
 - [Stage 22 interval certificates](verification/placement22.py) and [rational cone checks](verification/cone22.py).
 - [Verification and scope](verification/README.md): reference numerical checks and limitations.
@@ -61,6 +64,6 @@ The strongest current placement bounds are in [Stage 23](docs/23_ONE_BOLT_COMMON
 - [Cell transfer checks](verification/cell_transfer_checks.py): executed symbolic and numerical identities for the radial cell and explicit dual bound.
 - [Singular and site checks](verification/singular_site_checks.py): symbolic configurational integral and rational nineteen-harmonic expansion / Bernstein tests (requires SymPy).
 
-These are research notes reconstructed from the two preceding chat stages, not verbatim UI transcripts or independently peer-reviewed theorems. Equations and numerical tables are retained; interactive figures are represented by their underlying formulas. Stages 3–24 extend the original notes; their final sections distinguish closed formulas, exact convergent solutions and remaining open classifications.
+These are research notes reconstructed from the two preceding chat stages, not verbatim UI transcripts or independently peer-reviewed theorems. Equations and numerical tables are retained; interactive figures are represented by their underlying formulas. Stages 3–25 extend the original notes; their final sections distinguish closed formulas, exact convergent solutions and remaining open classifications.
 
 Related earlier project: [analytical-1](https://github.com/alirezaazimi593-cyber/analytical-1). The partially overlapping periodic model in that repository is distinct from this finite, fully overlapping model.
