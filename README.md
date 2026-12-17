@@ -6,6 +6,11 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 
 ## One-bolt status
 
+[Stage 128 — Reciprocal fixed-load law](docs/128_RECIPROCAL_LOAD.md) · [Stage 127 — Sharp logarithmic tilt energy](docs/127_LOG_TILT_ENERGY.md) · [Stage 126 — Contact below the opening scale](docs/126_CONTACT_SCALE.md) · [Checks](verification/one_bolt_126_128.py)
+
+در شاخه شار صفر، برای دنباله‌های فشار اضافی متناهی با واکنش سخت مثبت، اختلاف انرژی دقیقاً 2fa، هزینه خمشی اصلاح شیب 2Fa و سهم کار فشار (f-F)a در مرتبه پیشرو است. قانون متناسب با 1/f برای اختلاف انرژی و 1/f² برای بازشدگی در پارامترهای نیروی ثابت استخراج شد. نتیجه موضعی و تجزیه انرژی در حالت F=0 نیز تحت شرط l²=o(a) معتبر است. پاسخ کمکی فنر در مقیاس منابع تکین با آستانه متناهی به‌صورت تحلیلی تعیین شد. این نتایج ساختار حالات استثنایی را محدود می‌کنند اما حذف همه آن‌ها، پوشش تمام مقیاس‌های سختی، و یکتایی عمومی ضریب معکوس هنوز اثبات نشده است. شرط جواب بسته اعمال نشده است.
+
+
 [Stage 125 — Inverse-scale completeness of fixed-load projections](docs/125_PROJECTED_ENDPOINTS.md) · [Stage 124 — Outer pressure-cluster profile and nearby singularity](docs/124_CLUSTER_PROFILE.md) · [Stage 123 — Actual coexistence](docs/123_PRESSURE_AND_PLACEMENT.md) · [Checks](verification/one_bolt_123_125.py)
 
 در شاخه شار غیرصفر، تمرکز فشار و افت تنش ناشی از انتقال نقطه نرمال به نزدیک‌ترین تماس هم‌زمان رخ می‌دهند و نسبت افت به افت فنر به ۳ می‌رسد؛ وجود یک خانواده واقعی با سختی برشی مثبت نیز اثبات شده است. در شاخه شار صفر با واکنش سخت مثبت، شکل بیرونی خوشه فشار و کران شار در نقاط جابه‌جاشده استخراج شد. مرحله ۱۲۵ نمایش هر دو حد بالا و پایین ضریب معکوس را به خانواده مسائل محدب نیروی ثابت با پارامترهای متناهی کاهش می‌دهد، با خطای مطلق صفر در مقیاس معکوس. عدم یکتایی مستلزم مؤلفه‌های منفی جدا از هم و شکاف در مقیاس بازشدگی است. اثبات حذف این حالت برای تمام ورق‌های ناهم‌ضخامت هنوز باز است. هیچ شرط جواب بسته در این مراحل اعمال نشده است.

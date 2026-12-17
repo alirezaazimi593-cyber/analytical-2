@@ -41,7 +41,7 @@ This is a new reduction from all admissible fields to a finite-dimensional famil
 
 ## 3. A connectedness mechanism proving uniqueness even with an anomalous coefficient
 
-Fix f>F_* and put O_f={x:j_f(x)<0}, an open set. For any small neighborhood U_epsilon={dist(x,S)<epsilon}, suppose a connected subset C of O_f intersect U_epsilon has closure meeting S. Along C the opening a(Z_{x,f}) is positive (by hard stability), continuous (Stage 120), and its infimum is zero because at each point of S the fixed-load projection equals the hard field. Hence its image is an interval containing (0,a_0) for some a_0>0. At x close to S the normalization G[Z_{x,f}] tends uniformly to one by compactness of S and continuity of the projection. For all sufficiently large n choose x in C with a(Z)=f/(n-M). The identity j_f(x)<0 implies
+Fix f>F_* and put O_f={x:j_f(x)<0}, an open set. For any small neighborhood U_epsilon={dist(x,S)<epsilon}, suppose a connected subset C contained in O_f intersect U_epsilon has closure meeting S. Along C the opening a(Z_{x,f}) is positive (by hard stability), continuous (Stage 120), and its infimum is zero because at each point of S the fixed-load projection equals the hard field. Hence its image is an interval containing (0,a_0) for some a_0>0. At x close to S the normalization G[Z_{x,f}] tends uniformly to one by compactness of S and continuity of the projection. For all sufficiently large n choose x in C with a(Z)=f/(n-M). The identity j_f(x)<0 implies
 $$-Q[Z]-n a(Z)^2> f²/(n-M)+|BZ-x|².$$
 Consequently liminf n delta_n >= f²/(1+omega_f(epsilon)), where omega_f(epsilon)->0 bounds the positive excess of G[Z] near S. If such a connected subset exists for every sufficiently small epsilon, then C_->=f².
 
@@ -49,7 +49,7 @@ In particular, if this connectedness property holds for fixed loads f>F_* arbitr
 
 ## 4. New necessary topology and scale gaps for nonuniqueness
 
-If C_-<C_+, choose a finite f with max(F_*,sqrt(C_-))<f<L, possible since C_->=F_*². By the preceding result, for all sufficiently small epsilon, no connected subset of O_f intersect U_epsilon can have closure meeting S: otherwise its normalization bound gives C_->=f²/(1+omega_f(epsilon))>C_-. Yet O_f accumulates at S by the definition of L. Thus infinitely many distinct connected components of the local negative set must accumulate at S, with none individually reaching S in closure. This is stronger than just the existence of an open singular neighborhood of hard projections.
+If C_-<C_+, choose a finite f with max(F_*,sqrt(C_-))<f<L, possible since C_->=F_*². By the preceding result, for all sufficiently small epsilon, no connected subset contained in O_f intersect U_epsilon can have closure meeting S: otherwise its normalization bound gives C_->=f²/(1+omega_f(epsilon))>C_-. Yet O_f accumulates at S by the definition of L. Thus infinitely many distinct connected components of the local negative set must accumulate at S, with none individually reaching S in closure. This is stronger than just the existence of an open singular neighborhood of hard projections.
 
 There is also a quantitative missing-opening band. Choose c with C_-<c<f² and epsilon small enough that c(1+omega_f(epsilon))<f². At arbitrarily large n with n delta_n<c, every x in O_f intersect U_epsilon must satisfy
 $$\boxed{
