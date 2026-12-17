@@ -6,6 +6,12 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 
 ## One-bolt status
 
+[Stage 103 — Dual displacement enclosures](docs/103_DUAL_FIELD.md) converts the finite stress witnesses into simultaneous energy and displacement bounds for all critical modes, including ties. The outer sets converge to the normalized winning set without a supplied stress or direction.
+
+[Stage 104 — Explicit contact disks](docs/104_CONTACT_DISKS.md) derives a fourth-power opening threshold, a common-curvature averaging bound and local free-boundary enclosures in positive forcing regions. [Checks](verification/field103_104.py) cover algebra, iteration and radial moments. These constructions still require refinement. A finite general deformation and free-boundary formula, unconditional zero-flux inverse coefficient, optimal site and full disk constant remain open.
+
+### Stages 101–102
+
 [Stage 102 — Persistence of compressed contact](docs/102_CONTACT_PERSISTENCE.md) proves finite saturation if a cluster mode has an open contact neighborhood of the pin with strictly positive local pressure density. A local energy iteration retains the point spring and uses the common-field equation inside the shear patch.
 
 [Stage 101 — Area and curve pressure](docs/101_AREA_CURVE_PRESSURE.md) derives the Lebesgue density even on measurable contact without interior and a five-point limiting rule for pressure density along smooth arcs, including the shear-side correction. [Checks](verification/contact101_102.py) cover kernel, jump, work and iteration identities. These are recovery laws for a supplied field. The global free boundary, general zero-flux inverse coefficient, finite closed-form stress, optimal site and full disk constant remain open.
