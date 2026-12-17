@@ -154,3 +154,8 @@ Run `python verification/one_bolt_77_79_checks.py` (SymPy and mpmath). Executed 
 ## Stages 83–86
 
 Run `python verification/one_bolt_83_86_checks.py` (SymPy). The scalar identities and 16 exact rational penalty cases were executed locally successfully. Checks include the active secular kernel and dark kernel, the anomalous power and exact trial root, the relative comparison square, and the piecewise-power disk witness traces, cross work and energy. The new lower witness evaluates to 0.567283187786351997. These are not a physical continuum solve, independent proof review, or evidence that the abstract anomalous exponents occur in the plates. Historical tests were not rerun.
+
+
+## Stages 87–89
+
+Run `python verification/one_bolt_87_89_checks.py` (SymPy and mpmath). The corresponding local execution passed eight symbolic assertions/groups and 12 exact rational transformation cases and evaluated the hinged-clamped root and ceiling ratio at 35 digits. The symbolic checks include the three-sine identity, beam ODE and traces, Fourier tail integrals and rigidity identity; the rational cases test the common/relative energy transformation. The tests do not solve the continuum plate, perform quantifier elimination for a physical reference, independently review the analytic proofs or establish the isolated-zero hypothesis. Historical tests were not rerun.

@@ -6,6 +6,16 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 
 ## One-bolt status
 
+[Stage 89 — Exact local Fourier tail](docs/89_LOCAL_SPECTRAL_TAIL.md) derives the exact high-frequency bending-energy coefficients of a positive finite normal reaction (including a finite positive hard reaction) and the axial shear line in the common field, even with arbitrary exterior contact. It quantifies local spectral approximation, not the global stress error.
+
+[Stage 88 — Sharper upper stress and spectral count](docs/88_HINGED_CLAMPED_CEILING.md) replaces the clamped-clamped trial ceiling by a hinged-clamped exact beam trial, reducing the previous thickness-independent upper ceiling by approximately 48.86 percent. It supplies explicit lattice counts of all relevant free nonpositive modes and a four-dimensional algebraic upper certificate for site optimization. These are rigorous upper bounds, not evaluated optimum coordinates.
+
+[Stage 87 — Neutral zero-set reduction](docs/87_NEUTRAL_ZERO_SET.md) removes all local contact inequalities off the zero set of a feasible pinned bilateral null field at the hard target, proves confinement of hard pressure to that set and a quantitative soft pressure estimate. For unequal plates the remaining local set is analytic of dimension at most one. Isolated common zeros give the all-index inverse coefficient; nonisolated branches and general unequal-thickness degeneracy remain open.
+
+[Checks for 87–89](verification/one_bolt_87_89_checks.py) cover exact trial, transformation and Fourier integral identities. These are research drafts. The finite closed-form continuum solution, general inverse coefficient and unrestricted disk constant are not completed. No new reference stress or optimum coordinate is claimed.
+
+### Stages 83–86
+
 [Stage 86 — Full release cell structure](docs/86_DISK_UNIQUENESS.md) proves uniqueness, reflection symmetry, non-atomic exterior pressure (including the release circle), and that the actual pressure is not confined to the original ray. An explicit two-dimensional feasible trial raises the lower bound to approximately 0.56728319. The full constant and free boundary are not evaluated.
 
 [Stage 85 — Tame cone obstruction](docs/85_TAME_CONE_OBSTRUCTION.md) constructs semialgebraic convex examples with feasible neutral modes, continuous finite hard reactions and zero square-root deficit but either a divergent inverse coefficient or a finite coefficient larger than the maximum hard force squared. These are abstract examples, not physical plate counterexamples.
