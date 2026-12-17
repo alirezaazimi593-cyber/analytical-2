@@ -6,6 +6,12 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 
 ## One-bolt status
 
+[Stage 69 — Beyond Liouvillian functions](docs/69_SPECIAL_FUNCTIONS.md) gives a regular coupled differential system with explicit initial data for the free width root. In width, its differential order is exactly two. Finite towers mixing scalar first-order algebraic differential equations with Picard–Vessiot systems cannot supply that root. The active-spring specialization has a narrower scope.
+
+[Stage 70 — Local removal of the obstacle](docs/70_LOCAL_RELEASE.md) proves uniqueness of the inverse coefficient for continuum contact under a hard-stress decay test, including degenerate critical sets. A pinned null field with a locally isolated gap zero can certify exact local release. The general decay estimate, unconditional continuum uniqueness at zero leading flux and a finite special-function evaluation of the full one-bolt problem remain open.
+
+### Stages 66–68
+
 [Stage 66 — Liouvillian obstruction](docs/66_LIOUVILLE_BARRIER.md) derives a differential-algebraic obstruction for the free width root and a physical one-bolt subfamily. It covers finite nested elementary operations and Liouvillian quadratures.
 
 [Stage 67 — Specialization to active springs](docs/67_TAME_SPECIALIZATION.md) extends the obstruction to tame Liouvillian families with both normal and axial forces nonzero. It treats fixed-site and optimum stress, longitudinal selectors, the equal-plate switch and a force ratio at fixed unequal thicknesses. The class and proof of the specialization lemma are stated explicitly. This is not a nonexistence result for arbitrary special functions.
