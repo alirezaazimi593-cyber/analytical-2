@@ -199,3 +199,8 @@ Run `python verification/one_bolt_132_134.py` (SymPy, Fraction). Local execution
 ## Stages 135–137
 
 Run `python verification/one_bolt_135_137.py` (SymPy, Fraction). Local execution passed 87 symbolic/rational checks: six symbolic identities and 81 bilinear mass/mean preservation checks. These are algebraic checks, not a numerical continuum solve, independent verification of prior classification theorems, proof of general inverse uniqueness, or an evaluation of the canonical cell moments. Historical tests were not rerun.
+
+
+## Stages 138–140
+
+Run `python verification/one_bolt_138_140.py` (SymPy, Fraction). Local execution passed 89 checks: eight symbolic identities and 81 exact deviatoric-matrix shift checks. These check the logarithmic-square obstruction coefficient, the kernel Hessian, spring scale, mass renormalization and curvature identities; they are not a continuum solve, independent verification of previous classification results, or proof of general inverse uniqueness. Historical tests were not rerun.
