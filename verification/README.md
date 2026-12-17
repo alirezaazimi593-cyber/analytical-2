@@ -129,3 +129,8 @@ Run `python verification/one_bolt_45_47_checks.py` with assertions enabled. Exec
 ## Stages 48–50 — Cylinder rigidity, site forces and hard-normal selection
 
 Run `python verification/slit48_checks.py` (SymPy required). Executed locally during preparation: 39 symbolic checks passed, covering the factored cylinder operator, energy dissipation for Fourier/polynomial test modes, slit translation flux angular integral, and scalar cell opening optimization. These checks do not prove the assumed scale bound, validate a physical continuum critical field, or test all analytic assertions of Stage 50. The historical suite was not rerun. See [Stage 48](../docs/48_LOG_CYLINDER_RIGIDITY.md), [Stage 49](../docs/49_SPLIT_SITE_FORCE.md), [Stage 50](../docs/50_HARD_NORMAL_MODE_SELECTION.md).
+
+
+## Stages 50–51 — Synthetic two-sign cone and pressure coefficient
+
+Run `python verification/force50_checks.py` (SymPy required). Executed locally during preparation: 75 exact synthetic/rational and symbolic checks passed, including finite-section penalty deficits for two critical carrier signs, the maximum-force selection, slit-cell flux coefficient and normalized shell pressure. These are finite test cases and coefficient identities, not an independent proof of regular variation or a continuum contact calculation. See [Stage 51](../docs/51_PRESSURE_REGULAR_VARIATION.md).

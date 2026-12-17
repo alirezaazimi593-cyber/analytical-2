@@ -6,6 +6,8 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 
 ## One-bolt status
 
+[Stage 51 — Pressure-growth and regular-variation rigidity](docs/51_PRESSURE_REGULAR_VARIATION.md) proves equivalence between a scalar cumulative-pressure upper power bound and the annular field-scale bound. For regularly varying pressure of index -beta with 0<beta<1, it proves beta=1/2, removes the unknown slowly varying factor, and gives a unique strong slit selected by the normal flux, with no angular or homogeneous-blow-up assumption. Regular variation itself (or another exhaustive classification of singular growth) remains unproved for arbitrary pins.
+
 [Stage 50 — Hard-normal mode selection](docs/50_HARD_NORMAL_MODE_SELECTION.md) proves an all-index lower bound on the inverse-stiffness deficit from supporting normal forces and an exact fixed-site coefficient (maximum over tied rays) and finite-saturation equivalence in the one-negative-free-mode interval, including physical shear. The infinite-force exponent and higher-index upper coefficient remain open.
 
 [Stage 49 — Separate normal and shear placement forces](docs/49_SPLIT_SITE_FORCE.md) splits the actual material site slope into the normal flux and the physical shear slope including membrane-compliance variation. A nonzero normal flux identifies the unique 3/2 slit under the Stage 48 scale bound. It gives the exact cell-based lower stress coefficient at any index and with shear; no matching general upper transfer is claimed.
