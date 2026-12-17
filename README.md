@@ -6,6 +6,11 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 
 ## One-bolt status
 
+[Stage 119 — Hard projections and singular neighborhoods](docs/119_HARD_ENVELOPE.md) · [Algebra checks](verification/hard119.py)
+
+وجود دنباله‌های (118.4) با معیار (119.1) معادل است. برای شکست قانون مجانبی، شرط قوی‌تر (119.3) نیز لازم است. مسئلهٔ حذف این حالت برای همهٔ هندسه‌ها باز مانده است.
+
+
 [Stage 118 — Logarithmic hard repair](docs/118_LOG_REPAIR.md) · [Symbolic checks](verification/log_repair118.py)
 
 در شاخهٔ شار صفر، برآورد جدید یکتایی ضریب جملهٔ معکوس سختی را با شرط رشد ضعیف‌تر از رشد درجهٔ دوم ثابت می‌کند. رابطهٔ (118.4) شرط لازم برای شکست نتیجه را بیان می‌کند. حذف این امکان در تمام حالت‌های تباهیده هنوز باز است.
