@@ -6,6 +6,16 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 
 ## One-bolt status
 
+[Stage 98 — Circle-probe disk upper certificate](docs/98_CIRCLE_PROBE_DISK.md) uses affine-annihilating paired observations on the actual release circle and a finite concave quadratic dual. The new exact upper expression evaluates to approximately 0.7888339346 (previous 0.8001539429); the Stage 95 lower expression remains. The decimal upper evaluation is not outward rounded.
+
+[Stage 97 — Free-edge contact](docs/97_FREE_EDGE_CONTACT.md) derives the local half-plane free-edge Green symbol and excludes ordinary positive pressure atoms on the open free edges for all stiffnesses and indices, including away from infinite-force hard pins. It extends Stage 93's finite-contact matrix certificate to free-edge zeros under the stated end margin and gives another pressure-free criterion under C² end regularity. A global weighted-zero-set reduction explicitly retains the possible end slope constraints. A single pressure-free hard field with isolated pin gives the all-index inverse law. Universal end regularity and contact topology are not asserted.
+
+[Stage 96 — Global weighted pressure](docs/96_WEIGHTED_PRESSURE.md) represents the positive residual for finite-normal or finite-hard-reaction critical fields by a finite positive measure on the closed rectangle, weighted by X(L-X). It separates free-edge/interior pressure from possible supported-end slope reactions, excludes supported-end atoms, proves end-reaction absence under C² regularity, and gives exact moments, a scalar pressure-free diagnostic and weak-* continuity when the field and reaction converge.
+
+[Checks for 96–98](verification/one_bolt_96_98_checks.py) cover 16 symbolic identities and high-precision illustrative circle-probe evaluation. These are research drafts. The general finite closed-form critical stress, optimal site, full curve/area contact solution, unrestricted disk constant and remaining unequal-thickness zero-flux inverse coefficient are not completed. No new reference value is claimed.
+
+### Stages 93–95
+
 [Stage 95 — Two-angle disk certificate](docs/95_TWO_ANGLE_DISK.md) uses a logarithmic radial variable and exact half-line fourth-order ODE to optimize the first angular correction, then combines it with the Stage 86 second-angle field. The explicit two-dimensional feasible lower witness exceeds 0.6374755 by certified rational intervals (previous lower witness 0.56728319). The Stage 77 upper certificate remains; the unrestricted constant and its free boundary are not evaluated.
 
 [Stage 94 — Finite copositive contact certificate](docs/94_COPOSITIVE_CONTACT.md) exactly minimizes the full positive spectral complement for a finite observation list, including normal and shear, free poles and hard normal. The remaining finite matrix is tested by a PSD block, range condition and copositivity of its Schur complement. Together with Stage 93 this certifies a candidate finite-contact eigenfield as the first mode, including candidates above the bilateral ground. Free Green/membrane entries and the actual zero set remain inputs.

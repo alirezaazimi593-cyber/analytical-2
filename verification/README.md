@@ -169,3 +169,8 @@ Run `python verification/one_bolt_90_92_checks.py` (SymPy and mpmath). The corre
 ## Stages 93–95
 
 Run `python verification/one_bolt_93_95_checks.py` (SymPy, standard-library Fraction and isqrt). The corresponding local execution passed the symbolic secular determinant, positive complement, singular Schur completion, clamped traces and Euler-root identities, seven exact negative-index examples and rational interval checks of the new exterior witness coefficients and combined lower expression. The exact interval test proves that expression lies strictly between 0.6374755 and 0.6374756. Printed float pairs are approximate display only; Fraction bounds drive the assertions. The tests do not solve the continuum plates or establish the finite-contact geometry and end-opening margin for arbitrary inputs, nor independently review the proofs. Historical tests were not rerun.
+
+
+## Stages 96–98
+
+Run `python verification/one_bolt_96_98_checks.py` (SymPy and mpmath). The corresponding local execution passed 16 symbolic identities (free-edge Fourier ODE, moment and shear traces, centered-difference coefficient, two end-weight limits, ten Bernstein identities), and evaluated the fixed circle-probe upper expression at 65-digit working precision. The budget has the independent exact proof in Stage 98; its displayed decimal and the upper decimal are not outward-rounded intervals. These tests are algebraic checks, not a continuum plate solve, proof of global end regularity, or independent review of the analytic theorems. Historical tests were not rerun.
