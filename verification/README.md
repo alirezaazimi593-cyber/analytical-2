@@ -124,3 +124,8 @@ Run `python verification/nodal44_checks.py` with assertions enabled. Executed lo
 ## Stages 45–47 — Direct integrals, thickness contrast and stiffness dual
 
 Run `python verification/one_bolt_45_47_checks.py` with assertions enabled. Executed locally during preparation: [189, 144, 121] exact rational checks for synthetic distance/slope identities, reduced scalar pencil error, and the two-mode budget certificate, respectively (454 total). These tests do not solve the continuum plate series or evaluate a new physical optimizer. The historical suite was not rerun. See [Stage 45](../docs/45_DIRECT_INTEGRAL_RECONSTRUCTION.md), [Stage 46](../docs/46_RIGID_BACKING_LIMIT.md), [Stage 47](../docs/47_JOINT_STIFFNESS_DUAL.md).
+
+
+## Stages 48–50 — Cylinder rigidity, site forces and hard-normal selection
+
+Run `python verification/slit48_checks.py` (SymPy required). Executed locally during preparation: 39 symbolic checks passed, covering the factored cylinder operator, energy dissipation for Fourier/polynomial test modes, slit translation flux angular integral, and scalar cell opening optimization. These checks do not prove the assumed scale bound, validate a physical continuum critical field, or test all analytic assertions of Stage 50. The historical suite was not rerun. See [Stage 48](../docs/48_LOG_CYLINDER_RIGIDITY.md), [Stage 49](../docs/49_SPLIT_SITE_FORCE.md), [Stage 50](../docs/50_HARD_NORMAL_MODE_SELECTION.md).

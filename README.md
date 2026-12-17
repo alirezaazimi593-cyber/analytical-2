@@ -6,6 +6,12 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 
 ## One-bolt status
 
+[Stage 50 — Hard-normal mode selection](docs/50_HARD_NORMAL_MODE_SELECTION.md) proves an all-index lower bound on the inverse-stiffness deficit from supporting normal forces and an exact fixed-site coefficient (maximum over tied rays) and finite-saturation equivalence in the one-negative-free-mode interval, including physical shear. The infinite-force exponent and higher-index upper coefficient remain open.
+
+[Stage 49 — Separate normal and shear placement forces](docs/49_SPLIT_SITE_FORCE.md) splits the actual material site slope into the normal flux and the physical shear slope including membrane-compliance variation. A nonzero normal flux identifies the unique 3/2 slit under the Stage 48 scale bound. It gives the exact cell-based lower stress coefficient at any index and with shear; no matching general upper transfer is claimed.
+
+[Stage 48 — Log-cylinder rigidity](docs/48_LOG_CYLINDER_RIGIDITY.md) proves a local H3 estimate and an exact positive dissipation identity for subquadratic scalings. Under an explicit annular scale bound every nonzero blow-up is homogeneous and necessarily a 3/2 slit. The scale bound itself for arbitrary hard pins remains open.
+
 [Stage 47 — Joint physical stiffness allocation](docs/47_JOINT_STIFFNESS_DUAL.md) gives exact necessary and sufficient active-slope conditions and an attained two-critical-mode dual for a finite normal/shear budget at a site. Each dual pair has an elementary optimal allocation formula. The continuum modes themselves still require evaluation.
 
 [Stage 46 — Rigid-backing and thickness contrast](docs/46_RIGID_BACKING_LIMIT.md) gives a thickness-independent upper stress for every site and stiffness, a corrected scalar shear compliance including thick-plate membrane and bending response, and an explicit uniform O(r^-2) stress reduction error at large thickness ratio r. The pointwise first-order coefficient retains all mode ties, with a sharper O(r^-3) law at zero shear. The scalar contact problem still requires evaluation.
