@@ -139,3 +139,8 @@ Run `python verification/force50_checks.py` (SymPy required). Executed locally d
 ## Stages 52–53 — Scalar force dual and physical shear slit transfer
 
 Run `python verification/one_bolt_52_53_checks.py` (SymPy required). Executed locally during preparation: 81 exact rational and symbolic checks passed. These test a scalar force dual and target threshold, an abstract curved-cone counterexample, and the exact cell stress and contact-release coefficients. They do not compute a new continuum plate solution, prove the slit hypothesis, or replace independent review of the analytic proofs. Historical tests were not rerun.
+
+
+## Stages 73–76
+
+Run `python verification/one_bolt_73_76_checks.py` (SymPy required). The algebraic checks exercise the exact clamped-disk Fourier sum, generating-function coefficients, Euclidean support identity, synthetic mode switching and quadratic tie optimization, and the force square completion. The local execution returned 89 algebraic test cases passed (zero-vector support cases are included); the evaluated coefficient was 0.5646418531721606. An initial direct symbolic integral did not simplify correctly; the final script checks an explicit primitive and its endpoint limit. These are not numerical continuum plate solves, proof of the branch hypotheses, or independent verification of the full analytic arguments. Historical tests were not rerun.

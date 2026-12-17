@@ -6,6 +6,18 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 
 ## One-bolt status
 
+[Stage 76 — Moving-projection force comparison](docs/76_MOVING_PROJECTION_FORCE.md) gives an exact nonnegative-remainder inequality and an all-index inverse-coefficient theorem if finite-reaction auxiliary projections can be selected on a sparse asymptotically dense stiffness sequence. It does not prove that the limiting zero flux propagates to those moving projections.
+
+[Stage 75 — Clamped release cell](docs/75_CLAMPED_DISK_CONSTANT.md) solves the entire nonradial clamped auxiliary disk field by elementary functions and evaluates its exact energy coefficient as 9 pi/16 - 34/(9 pi). The unrestricted disk constant lies strictly between this improved lower bound and the previous upper bound. Its exterior contact problem remains open.
+
+[Stage 74 — Quadratic placement ties](docs/74_QUADRATIC_SITE_TIES.md) derives the n^(-1/4) placement-displacement law for quadratic hard maxima with unequal compliance losses, under finite smooth branch and quadratic sharpness hypotheses. A finite algebraic root rule evaluates the local displacement optimization from the supplied branch data.
+
+[Stage 73 — Uniform robust-pin equivalence](docs/73_ROBUST_PIN_EQUIVALENCE.md) proves that a finite normal spring is equivalent, up to o(n^-1/2) uniformly in site and physical shear, to the worst independently shifted hard normal point within radius sqrt(2 pi D_r/(3n)), with the shear patch unchanged. It handles moving mode ties without an active-only pointwise correction. The hard response still requires continuum evaluation.
+
+[Checks for 73–76](verification/one_bolt_73_76_checks.py) cover exact clamped-cell coefficients, elementary generating-function coefficients, synthetic robust and quadratic tie examples, and the projection square identity. These are research drafts, not an independently reviewed universal finite closed form or an actual numerical plate solve.
+
+### Stages 71–72
+
 [Stage 71 — Radius law](docs/71_DISK_LAW.md) derives the first variation of hard stress under local sign release for all geometries in the model. The linear coefficient is proportional to the maximal independent normal flux, with explicit bounds on the universal cell factor. Zero flux gives a loss of smaller order than the radius.
 
 [Stage 72 — Pressure tightness](docs/72_PRESSURE_TIGHTNESS.md) proves continuity of finite hard reactions at finite-force limits and localization of excess pressure on the spring scale. A signed-disk loss of little-oh of radius squared suffices for the inverse coefficient, without Dini summability. Establishing that rate or unconditional coefficient uniqueness at every zero-flux geometry and evaluating the full finite-spring contact problem in closed form remain open.
