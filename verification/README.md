@@ -194,3 +194,8 @@ Run `python verification/one_bolt_129_131.py` (SymPy, Fraction). Local execution
 ## Stages 132–134
 
 Run `python verification/one_bolt_132_134.py` (SymPy, Fraction). Local execution passed 87 symbolic/rational checks: six symbolic identities for the radial kernel, dilation, radial double zero, tail exponent and exact spring scaling, and 81 rational probability moment identities. The displayed decimal tail exponent is illustrative; the exact expression is in Stage 133. These checks are algebraic, not a continuum plate solve, independent verification of the earlier classification and tightness results, or proof of universal inverse uniqueness. Historical tests were not rerun.
+
+
+## Stages 135–137
+
+Run `python verification/one_bolt_135_137.py` (SymPy, Fraction). Local execution passed 87 symbolic/rational checks: six symbolic identities and 81 bilinear mass/mean preservation checks. These are algebraic checks, not a numerical continuum solve, independent verification of prior classification theorems, proof of general inverse uniqueness, or an evaluation of the canonical cell moments. Historical tests were not rerun.
