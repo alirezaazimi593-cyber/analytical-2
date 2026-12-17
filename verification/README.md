@@ -189,3 +189,8 @@ Run `python verification/one_bolt_126_128.py` (SymPy and Fraction). Local execut
 ## Stages 129–131
 
 Run `python verification/one_bolt_129_131.py` (SymPy, Fraction). Local execution passed 88 checks: seven symbolic identities and 81 rational parabola-completion cases. These check the algebra of the flux/radius coefficients, the force envelope and energy transfer, not independent review of the earlier classification and localization theorems, a numerical continuum solve, or proof of general inverse uniqueness. Historical tests were not rerun.
+
+
+## Stages 132–134
+
+Run `python verification/one_bolt_132_134.py` (SymPy, Fraction). Local execution passed 87 symbolic/rational checks: six symbolic identities for the radial kernel, dilation, radial double zero, tail exponent and exact spring scaling, and 81 rational probability moment identities. The displayed decimal tail exponent is illustrative; the exact expression is in Stage 133. These checks are algebraic, not a continuum plate solve, independent verification of the earlier classification and tightness results, or proof of universal inverse uniqueness. Historical tests were not rerun.
