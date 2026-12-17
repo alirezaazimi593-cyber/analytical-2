@@ -6,6 +6,8 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 
 ## One-bolt status
 
+[Stage 33 — Finite coordinates and gap error](docs/33_CRITICAL_FIELD_COORDINATES.md) gives a geometry-based grid that distinguishes every critical ray for all bolt positions and stiffnesses, an explicit pointwise error certificate, and a compatible-strain support construction. Realized directions, exact general maximizing sites and the full contact boundary still require a continuum calculation.
+
 [Stage 32 — Width obstruction beyond algebraic formulas](docs/32_WIDTH_OBSTRUCTION.md) studies optimal stress, a longitudinal optimizer selection and a physical shear contact switch. It excludes finite piecewise solutions in specified linear differential classes, including fixed exponential frequency lists and a separate bounded-complexity result for variable rates. It does not exclude arbitrary special functions or give the full spatial free boundary.
 
 [Stage 31 — Two-sided algebraic stress certificates](docs/31_STRAIN_CERTIFICATES.md) gives a four-row physical normal/shear bound for any aspect ratio, a refining strain-based lower hierarchy, and an all-critical-mode opening test. The [calculator](verification/cells31.py) implements the two-cell bounds. The refining construction needs limits and does not give a finite general optimizer or contact boundary.
@@ -52,6 +54,7 @@ The strongest current placement bounds are in [Stage 23](docs/23_ONE_BOLT_COMMON
 - [Stage 22 — Common-mode compliance and optimal placement](docs/22_COMMON_MODE_PLACEMENT.md): closed shear elimination for both contact signs, an inverse placement law and sharper strong-stiffness bounds of 191 < x < 392 mm, |y| < 66 mm and 0.523 < optimal stress < 0.590 MPa.
 - [Stage 23 — One bolt at the common stress](docs/23_ONE_BOLT_COMMON_POLE.md): common-stress shear threshold, finite-face stiffness paths, critical-ray count and sharper placement exclusions.
 - [Stage 24 — One-bolt series](docs/24_ONE_BOLT_SERIES.md): root-free stress series, coordinate selection, all tied locations and contact-field reconstruction.
+- [Stage 33 — Critical field coordinates](docs/33_CRITICAL_FIELD_COORDINATES.md) and [grid and error checks](verification/cells33.py).
 - [Stage 32 — Width obstruction](docs/32_WIDTH_OBSTRUCTION.md) and [coefficient and determinant checks](verification/obstruction32.py).
 - [Stage 31 — Strain certificates](docs/31_STRAIN_CERTIFICATES.md) and [two-cell bounds](verification/cells31.py).
 - [Stage 30 — Opening and coordinate obstruction](docs/30_OPENING_AND_COORDINATES.md) and [phase checks](verification/phases30.py).
@@ -85,6 +88,6 @@ The strongest current placement bounds are in [Stage 23](docs/23_ONE_BOLT_COMMON
 - [Cell transfer checks](verification/cell_transfer_checks.py): executed symbolic and numerical identities for the radial cell and explicit dual bound.
 - [Singular and site checks](verification/singular_site_checks.py): symbolic configurational integral and rational nineteen-harmonic expansion / Bernstein tests (requires SymPy).
 
-These are research notes reconstructed from the two preceding chat stages, not verbatim UI transcripts or independently peer-reviewed theorems. Equations and numerical tables are retained; interactive figures are represented by their underlying formulas. Stages 3–32 extend the original notes; their final sections distinguish closed formulas, exact convergent solutions and remaining open classifications.
+These are research notes reconstructed from the two preceding chat stages, not verbatim UI transcripts or independently peer-reviewed theorems. Equations and numerical tables are retained; interactive figures are represented by their underlying formulas. Stages 3–33 extend the original notes; their final sections distinguish closed formulas, exact convergent solutions and remaining open classifications.
 
 Related earlier project: [analytical-1](https://github.com/alirezaazimi593-cyber/analytical-1). The partially overlapping periodic model in that repository is distinct from this finite, fully overlapping model.
