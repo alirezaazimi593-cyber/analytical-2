@@ -6,6 +6,12 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 
 ## One-bolt status
 
+[Stage 71 — Radius law](docs/71_DISK_LAW.md) derives the first variation of hard stress under local sign release for all geometries in the model. The linear coefficient is proportional to the maximal independent normal flux, with explicit bounds on the universal cell factor. Zero flux gives a loss of smaller order than the radius.
+
+[Stage 72 — Pressure tightness](docs/72_PRESSURE_TIGHTNESS.md) proves continuity of finite hard reactions at finite-force limits and localization of excess pressure on the spring scale. A signed-disk loss of little-oh of radius squared suffices for the inverse coefficient, without Dini summability. Establishing that rate or unconditional coefficient uniqueness at every zero-flux geometry and evaluating the full finite-spring contact problem in closed form remain open.
+
+### Stages 69–70
+
 [Stage 69 — Beyond Liouvillian functions](docs/69_SPECIAL_FUNCTIONS.md) gives a regular coupled differential system with explicit initial data for the free width root. In width, its differential order is exactly two. Finite towers mixing scalar first-order algebraic differential equations with Picard–Vessiot systems cannot supply that root. The active-spring specialization has a narrower scope.
 
 [Stage 70 — Local removal of the obstacle](docs/70_LOCAL_RELEASE.md) proves uniqueness of the inverse coefficient for continuum contact under a hard-stress decay test, including degenerate critical sets. A pinned null field with a locally isolated gap zero can certify exact local release. The general decay estimate, unconditional continuum uniqueness at zero leading flux and a finite special-function evaluation of the full one-bolt problem remain open.
