@@ -6,6 +6,10 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 
 ## One-bolt status
 
+[Stage 80 — Polar certificates](docs/80_POLAR_CERTIFICATES.md) gives an alternative to hard-mode sign coverage at a neutral pole, a conditional inverse law at arbitrary negative index and a finite saturation bound from supplied polar data. The [checks](verification/polar80.py) include an abstract uncovered-sign example. Existence of these certificates for all plate data and a finite closed form for general continuum contact remain unresolved.
+
+### Stages 77–79
+
 [Stage 79 — Shear-shifted index and neutral pole](docs/79_SHEAR_SHIFTED_INDEX.md) proves the finite-force inverse law and saturation equivalence for one strictly negative direction of the actual shear-condensed bilateral form. At a neutral pole it additionally requires coverage of the signs that permit negative work by nonzero-carrier hard critical fields. It covers some cases outside the original free-spectrum interval; higher index or uncovered signs remain open.
 
 [Stage 78 — Quantitative curvature criterion](docs/78_EXCESS_LENGTH_CURVATURE.md) gives a sharp two-sided kernel derivative bound outside the nearest contact, an explicit universal upper bound on the excess-force contact length, bounded finite reactions under quadratic independent-pin lower support, and a quantitative sufficient inverse-law criterion that allows mixed positive/zero hard reactions.
