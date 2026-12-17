@@ -6,6 +6,12 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 
 ## One-bolt status
 
+[Stage 81 — Directional price and physical obstruction](docs/81_POLAR_OBSTRUCTION.md) derives the exact certificate price along hard directions. A family of coincident bolts with active shear and nonzero normal flux rules out universal finite prices at the hard target. With finite reactions and no feasible pinned bilateral null mode, pointwise certificates exist at arbitrary index.
+
+[Stage 82 — Relaxed certificates](docs/82_RELAXED_POLAR.md) constructs certificates at every positive stress tolerance, including neutral poles, and derives their leading budget law. [Checks](verification/polar81_82.py) cover algebraic identities. Unconditional inverse-coefficient uniqueness restricted to zero flux and a finite closed form for general continuum contact remain open.
+
+### Stage 80
+
 [Stage 80 — Polar certificates](docs/80_POLAR_CERTIFICATES.md) gives an alternative to hard-mode sign coverage at a neutral pole, a conditional inverse law at arbitrary negative index and a finite saturation bound from supplied polar data. The [checks](verification/polar80.py) include an abstract uncovered-sign example. Existence of these certificates for all plate data and a finite closed form for general continuum contact remain unresolved.
 
 ### Stages 77–79
