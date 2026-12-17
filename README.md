@@ -6,6 +6,16 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 
 ## One-bolt status
 
+[Stage 95 — Two-angle disk certificate](docs/95_TWO_ANGLE_DISK.md) uses a logarithmic radial variable and exact half-line fourth-order ODE to optimize the first angular correction, then combines it with the Stage 86 second-angle field. The explicit two-dimensional feasible lower witness exceeds 0.6374755 by certified rational intervals (previous lower witness 0.56728319). The Stage 77 upper certificate remains; the unrestricted constant and its free boundary are not evaluated.
+
+[Stage 94 — Finite copositive contact certificate](docs/94_COPOSITIVE_CONTACT.md) exactly minimizes the full positive spectral complement for a finite observation list, including normal and shear, free poles and hard normal. The remaining finite matrix is tested by a PSD block, range condition and copositivity of its Schur complement. Together with Stage 93 this certifies a candidate finite-contact eigenfield as the first mode, including candidates above the bilateral ground. Free Green/membrane entries and the actual zero set remain inputs.
+
+[Stage 93 — Finite contact reduction](docs/93_FINITE_CONTACT_REDUCTION.md) proves that a critical field with finitely many interior contact zeros and the stated supported-end opening margin is a bilateral eigenfield on the applicable linear space; at its target the continuum sign constraint reduces exactly to the ordinary zero evaluations. With m ordinary zeros the negative index is at most m-1 if m>=1, and zero if m=0. A single such hard critical field also certifies exact local release and the all-index inverse coefficient. This does not assume that all physical contact sets are finite.
+
+[Checks for 93–95](verification/one_bolt_93_95_checks.py) include exact matrix identities, seven negative-index examples and rational interval certificates for the improved disk witness. The general finite closed-form continuum stress, global optimal site, curve/area contact field, unrestricted disk constant and remaining unequal-thickness zero-flux inverse coefficient are still open. No new reference stress or optimum coordinate is claimed.
+
+### Stages 90–92
+
 [Stage 92 — Exact parity reduction](docs/92_PARITY_REDUCTION.md) proves transverse half-domain equivalence below the odd-sector threshold, characterizes all parity ties, and gives a stiffness-independent width test. At a doubly centered bolt in an explicit unequal-thickness family, the critical ray is unique at all stiffnesses, shear is neutral (the midlength part was already proved in Stage 4), and the hard normal force is finite and strictly positive with the exact inverse law.
 
 [Stage 91 — Joint inverse compliance](docs/91_JOINT_INVERSE_COMPLIANCE.md) proves the simultaneous eta F_N² + rho F_X² maximum over the same hard mode, at zero flux under the stated one-negative or signed-disk release conditions, and unconditionally in the equal-thickness zero-flux subfamily. The moving-shear pressure comparison works at arbitrary index under the release rate. General unequal-plate degeneracy remains open.

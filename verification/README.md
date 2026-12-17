@@ -164,3 +164,8 @@ Run `python verification/one_bolt_87_89_checks.py` (SymPy and mpmath). The corre
 ## Stages 90–92
 
 Run `python verification/one_bolt_90_92_checks.py` (SymPy and mpmath). The corresponding local execution passed 51 symbolic/rational cases: the exact effective-shear loss, the normal force square completion, parity identities, 36 weighted quotient cases, nine joint-versus-separate maximum examples and two exact reference inequalities. The illustrative width threshold was evaluated at 35 digits. The cases are not a physical continuum solve, independent proof review, or evidence that every unequal plate satisfies the signed-disk condition. Historical tests were not rerun.
+
+
+## Stages 93–95
+
+Run `python verification/one_bolt_93_95_checks.py` (SymPy, standard-library Fraction and isqrt). The corresponding local execution passed the symbolic secular determinant, positive complement, singular Schur completion, clamped traces and Euler-root identities, seven exact negative-index examples and rational interval checks of the new exterior witness coefficients and combined lower expression. The exact interval test proves that expression lies strictly between 0.6374755 and 0.6374756. Printed float pairs are approximate display only; Fraction bounds drive the assertions. The tests do not solve the continuum plates or establish the finite-contact geometry and end-opening margin for arbitrary inputs, nor independently review the proofs. Historical tests were not rerun.
