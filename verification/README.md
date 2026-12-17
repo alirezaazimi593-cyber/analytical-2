@@ -184,3 +184,8 @@ Run `python verification/one_bolt_123_125.py` (SymPy, Fraction). Local execution
 ## Stages 126–128
 
 Run `python verification/one_bolt_126_128.py` (SymPy and Fraction). Local execution passed 63 symbolic/rational identities: first harmonic Laplacian and logarithmic energy identities, capacity coefficient, target transfer, reciprocal derivative and load ratios, and outer paraboloid. These are algebraic checks, not independent review of the pressure-tightness or hard-pin classification theorems, a numerical continuum solve, or proof of general inverse uniqueness. Historical tests were not rerun. Stage 125 wording was clarified to require the connected subset to be contained in the indicated small neighborhood.
+
+
+## Stages 129–131
+
+Run `python verification/one_bolt_129_131.py` (SymPy, Fraction). Local execution passed 88 checks: seven symbolic identities and 81 rational parabola-completion cases. These check the algebra of the flux/radius coefficients, the force envelope and energy transfer, not independent review of the earlier classification and localization theorems, a numerical continuum solve, or proof of general inverse uniqueness. Historical tests were not rerun.
