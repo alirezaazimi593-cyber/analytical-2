@@ -6,6 +6,16 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 
 ## One-bolt status
 
+[Stage 66 — Liouvillian obstruction](docs/66_LIOUVILLE_BARRIER.md) derives a differential-algebraic obstruction for the free width root and a physical one-bolt subfamily. It covers finite nested elementary operations and Liouvillian quadratures.
+
+[Stage 67 — Specialization to active springs](docs/67_TAME_SPECIALIZATION.md) extends the obstruction to tame Liouvillian families with both normal and axial forces nonzero. It treats fixed-site and optimum stress, longitudinal selectors, the equal-plate switch and a force ratio at fixed unequal thicknesses. The class and proof of the specialization lemma are stated explicitly. This is not a nonexistence result for arbitrary special functions.
+
+[Stage 68 — Opening-cap criterion](docs/68_OPENING_CAP.md) proves a two-way power-law transfer at any spectral index. For a finite inverse coefficient the precise question is existence of a right derivative of the opening-cap gain at zero. It gives an interval criterion, and proves unconditional uniqueness at any multiplicity for each finite contact grid with full continuum displacements. The latter proof does not pass automatically to unrestricted contact.
+
+[Checks for 66–68](verification/liouville66_68.py) cover algebra, physical dispersion roots, reconstruction from two footprints, limiting force ratios and synthetic degenerate problems. These are research drafts without independent proof review. The Stage 64 single-index construction remains available. No finite special-function evaluation or unconditional uniqueness for all degenerate continuum sites is claimed.
+
+### Stages 63–65
+
 [Stage 63 — Finite continuous bounds](docs/63_FINITE_ENVELOPES.md) supplies finite primal and dual witnesses. Every level uses arithmetic, absolute values and nonnegative square roots on a prescribed grid. It avoids rank and exact real zero tests and gives converging two-sided stress bounds.
 
 [Stage 64 — Single-index reconstruction](docs/64_SINGLE_INDEX.md) replaces nested series by one sequence for stress, selection of an optimal site with a compatible mode, continuous field probes and the joint graph of all contact points. For a supplied realized site and direction it also gives boundary distance, pressure on interior rectangles and hard reaction. The construction permits ties and can be very expensive. Discontinuous probes composed with an unknown moving selector still need care.
