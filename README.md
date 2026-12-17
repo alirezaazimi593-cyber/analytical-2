@@ -6,6 +6,16 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 
 ## One-bolt status
 
+[Stage 63 — Finite continuous bounds](docs/63_FINITE_ENVELOPES.md) supplies finite primal and dual witnesses. Every level uses arithmetic, absolute values and nonnegative square roots on a prescribed grid. It avoids rank and exact real zero tests and gives converging two-sided stress bounds.
+
+[Stage 64 — Single-index reconstruction](docs/64_SINGLE_INDEX.md) replaces nested series by one sequence for stress, selection of an optimal site with a compatible mode, continuous field probes and the joint graph of all contact points. For a supplied realized site and direction it also gives boundary distance, pressure on interior rectangles and hard reaction. The construction permits ties and can be very expensive. Discontinuous probes composed with an unknown moving selector still need care.
+
+[Stage 65 — Force and slope](docs/65_FORCE_SLOPE.md) proves a sharp kernel inequality and new sufficient tests for inverse-coefficient uniqueness at a fixed coincident physical bolt, without assuming hard-site lower regularity. It gives one synchronized finite sequence capturing the compactified cluster interval.
+
+[Checks for 63–65](verification/single63_65.py) cover exact finite trial and dual calculations, synthetic selections, error-controlled stiffness sampling and the kernel minimum. These are research drafts. The results remove nesting for the stated outputs, **not the last limiting operation**. Unconditional uniqueness for all degenerate physical sites and a finite closed evaluation remain open.
+
+### Stages 60–62
+
 [Stage 60 — Pressure collapse](docs/60_PRESSURE_COLLAPSE.md) obtains the unique inverse coefficient at any index under a lower support condition on the hard stress as the normal point moves inside a **fixed** shear patch. This bypasses the Stage 59 growth assumption. It covers almost every independent pin position on the finite-force branch. It does not imply an almost-everywhere result on the coincident moving-patch diagonal.
 
 [Stage 61 — Integral-free order formulas](docs/61_ORDER_FORMULAS.md) removes definite integrals and explicit real zero tests for stress, placement, mode probes, contact-boundary distance, interior pressure and cluster endpoints. It uses nested monotone series. A physical placement jump rules out a globally continuous exact selector, even for strictly positive finite stiffnesses. This does not exclude all discontinuous special functions.
