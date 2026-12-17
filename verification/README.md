@@ -159,3 +159,8 @@ Run `python verification/one_bolt_83_86_checks.py` (SymPy). The scalar identitie
 ## Stages 87–89
 
 Run `python verification/one_bolt_87_89_checks.py` (SymPy and mpmath). The corresponding local execution passed eight symbolic assertions/groups and 12 exact rational transformation cases and evaluated the hinged-clamped root and ceiling ratio at 35 digits. The symbolic checks include the three-sine identity, beam ODE and traces, Fourier tail integrals and rigidity identity; the rational cases test the common/relative energy transformation. The tests do not solve the continuum plate, perform quantifier elimination for a physical reference, independently review the analytic proofs or establish the isolated-zero hypothesis. Historical tests were not rerun.
+
+
+## Stages 90–92
+
+Run `python verification/one_bolt_90_92_checks.py` (SymPy and mpmath). The corresponding local execution passed 51 symbolic/rational cases: the exact effective-shear loss, the normal force square completion, parity identities, 36 weighted quotient cases, nine joint-versus-separate maximum examples and two exact reference inequalities. The illustrative width threshold was evaluated at 35 digits. The cases are not a physical continuum solve, independent proof review, or evidence that every unequal plate satisfies the signed-disk condition. Historical tests were not rerun.

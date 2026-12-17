@@ -6,6 +6,16 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 
 ## One-bolt status
 
+[Stage 92 — Exact parity reduction](docs/92_PARITY_REDUCTION.md) proves transverse half-domain equivalence below the odd-sector threshold, characterizes all parity ties, and gives a stiffness-independent width test. At a doubly centered bolt in an explicit unequal-thickness family, the critical ray is unique at all stiffnesses, shear is neutral (the midlength part was already proved in Stage 4), and the hard normal force is finite and strictly positive with the exact inverse law.
+
+[Stage 91 — Joint inverse compliance](docs/91_JOINT_INVERSE_COMPLIANCE.md) proves the simultaneous eta F_N² + rho F_X² maximum over the same hard mode, at zero flux under the stated one-negative or signed-disk release conditions, and unconditionally in the equal-thickness zero-flux subfamily. The moving-shear pressure comparison works at arbitrary index under the release rate. General unequal-plate degeneracy remains open.
+
+[Stage 90 — Joint leading compliance](docs/90_JOINT_COMPLIANCE.md) combines the sharp normal square-root scale and the physical shear-compliance scale at any index and multiplicity, and provides a uniform all-trial hard-only design comparison that retains moving ties. Separate maxima of the two force terms need not coincide with the joint coefficient.
+
+[Checks for 90–92](verification/one_bolt_90_92_checks.py) cover 51 symbolic/rational cases and an illustrative width threshold. These results retain the full continuous obstacle. They are research drafts, not the general finite closed-form stress, optimal site or contact field. The unrestricted disk constant and remaining zero-flux inverse degeneracy are still open.
+
+### Stages 87–89
+
 [Stage 89 — Exact local Fourier tail](docs/89_LOCAL_SPECTRAL_TAIL.md) derives the exact high-frequency bending-energy coefficients of a positive finite normal reaction (including a finite positive hard reaction) and the axial shear line in the common field, even with arbitrary exterior contact. It quantifies local spectral approximation, not the global stress error.
 
 [Stage 88 — Sharper upper stress and spectral count](docs/88_HINGED_CLAMPED_CEILING.md) replaces the clamped-clamped trial ceiling by a hinged-clamped exact beam trial, reducing the previous thickness-independent upper ceiling by approximately 48.86 percent. It supplies explicit lattice counts of all relevant free nonpositive modes and a four-dimensional algebraic upper certificate for site optimization. These are rigorous upper bounds, not evaluated optimum coordinates.
