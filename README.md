@@ -6,6 +6,8 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 
 ## One-bolt status
 
+[Stage 35 — Finite expansions and the shear tail](docs/35_FINITE_RANK_OBSTRUCTION.md) proves strict stress error for every fixed polynomial trial space. Nonzero axial shear requires infinite separation rank at patch corners, and an active normal force obstructs finite gap rank at the bolt. Equations (35.2)–(35.3) bound omitted bending energy. These results leave general finite closed-form placement open.
+
 [Stage 34 — Joint scalar solution test](docs/34_JOINT_SOLUTION_TEST.md) combines the optimum stress, all maximizing sites, critical ray coordinates and pointwise gap in one absolutely convergent residual. It supplies two-sided gap estimates from a scalar observation penalty. The [rational calculator](verification/probes34.py) assembles polynomial plate trials and finite probe envelopes. Exact continuum evaluation still requires limits.
 
 [Stage 33 — Finite coordinates and gap error](docs/33_CRITICAL_FIELD_COORDINATES.md) gives a geometry-based grid that distinguishes every critical ray for all bolt positions and stiffnesses, an explicit pointwise error certificate, and a compatible-strain support construction. Realized directions, exact general maximizing sites and the full contact boundary still require a continuum calculation.
@@ -56,6 +58,7 @@ The strongest current placement bounds are in [Stage 23](docs/23_ONE_BOLT_COMMON
 - [Stage 22 — Common-mode compliance and optimal placement](docs/22_COMMON_MODE_PLACEMENT.md): closed shear elimination for both contact signs, an inverse placement law and sharper strong-stiffness bounds of 191 < x < 392 mm, |y| < 66 mm and 0.523 < optimal stress < 0.590 MPa.
 - [Stage 23 — One bolt at the common stress](docs/23_ONE_BOLT_COMMON_POLE.md): common-stress shear threshold, finite-face stiffness paths, critical-ray count and sharper placement exclusions.
 - [Stage 24 — One-bolt series](docs/24_ONE_BOLT_SERIES.md): root-free stress series, coordinate selection, all tied locations and contact-field reconstruction.
+- [Stage 35 — Finite expansions and shear tail](docs/35_FINITE_RANK_OBSTRUCTION.md) and [checks](verification/rank35.py).
 - [Stage 34 — Joint solution test](docs/34_JOINT_SOLUTION_TEST.md) and [rational plate probe checks](verification/probes34.py).
 - [Stage 33 — Critical field coordinates](docs/33_CRITICAL_FIELD_COORDINATES.md) and [grid and error checks](verification/cells33.py).
 - [Stage 32 — Width obstruction](docs/32_WIDTH_OBSTRUCTION.md) and [coefficient and determinant checks](verification/obstruction32.py).
@@ -91,6 +94,6 @@ The strongest current placement bounds are in [Stage 23](docs/23_ONE_BOLT_COMMON
 - [Cell transfer checks](verification/cell_transfer_checks.py): executed symbolic and numerical identities for the radial cell and explicit dual bound.
 - [Singular and site checks](verification/singular_site_checks.py): symbolic configurational integral and rational nineteen-harmonic expansion / Bernstein tests (requires SymPy).
 
-These are research notes reconstructed from the two preceding chat stages, not verbatim UI transcripts or independently peer-reviewed theorems. Equations and numerical tables are retained; interactive figures are represented by their underlying formulas. Stages 3–34 extend the original notes; their final sections distinguish closed formulas, exact convergent solutions and remaining open classifications.
+These are research notes reconstructed from the two preceding chat stages, not verbatim UI transcripts or independently peer-reviewed theorems. Equations and numerical tables are retained; interactive figures are represented by their underlying formulas. Stages 3–35 extend the original notes; their final sections distinguish closed formulas, exact convergent solutions and remaining open classifications.
 
 Related earlier project: [analytical-1](https://github.com/alirezaazimi593-cyber/analytical-1). The partially overlapping periodic model in that repository is distinct from this finite, fully overlapping model.
