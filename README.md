@@ -6,6 +6,10 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 
 ## One-bolt status
 
+[Stage 53 — Sharp slit transfer with physical shear](docs/53_SHEAR_SLIT_TRANSFER.md) completes the matching upper transfer in the one-negative-free-mode interval under a nonzero strong slit hypothesis. It handles either carrier sign and ties when every active ray is classified as a slit or finite-force ray, gives the sharp normal deficit coefficient including physical shear, and the universal local release length. The scale bound and higher-index upper transfer remain open.
+
+[Stage 52 — All-index scalar force dual](docs/52_ALL_INDEX_FORCE_DUAL.md) proves the exact normal stiffness threshold at a prescribed target, including finite saturation at the hard target, and a monotone exact directional inverse-stiffness coefficient. The matching all-index stress coefficient requires directional upper semicontinuity of the supporting force. A curved-cone counterexample shows zero critical forces alone do not generically imply finite saturation. The continuum support response still requires evaluation.
+
 [Stage 51 — Pressure-growth and regular-variation rigidity](docs/51_PRESSURE_REGULAR_VARIATION.md) proves equivalence between a scalar cumulative-pressure upper power bound and the annular field-scale bound. For regularly varying pressure of index -beta with 0<beta<1, it proves beta=1/2, removes the unknown slowly varying factor, and gives a unique strong slit selected by the normal flux, with no angular or homogeneous-blow-up assumption. Regular variation itself (or another exhaustive classification of singular growth) remains unproved for arbitrary pins.
 
 [Stage 50 — Hard-normal mode selection](docs/50_HARD_NORMAL_MODE_SELECTION.md) proves an all-index lower bound on the inverse-stiffness deficit from supporting normal forces and an exact fixed-site coefficient (maximum over tied rays) and finite-saturation equivalence in the one-negative-free-mode interval, including physical shear. The infinite-force exponent and higher-index upper coefficient remain open.

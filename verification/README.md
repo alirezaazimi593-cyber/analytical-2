@@ -134,3 +134,8 @@ Run `python verification/slit48_checks.py` (SymPy required). Executed locally du
 ## Stages 50–51 — Synthetic two-sign cone and pressure coefficient
 
 Run `python verification/force50_checks.py` (SymPy required). Executed locally during preparation: 75 exact synthetic/rational and symbolic checks passed, including finite-section penalty deficits for two critical carrier signs, the maximum-force selection, slit-cell flux coefficient and normalized shell pressure. These are finite test cases and coefficient identities, not an independent proof of regular variation or a continuum contact calculation. See [Stage 51](../docs/51_PRESSURE_REGULAR_VARIATION.md).
+
+
+## Stages 52–53 — Scalar force dual and physical shear slit transfer
+
+Run `python verification/one_bolt_52_53_checks.py` (SymPy required). Executed locally during preparation: 81 exact rational and symbolic checks passed. These test a scalar force dual and target threshold, an abstract curved-cone counterexample, and the exact cell stress and contact-release coefficients. They do not compute a new continuum plate solution, prove the slit hypothesis, or replace independent review of the analytic proofs. Historical tests were not rerun.
