@@ -6,6 +6,18 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 
 ## One-bolt status
 
+[Stage 56 — Joint site and stiffness limit](docs/56_JOINT_SITE_LIMIT.md) gives the simultaneous first variation for a moving bolt, normal compliance and physical shear compliance. It gives the reoptimized leading loss for sharp hard maxima (a dual with at most three active modes) or equal losses at each maximizing site. The base sites still require evaluation.
+
+[Stage 55 — Moving hard comparison](docs/55_MOVING_HARD_COMPARISON.md) derives the matching fixed-site square-root stress coefficient at every spectral index, including ties, physical shear and the common pole. It gives the opening, normal force and, for positive coefficient, the nearest-contact release distance. A zero coefficient leaves a finer-scale problem.
+
+[Stage 54 — Hard pin dichotomy](docs/54_PIN_DICHOTOMY.md) derives a uniform degree-3/2 bound and classifies every hard mode by its separate normal flux. Zero flux gives finite supporting force. Nonzero flux gives a unique strong slit. The proof uses a varying exponent and a symmetric inequality for the logarithmic plate kernel.
+
+[Verification](verification/pin54_55.py) covers symbolic identities, kernel samples and a synthetic placement tie. These new proofs are research drafts. The results apply to the project's arbitrary rectangular dimensions under its specified supports and positive-area shear footprint. They do not give a finite closed form for general finite-stiffness stress, the full contact boundary or maximizing coordinates. See [Stage 45](docs/45_DIRECT_INTEGRAL_RECONSTRUCTION.md) for the convergent representation and [Stage 52](docs/52_ALL_INDEX_FORCE_DUAL.md) for the saturation criterion. The higher-index inverse-stiffness law for all-finite reactions and nonsharp unequal-loss placement ties remain open in general.
+
+### Earlier results in chronological context
+
+Open statements below describe the scope at each earlier stage. Stages 54–56 supersede the corresponding scale, classification and transfer qualifications.
+
 [Stage 53 — Sharp slit transfer with physical shear](docs/53_SHEAR_SLIT_TRANSFER.md) completes the matching upper transfer in the one-negative-free-mode interval under a nonzero strong slit hypothesis. It handles either carrier sign and ties when every active ray is classified as a slit or finite-force ray, gives the sharp normal deficit coefficient including physical shear, and the universal local release length. The scale bound and higher-index upper transfer remain open.
 
 [Stage 52 — All-index scalar force dual](docs/52_ALL_INDEX_FORCE_DUAL.md) proves the exact normal stiffness threshold at a prescribed target, including finite saturation at the hard target, and a monotone exact directional inverse-stiffness coefficient. The matching all-index stress coefficient requires directional upper semicontinuity of the supporting force. A curved-cone counterexample shows zero critical forces alone do not generically imply finite saturation. The continuum support response still requires evaluation.
