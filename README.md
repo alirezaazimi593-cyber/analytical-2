@@ -6,6 +6,16 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 
 ## One-bolt status
 
+[Stage 79 — Shear-shifted index and neutral pole](docs/79_SHEAR_SHIFTED_INDEX.md) proves the finite-force inverse law and saturation equivalence for one strictly negative direction of the actual shear-condensed bilateral form. At a neutral pole it additionally requires coverage of the signs that permit negative work by nonzero-carrier hard critical fields. It covers some cases outside the original free-spectrum interval; higher index or uncovered signs remain open.
+
+[Stage 78 — Quantitative curvature criterion](docs/78_EXCESS_LENGTH_CURVATURE.md) gives a sharp two-sided kernel derivative bound outside the nearest contact, an explicit universal upper bound on the excess-force contact length, bounded finite reactions under quadratic independent-pin lower support, and a quantitative sufficient inverse-law criterion that allows mixed positive/zero hard reactions.
+
+[Stage 77 — Exact ray relaxation and disk dual](docs/77_RAY_RELAXATION.md) solves the ray-only exterior relaxation by elementary complex slit fields and a specified scalar root. The exact variational certificate reveals its positive boundary atom violates off-ray nonpenetration. Two symmetric exterior probes improve the strict upper bound for the full disk (approximate evaluation 0.800154); the unrestricted two-dimensional cell is not evaluated exactly.
+
+[Checks for 77–79](verification/one_bolt_77_79_checks.py) cover 41 exact scalar/rational identities and root-bracketing cases, plus high-precision illustrative coefficient evaluations. The inverse laws are conditional as stated; the universal finite closed form and remaining degenerate inverse case are still open.
+
+### Stages 73–76
+
 [Stage 76 — Moving-projection force comparison](docs/76_MOVING_PROJECTION_FORCE.md) gives an exact nonnegative-remainder inequality and an all-index inverse-coefficient theorem if finite-reaction auxiliary projections can be selected on a sparse asymptotically dense stiffness sequence. It does not prove that the limiting zero flux propagates to those moving projections.
 
 [Stage 75 — Clamped release cell](docs/75_CLAMPED_DISK_CONSTANT.md) solves the entire nonradial clamped auxiliary disk field by elementary functions and evaluates its exact energy coefficient as 9 pi/16 - 34/(9 pi). The unrestricted disk constant lies strictly between this improved lower bound and the previous upper bound. Its exterior contact problem remains open.

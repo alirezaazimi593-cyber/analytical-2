@@ -144,3 +144,8 @@ Run `python verification/one_bolt_52_53_checks.py` (SymPy required). Executed lo
 ## Stages 73–76
 
 Run `python verification/one_bolt_73_76_checks.py` (SymPy required). The algebraic checks exercise the exact clamped-disk Fourier sum, generating-function coefficients, Euclidean support identity, synthetic mode switching and quadratic tie optimization, and the force square completion. The local execution returned 89 algebraic test cases passed (zero-vector support cases are included); the evaluated coefficient was 0.5646418531721606. An initial direct symbolic integral did not simplify correctly; the final script checks an explicit primitive and its endpoint limit. These are not numerical continuum plate solves, proof of the branch hypotheses, or independent verification of the full analytic arguments. Historical tests were not rerun.
+
+
+## Stages 77–79
+
+Run `python verification/one_bolt_77_79_checks.py` (SymPy and mpmath). Executed locally during preparation: 41 exact algebraic/rational cases passed, including certified root signs and 32 rational bisections, the two-point dual norm, force square completion, and kernel expression. The final positivity assertion on the length-bound denominator and 60-digit numerical evaluation were also executed. The root bracket is certified by rational bounds; printed decimal coefficient evaluations are not outward-rounded intervals. These tests are not a physical continuum solve, independent proof review, or evidence that the full exterior cell is a ray. Historical tests were not rerun.
