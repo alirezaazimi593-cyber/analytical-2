@@ -6,6 +6,18 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 
 ## One-bolt status
 
+[Stage 86 — Full release cell structure](docs/86_DISK_UNIQUENESS.md) proves uniqueness, reflection symmetry, non-atomic exterior pressure (including the release circle), and that the actual pressure is not confined to the original ray. An explicit two-dimensional feasible trial raises the lower bound to approximately 0.56728319. The full constant and free boundary are not evaluated.
+
+[Stage 85 — Tame cone obstruction](docs/85_TAME_CONE_OBSTRUCTION.md) constructs semialgebraic convex examples with feasible neutral modes, continuous finite hard reactions and zero square-root deficit but either a divergent inverse coefficient or a finite coefficient larger than the maximum hard force squared. These are abstract examples, not physical plate counterexamples.
+
+[Stage 84 — Neutral spectral origin](docs/84_NEUTRAL_SPECTRAL_ORIGIN.md) classifies dark and active bilateral null modes by the free spectrum and the shear rank-one secular root. Dark feasible neutral modes of unequal plates require a first thick/higher thin coincidence. It removes the one-negative pole coverage condition in several physical regimes, including zero shear and arbitrary shear at an unobserved first carrier. General active feasible poles and higher-index angular degeneracy remain open.
+
+[Stage 83 — Equal-plate inverse law](docs/83_EQUAL_PLATE_INVERSE.md) proves the inverse coefficient and saturation equivalence at every zero-flux equal-thickness site, including neutral poles and common/relative ties, for arbitrary aspect ratios and physical shear, without additional regularity or coverage assumptions.
+
+[Checks for 83–86](verification/one_bolt_83_86_checks.py) cover exact spectral and penalty identities and the disk witness energy. These are research drafts. The general unequal-thickness zero-flux inverse law and conventional finite closed-form continuous-contact eigenfield and optimum location remain open.
+
+### Stages 80–82
+
 [Stage 81 — Directional price and physical obstruction](docs/81_POLAR_OBSTRUCTION.md) derives the exact certificate price along hard directions. A family of coincident bolts with active shear and nonzero normal flux rules out universal finite prices at the hard target. With finite reactions and no feasible pinned bilateral null mode, pointwise certificates exist at arbitrary index.
 
 [Stage 82 — Relaxed certificates](docs/82_RELAXED_POLAR.md) constructs certificates at every positive stress tolerance, including neutral poles, and derives their leading budget law. [Checks](verification/polar81_82.py) cover algebraic identities. Unconditional inverse-coefficient uniqueness restricted to zero flux and a finite closed form for general continuum contact remain open.

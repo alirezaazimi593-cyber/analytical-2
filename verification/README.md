@@ -149,3 +149,8 @@ Run `python verification/one_bolt_73_76_checks.py` (SymPy required). The algebra
 ## Stages 77–79
 
 Run `python verification/one_bolt_77_79_checks.py` (SymPy and mpmath). Executed locally during preparation: 41 exact algebraic/rational cases passed, including certified root signs and 32 rational bisections, the two-point dual norm, force square completion, and kernel expression. The final positivity assertion on the length-bound denominator and 60-digit numerical evaluation were also executed. The root bracket is certified by rational bounds; printed decimal coefficient evaluations are not outward-rounded intervals. These tests are not a physical continuum solve, independent proof review, or evidence that the full exterior cell is a ray. Historical tests were not rerun.
+
+
+## Stages 83–86
+
+Run `python verification/one_bolt_83_86_checks.py` (SymPy). The scalar identities and 16 exact rational penalty cases were executed locally successfully. Checks include the active secular kernel and dark kernel, the anomalous power and exact trial root, the relative comparison square, and the piecewise-power disk witness traces, cross work and energy. The new lower witness evaluates to 0.567283187786351997. These are not a physical continuum solve, independent proof review, or evidence that the abstract anomalous exponents occur in the plates. Historical tests were not rerun.
