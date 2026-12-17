@@ -6,6 +6,12 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 
 ## One-bolt status
 
+[Stage 47 — Joint physical stiffness allocation](docs/47_JOINT_STIFFNESS_DUAL.md) gives exact necessary and sufficient active-slope conditions and an attained two-critical-mode dual for a finite normal/shear budget at a site. Each dual pair has an elementary optimal allocation formula. The continuum modes themselves still require evaluation.
+
+[Stage 46 — Rigid-backing and thickness contrast](docs/46_RIGID_BACKING_LIMIT.md) gives a thickness-independent upper stress for every site and stiffness, a corrected scalar shear compliance including thick-plate membrane and bending response, and an explicit uniform O(r^-2) stress reduction error at large thickness ratio r. The pointwise first-order coefficient retains all mode ties, with a sharper O(r^-3) law at zero shear. The scalar contact problem still requires evaluation.
+
+[Stage 45 — Direct integral reconstruction](docs/45_DIRECT_INTEGRAL_RECONSTRUCTION.md) gives finite nested real-integral formulas for the optimum stress, distance to all optimal sites, a selected coordinate pair, all critical directions, signed gap/field observations and the entire mode-specific contact boundary, including both hard rows and active contact. These use an explicit convergent inner trial series and exact sign/equality tests, not a universal finite elementary or special-function formula.
+
 [Stage 44 — Unconditional contact-grid error](docs/44_NODAL_CONTACT_ERROR.md) proves an explicit a priori continuum stress error for nodal contact relaxation without pressure or spectral-index assumptions: O(2^(-j/4)) at fixed finite normal stiffness and O(1/j) uniformly across finite and hard normal/shear stiffnesses on dyadic level j. Site, contact and response errors are separated. Exact general coordinates and free boundary still require limits.
 
 [Stage 43 — Pressure-free contact error](docs/43_ALL_MODE_CONTACT_ERROR.md) gives a spherical integral certificate for uniform directional contact error and direct stress intervals at arbitrary spectral index, with both hard rows and no pressure mass assumption. Finite-tolerance global stress recovery is conditional on certified response evaluation. Exact continuum location and free boundary still use limits.
@@ -76,6 +82,9 @@ The strongest current reference bounds are in [Stage 38](docs/38_ENVELOPE_PLACEM
 - [Stage 22 — Common-mode compliance and optimal placement](docs/22_COMMON_MODE_PLACEMENT.md): closed shear elimination for both contact signs, an inverse placement law and sharper strong-stiffness bounds of 191 < x < 392 mm, |y| < 66 mm and 0.523 < optimal stress < 0.590 MPa.
 - [Stage 23 — One bolt at the common stress](docs/23_ONE_BOLT_COMMON_POLE.md): common-stress shear threshold, finite-face stiffness paths, critical-ray count and sharper placement exclusions.
 - [Stage 24 — One-bolt series](docs/24_ONE_BOLT_SERIES.md): root-free stress series, coordinate selection, all tied locations and contact-field reconstruction.
+- [Stage 47 — Joint physical stiffness dual](docs/47_JOINT_STIFFNESS_DUAL.md) and [rational checks](verification/one_bolt_45_47_checks.py).
+- [Stage 46 — Rigid-backing limit](docs/46_RIGID_BACKING_LIMIT.md) and [rational checks](verification/one_bolt_45_47_checks.py).
+- [Stage 45 — Direct integral reconstruction](docs/45_DIRECT_INTEGRAL_RECONSTRUCTION.md) and [rational checks](verification/one_bolt_45_47_checks.py).
 - [Stage 44 — Nodal contact error](docs/44_NODAL_CONTACT_ERROR.md) and [rational checks](verification/nodal44_checks.py).
 - [Stage 43 — All-mode contact error](docs/43_ALL_MODE_CONTACT_ERROR.md) and [algebraic checks](verification/hard_contact42_43_checks.py).
 - [Stage 42 — Uniform hard limit](docs/42_UNIFORM_HARD_LIMIT.md) and [algebraic checks](verification/hard_contact42_43_checks.py).
@@ -121,6 +130,6 @@ The strongest current reference bounds are in [Stage 38](docs/38_ENVELOPE_PLACEM
 - [Cell transfer checks](verification/cell_transfer_checks.py): executed symbolic and numerical identities for the radial cell and explicit dual bound.
 - [Singular and site checks](verification/singular_site_checks.py): symbolic configurational integral and rational nineteen-harmonic expansion / Bernstein tests (requires SymPy).
 
-These are research notes reconstructed from the two preceding chat stages, not verbatim UI transcripts or independently peer-reviewed theorems. Equations and numerical tables are retained; interactive figures are represented by their underlying formulas. Stages 3–44 extend the original notes; their final sections distinguish closed formulas, exact convergent solutions and remaining open classifications.
+These are research notes reconstructed from the two preceding chat stages, not verbatim UI transcripts or independently peer-reviewed theorems. Equations and numerical tables are retained; interactive figures are represented by their underlying formulas. Stages 3–47 extend the original notes; their final sections distinguish closed formulas, exact convergent solutions and remaining open classifications.
 
 Related earlier project: [analytical-1](https://github.com/alirezaazimi593-cyber/analytical-1). The partially overlapping periodic model in that repository is distinct from this finite, fully overlapping model.

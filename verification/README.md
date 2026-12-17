@@ -119,3 +119,8 @@ Run `python verification/hard_contact42_43_checks.py` with assertions enabled. E
 ## Stage 44 — Unconditional nodal contact error
 
 Run `python verification/nodal44_checks.py` with assertions enabled. Executed locally during preparation: 5083 exact rational checks (reflected kernel positivity, exact mass, bending factor, threshold algebra). These verify components of the proof and do not compute any new continuum eigenvalue or physical optimal coordinate. See [Stage 44](../docs/44_NODAL_CONTACT_ERROR.md).
+
+
+## Stages 45–47 — Direct integrals, thickness contrast and stiffness dual
+
+Run `python verification/one_bolt_45_47_checks.py` with assertions enabled. Executed locally during preparation: [189, 144, 121] exact rational checks for synthetic distance/slope identities, reduced scalar pencil error, and the two-mode budget certificate, respectively (454 total). These tests do not solve the continuum plate series or evaluate a new physical optimizer. The historical suite was not rerun. See [Stage 45](../docs/45_DIRECT_INTEGRAL_RECONSTRUCTION.md), [Stage 46](../docs/46_RIGID_BACKING_LIMIT.md), [Stage 47](../docs/47_JOINT_STIFFNESS_DUAL.md).
