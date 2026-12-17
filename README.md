@@ -6,6 +6,12 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 
 ## One-bolt status
 
+[Stage 102 — Persistence of compressed contact](docs/102_CONTACT_PERSISTENCE.md) proves finite saturation if a cluster mode has an open contact neighborhood of the pin with strictly positive local pressure density. A local energy iteration retains the point spring and uses the common-field equation inside the shear patch.
+
+[Stage 101 — Area and curve pressure](docs/101_AREA_CURVE_PRESSURE.md) derives the Lebesgue density even on measurable contact without interior and a five-point limiting rule for pressure density along smooth arcs, including the shear-side correction. [Checks](verification/contact101_102.py) cover kernel, jump, work and iteration identities. These are recovery laws for a supplied field. The global free boundary, general zero-flux inverse coefficient, finite closed-form stress, optimal site and full disk constant remain open.
+
+### Stages 99–100
+
 [Stage 100 — Countable contact](docs/100_COUNTABLE_CONTACT.md) proves the bilateral equation for countable strip contact without an end margin. One such hard field gives an isolated pin and the inverse law at any index. For finite ordinary contact, nonidentically zero slopes on both supported ends suffice for the finite matrix reduction.
 
 [Stage 99 — Supported ends](docs/99_SUPPORTED_END.md) eliminates supported-end reaction measures without assuming boundary smoothness. A reflected plate kernel and a three-dimensional spherical average give a weighted pressure bound and an end expansion away from corners. [Checks](verification/end99.py) test the kernel identities. The general distributed-contact eigenproblem, unrestricted inverse coefficient, optimal site and full disk constant remain open.
