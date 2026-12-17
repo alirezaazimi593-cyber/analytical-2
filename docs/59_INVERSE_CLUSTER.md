@@ -112,22 +112,22 @@ There is a scalar test for the hypotheses above, even if $E$ has zero surface me
 On the normalized hard cone let $E_f=\{Q_f=0\}$. This is the graph over $E$ of the unique minimum-work membrane representative. The graph map is bounded linear before restriction by coercivity and the linear shear constraint. For each bending field, subtract its minimizing membrane lift. The work splits orthogonally into condensed work and the squared membrane residual norm, since the residual lies in the homogeneous shear space at hard shear. In these coordinates the squared distance to $E_f$ in the $A$ norm is the sum of the condensed squared distance to $E$ and that residual norm squared. Consequently (59.1) is equivalent to local quadratic growth in the full $A$ norm. Local growth here implies global growth on the normalized hard cone. Indeed a sequence with ratio tending to zero cannot escape to infinity since $Q_f=A-H$ there and every member of $E_f$ has norm $\sqrt H$. On bounded sets such a sequence has $Q_f\to0$, hence has a strongly convergent subsequence to $E_f$ by compactness and equality of norms.
 
 For a continuous functional $f$ on the full normalized hard cone, define
-$
+$$
 B_f(z)=\int_0^1{\bf1}_{\langle{\bf1}_{Q_f[U_t]<u,\ f(U_t)<z}\rangle_t=0}\,du.
-$
+$$
 Here $Q_f$ denotes the fixed full form throughout, independent of the test function. If $z>\min_{E_f} f$, every $u>0$ admits a strict witness by density and $B_f(z)=0$. If $z<\min_{E_f} f$, compactness of minimizing sequences gives $B_f(z)>0$. The endpoint is immaterial. Therefore for $f\ge0$,
-$
+$$
 m(f)=\int_0^\infty {\bf1}_{B_f(z)>0}\,dz=\min_{E_f} f .
-$
+$$
 For signed $f$ apply the same rule to $\exp f$ and take the logarithm. In particular $D(Y)=m(V\mapsto A[Y-V])$ is the squared distance. The growth test is
-$
+$$
 \int_0^1{\bf1}_{\langle{\bf1}_{Q_f[U_t]<\alpha D(U_t)}\rangle_t=0}\,d\alpha>0 .
-$
+$$
 Strict violations are open in the shift parameter and dense trials detect them. This tests positivity of a growth modulus without assuming a lower bound for it.
 
 Finally the supporting ratio on full test fields equals the condensed ratio since the hard critical field is membrane-stationary and every feasible bending test has a membrane lift. For $c\ge0$,
-$
+$$
 F_*>c\quad\Longleftrightarrow\quad
 \left\langle{\bf1}_{m(V\mapsto Q_f(V,Z_v))+c\,a(Z_v)<0}\right\rangle_v>0 .
-$
+$$
 A strict violation must have positive opening and persists by continuity. Integrating the indicator of this test over positive $c$ gives $F_*$ in extended units. This avoids applying an area average directly to a possibly isolated critical direction. As in Stage 57, exact zero comparisons remain essential.

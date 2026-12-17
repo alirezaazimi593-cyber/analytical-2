@@ -77,8 +77,8 @@ The expressions use exact indicators of integrals that can be arbitrarily small.
 ## 6. Optional elementary integrands
 
 Even the zeta evaluation in (57.1) can be replaced by fixed quadratures. For $w$ on the translated segments use [DLMF 25.5.4](https://dlmf.nist.gov/25.5.E4) and [Euler's integral](https://dlmf.nist.gov/5.2.E1):
-$
+$$
 \zeta(w)=\frac{\int_0^\infty e^{-v}v^w/(1+e^{-v})^2\,dv}
 {(1-2^{1-w})\int_0^\infty e^{-v}v^w\,dv}.
-$
+$$
 The denominator is nonzero since $\Re w<1$ and gamma has no zeros. Both integrals converge absolutely. Use $v^w=v^{\Re w}(\cos(\Im w\log v)+i\sin(\Im w\log v))$ and $v=z/(1-z)$ if bounded intervals are preferred. This removes special-function calls without removing quadrature. Cancellation at large imaginary argument makes this substitution unsuitable for naive floating-point evaluation.
