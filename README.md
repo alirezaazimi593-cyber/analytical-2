@@ -6,6 +6,11 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 
 ## One-bolt status
 
+[Stage 120 — Exact upper endpoint from fixed loads](docs/120_FORCE_THRESHOLD.md) · [Stage 121 — Singular neighborhoods in two abstract cones](docs/121_SINGULAR_EXAMPLE.md) · [Symbolic checks](verification/singular120_121.py)
+
+در مدل ورق، رابطهٔ (120.1) حد بالای ضریب را با مسائل کمکی نیروی ثابت تعیین می‌کند. در دو مدل انتزاعی، مجموعهٔ پارامترهای تکین یکسان است و رفتار حدی متفاوت است. این مثال‌ها دربارهٔ ورق واقعی حکم نمی‌دهند. یکتایی عمومی در شاخهٔ شار صفر همچنان باز است.
+
+
 [Stage 119 — Hard projections and singular neighborhoods](docs/119_HARD_ENVELOPE.md) · [Algebra checks](verification/hard119.py)
 
 وجود دنباله‌های (118.4) با معیار (119.1) معادل است. برای شکست قانون مجانبی، شرط قوی‌تر (119.3) نیز لازم است. مسئلهٔ حذف این حالت برای همهٔ هندسه‌ها باز مانده است.
