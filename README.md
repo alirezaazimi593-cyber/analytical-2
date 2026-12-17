@@ -6,6 +6,11 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 
 ## One-bolt status
 
+[Stage 122 — Plate contact at a fixed excess load](docs/122_FIXED_LOAD_CONTACT.md) · [Symbolic checks](verification/fixed_contact122.py)
+
+از معادلهٔ موضعی ورق، رابطهٔ فاصلهٔ نزدیک‌ترین تماس و در حالت واکنش سخت مثبت، توان کاهش قطر مجموعهٔ تماس استخراج شد. بخش چهارم کران تازه‌ای برای ضریب مجانبی می‌دهد. اثبات یکتایی برای همهٔ هندسه‌ها همچنان باز است.
+
+
 [Stage 120 — Exact upper endpoint from fixed loads](docs/120_FORCE_THRESHOLD.md) · [Stage 121 — Singular neighborhoods in two abstract cones](docs/121_SINGULAR_EXAMPLE.md) · [Symbolic checks](verification/singular120_121.py)
 
 در مدل ورق، رابطهٔ (120.1) حد بالای ضریب را با مسائل کمکی نیروی ثابت تعیین می‌کند. در دو مدل انتزاعی، مجموعهٔ پارامترهای تکین یکسان است و رفتار حدی متفاوت است. این مثال‌ها دربارهٔ ورق واقعی حکم نمی‌دهند. یکتایی عمومی در شاخهٔ شار صفر همچنان باز است.
