@@ -6,6 +6,11 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 
 ## One-bolt status
 
+[Stage 118 — Logarithmic hard repair](docs/118_LOG_REPAIR.md) · [Symbolic checks](verification/log_repair118.py)
+
+در شاخهٔ شار صفر، برآورد جدید یکتایی ضریب جملهٔ معکوس سختی را با شرط رشد ضعیف‌تر از رشد درجهٔ دوم ثابت می‌کند. رابطهٔ (118.4) شرط لازم برای شکست نتیجه را بیان می‌کند. حذف این امکان در تمام حالت‌های تباهیده هنوز باز است.
+
+
 **[راهنمای فارسی حل تحلیلی تک‌پیچ](docs/ONE_BOLT_FA.md)**
 
 [Stage 115 — Analytical forward solution](docs/115_ANALYTICAL_SOLUTION.md) gives a convergent polynomial-moment expression for the critical stress and load at every admissible site. [Stage 116 — Fields and contact](docs/116_FIELD_AND_CONTACT.md) reconstructs all normalized winners, contact and free boundary, pressure and both force observations, optimal locations and saturation. The solution uses ordered limits and accommodates ties.
