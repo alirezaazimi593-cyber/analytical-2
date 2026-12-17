@@ -6,6 +6,14 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 
 ## One-bolt status
 
+[Stage 114 — Physical transfer](docs/114_PHYSICAL_TRANSFER.md) gives a universal stress-matching radius for the signed-disk comparison at nonzero normal flux. Using 13 times the spring length gives less than 0.5% limiting relative error in the leading stress loss. It also derives the signed-disk pin reaction scaling and a contact sector for the comparison problem.
+
+[Stage 113 — Contact localization](docs/113_CELL_LOCALIZATION.md) bounds the cell reaction and excludes unit-circle contact for sin(|angle|/2) at least 0.28. [Stage 112 — Complete bounds](docs/112_COMPLETE_CELL_BOUNDS.md) proves convergence of finite lower and upper programs for the unrestricted disk. [Stage 110 — Exterior polynomial](docs/110_EXTERIOR_POLYNOMIAL.md) and [Stage 111 — Ten-pair dual](docs/111_TEN_PAIR_BOUND.md) certify the strict interval **0.782994211125 < C_disk < 0.788735528675**.
+
+Run the linked standard Python checks for the [lower](verification/disk110.py), [upper](verification/disk111.py) and [derived bounds](verification/disk112.py) with assertions enabled. The exact cell value, finite general field and free boundary, unrestricted zero-flux inverse coefficient and general optimal site remain open.
+
+### Stages 107–109
+
 [Stage 109 — Physical circle work](docs/109_PHYSICAL_CIRCLE.md) derives both one-sided radius derivatives at ties and proves uniform convergence of the circle work over all signed-disk winners.
 
 [Stage 108 — Shape derivative](docs/108_RELEASE_SHAPE.md) gives the first variation for arbitrary smooth deformations of the unit release disk. Positive nonatomic pressure must occur on the circle. [Stage 107 — Global balances](docs/107_DISK_BALANCES.md) identifies total reaction, pressure tails and energy partition. [Checks](verification/shape107_108.py) cover transport signs and scaling. The cell constant is represented by circle work but remains unevaluated. General finite closed-form deformation, free boundary, optimum placement and unrestricted zero-flux inverse uniqueness remain open.
