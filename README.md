@@ -6,6 +6,12 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 
 ## One-bolt status
 
+[Stage 105 — Pinned index](docs/105_PINNED_INDEX.md) proves the inverse law at zero flux for one negative direction on the pinned space in the absence of feasible full neutral modes, with further sign and neutral cases. This includes a two-negative-direction full-space test and its singular compression endpoint.
+
+[Stage 106 — Eight displacement samples](docs/106_EIGHT_SAMPLES.md) derives a finite inverse formula for the width root on a symmetric physical subfamily. It transfers the Stage 69 mixed-tower exclusion to any universal forward displacement formula in that class. [Checks](verification/pinned105_106.py) test the comparison identities and sample reconstruction. General forward field and boundary evaluation, unrestricted inverse uniqueness, optimum placement and the full disk constant remain open.
+
+### Stages 103–104
+
 [Stage 103 — Dual displacement enclosures](docs/103_DUAL_FIELD.md) converts the finite stress witnesses into simultaneous energy and displacement bounds for all critical modes, including ties. The outer sets converge to the normalized winning set without a supplied stress or direction.
 
 [Stage 104 — Explicit contact disks](docs/104_CONTACT_DISKS.md) derives a fourth-power opening threshold, a common-curvature averaging bound and local free-boundary enclosures in positive forcing regions. [Checks](verification/field103_104.py) cover algebra, iteration and radial moments. These constructions still require refinement. A finite general deformation and free-boundary formula, unconditional zero-flux inverse coefficient, optimal site and full disk constant remain open.
