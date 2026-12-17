@@ -114,3 +114,8 @@ Executed exact rational local Airy energy / degree-15 Bernstein checks in separa
 ## Stages 42–43 — Uniform hard limit and pressure-free contact error
 
 Run `python verification/hard_contact42_43_checks.py` with assertions enabled. Executed locally during the preparation of this update: 1380 rational checks (cutoff, matrix order, quadratic identity, quotient, synthetic cone projection), 999 floating-point cap geometry checks, and safe constant comparisons. The checks do not validate the general continuum response, contact boundary or physical optimal coordinates. The historical suite was not rerun. See [Stage 42](../docs/42_UNIFORM_HARD_LIMIT.md) and [Stage 43](../docs/43_ALL_MODE_CONTACT_ERROR.md).
+
+
+## Stage 44 — Unconditional nodal contact error
+
+Run `python verification/nodal44_checks.py` with assertions enabled. Executed locally during preparation: 5083 exact rational checks (reflected kernel positivity, exact mass, bending factor, threshold algebra). These verify components of the proof and do not compute any new continuum eigenvalue or physical optimal coordinate. See [Stage 44](../docs/44_NODAL_CONTACT_ERROR.md).

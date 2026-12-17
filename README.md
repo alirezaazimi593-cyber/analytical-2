@@ -6,6 +6,8 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 
 ## One-bolt status
 
+[Stage 44 — Unconditional contact-grid error](docs/44_NODAL_CONTACT_ERROR.md) proves an explicit a priori continuum stress error for nodal contact relaxation without pressure or spectral-index assumptions: O(2^(-j/4)) at fixed finite normal stiffness and O(1/j) uniformly across finite and hard normal/shear stiffnesses on dyadic level j. Site, contact and response errors are separated. Exact general coordinates and free boundary still require limits.
+
 [Stage 43 — Pressure-free contact error](docs/43_ALL_MODE_CONTACT_ERROR.md) gives a spherical integral certificate for uniform directional contact error and direct stress intervals at arbitrary spectral index, with both hard rows and no pressure mass assumption. Finite-tolerance global stress recovery is conditional on certified response evaluation. Exact continuum location and free boundary still use limits.
 
 [Stage 42 — Uniform hard limit](docs/42_UNIFORM_HARD_LIMIT.md) proves a conservative, explicit O(1/log n) upper error for hard normal approximation, uniform in site and physical shear stiffness, including active contact and ties. It gives a joint hard-shear bound, a tied-disk approximation, an exact all-index limsup inverse-normal-stiffness criterion and the pointwise hard-shear first-order force coefficient. The sharp general normal exponent and exact coordinates remain open.
@@ -74,6 +76,7 @@ The strongest current reference bounds are in [Stage 38](docs/38_ENVELOPE_PLACEM
 - [Stage 22 — Common-mode compliance and optimal placement](docs/22_COMMON_MODE_PLACEMENT.md): closed shear elimination for both contact signs, an inverse placement law and sharper strong-stiffness bounds of 191 < x < 392 mm, |y| < 66 mm and 0.523 < optimal stress < 0.590 MPa.
 - [Stage 23 — One bolt at the common stress](docs/23_ONE_BOLT_COMMON_POLE.md): common-stress shear threshold, finite-face stiffness paths, critical-ray count and sharper placement exclusions.
 - [Stage 24 — One-bolt series](docs/24_ONE_BOLT_SERIES.md): root-free stress series, coordinate selection, all tied locations and contact-field reconstruction.
+- [Stage 44 — Nodal contact error](docs/44_NODAL_CONTACT_ERROR.md) and [rational checks](verification/nodal44_checks.py).
 - [Stage 43 — All-mode contact error](docs/43_ALL_MODE_CONTACT_ERROR.md) and [algebraic checks](verification/hard_contact42_43_checks.py).
 - [Stage 42 — Uniform hard limit](docs/42_UNIFORM_HARD_LIMIT.md) and [algebraic checks](verification/hard_contact42_43_checks.py).
 - [Stage 41 — Interval recovery](docs/41_INTERVAL_RECOVERY.md) and [rational moment tests](verification/locations41.py).
@@ -118,6 +121,6 @@ The strongest current reference bounds are in [Stage 38](docs/38_ENVELOPE_PLACEM
 - [Cell transfer checks](verification/cell_transfer_checks.py): executed symbolic and numerical identities for the radial cell and explicit dual bound.
 - [Singular and site checks](verification/singular_site_checks.py): symbolic configurational integral and rational nineteen-harmonic expansion / Bernstein tests (requires SymPy).
 
-These are research notes reconstructed from the two preceding chat stages, not verbatim UI transcripts or independently peer-reviewed theorems. Equations and numerical tables are retained; interactive figures are represented by their underlying formulas. Stages 3–43 extend the original notes; their final sections distinguish closed formulas, exact convergent solutions and remaining open classifications.
+These are research notes reconstructed from the two preceding chat stages, not verbatim UI transcripts or independently peer-reviewed theorems. Equations and numerical tables are retained; interactive figures are represented by their underlying formulas. Stages 3–44 extend the original notes; their final sections distinguish closed formulas, exact convergent solutions and remaining open classifications.
 
 Related earlier project: [analytical-1](https://github.com/alirezaazimi593-cyber/analytical-1). The partially overlapping periodic model in that repository is distinct from this finite, fully overlapping model.
