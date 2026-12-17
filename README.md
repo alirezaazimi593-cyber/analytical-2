@@ -6,6 +6,14 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 
 ## One-bolt status
 
+**[راهنمای فارسی حل تحلیلی تک‌پیچ](docs/ONE_BOLT_FA.md)**
+
+[Stage 115 — Analytical forward solution](docs/115_ANALYTICAL_SOLUTION.md) gives a convergent polynomial-moment expression for the critical stress and load at every admissible site. [Stage 116 — Fields and contact](docs/116_FIELD_AND_CONTACT.md) reconstructs all normalized winners, contact and free boundary, pressure and both force observations, optimal locations and saturation. The solution uses ordered limits and accommodates ties.
+
+[Stage 117 — Evaluation](docs/117_EVALUATION.md) includes a [finite-degree Python evaluator](verification/one_bolt_ritz.py), [tests](verification/check_115_117.py), a two-sided analytical stopping rule and the complete inverse-scaling cluster interval. The code approximates a single mode at a specified site. Its fixed-degree zero set is not the continuum boundary. Equality of the inverse-scaling endpoints at every degenerate zero-flux site remains unresolved.
+
+### Stages 110–114
+
 [Stage 114 — Physical transfer](docs/114_PHYSICAL_TRANSFER.md) gives a universal stress-matching radius for the signed-disk comparison at nonzero normal flux. Using 13 times the spring length gives less than 0.5% limiting relative error in the leading stress loss. It also derives the signed-disk pin reaction scaling and a contact sector for the comparison problem.
 
 [Stage 113 — Contact localization](docs/113_CELL_LOCALIZATION.md) bounds the cell reaction and excludes unit-circle contact for sin(|angle|/2) at least 0.28. [Stage 112 — Complete bounds](docs/112_COMPLETE_CELL_BOUNDS.md) proves convergence of finite lower and upper programs for the unrestricted disk. [Stage 110 — Exterior polynomial](docs/110_EXTERIOR_POLYNOMIAL.md) and [Stage 111 — Ten-pair dual](docs/111_TEN_PAIR_BOUND.md) certify the strict interval **0.782994211125 < C_disk < 0.788735528675**.
