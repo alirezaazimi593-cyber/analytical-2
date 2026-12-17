@@ -6,6 +6,16 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 
 ## One-bolt status
 
+[Stage 60 — Pressure collapse](docs/60_PRESSURE_COLLAPSE.md) obtains the unique inverse coefficient at any index under a lower support condition on the hard stress as the normal point moves inside a **fixed** shear patch. This bypasses the Stage 59 growth assumption. It covers almost every independent pin position on the finite-force branch. It does not imply an almost-everywhere result on the coincident moving-patch diagonal.
+
+[Stage 61 — Integral-free order formulas](docs/61_ORDER_FORMULAS.md) removes definite integrals and explicit real zero tests for stress, placement, mode probes, contact-boundary distance, interior pressure and cluster endpoints. It uses nested monotone series. A physical placement jump rules out a globally continuous exact selector, even for strictly positive finite stiffnesses. This does not exclude all discontinuous special functions.
+
+[Stage 62 — Cluster obstruction](docs/62_CLUSTER_OBSTRUCTION.md) constructs a convex-cone example with a unique normalized hard mode and positive finite force but distinct inverse cluster endpoints. It identifies a limitation of abstract arguments, not a counterexample for the plates.
+
+[Checks for 60–62](verification/pressure60_61.py) exercise kernel identities and samples, exact polynomial work, pressure masks and synthetic cone scales. The proofs are research drafts. A finite, series-free general evaluation and universal inverse-coefficient uniqueness for the physical coincident bolt at degenerate sites remain unresolved.
+
+### Stages 57–59
+
 [Stage 59 — Inverse-stiffness coefficient and cluster values](docs/59_INVERSE_CLUSTER.md) proves the inverse law at every index under quadratic growth about the whole hard critical set. It gives a finite-saturation result under that condition, integral tests for growth and the force supremum, and unconditional formulas for both endpoints of the coefficient's cluster interval. Equality of those endpoints for every plate remains unproved.
 
 [Stage 58 — Contact geometry and pressure](docs/58_PRESSURE_MEASURE.md) gives the full relative contact boundary, interior pressure measure on open rectangles, and signed shear and supporting normal reactions for each mode, including singular pressure. These are quadratures with exact comparisons.
