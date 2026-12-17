@@ -6,6 +6,8 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 
 ## One-bolt status
 
+[Stage 38 — Quadratic placement accuracy](docs/38_ENVELOPE_PLACEMENT.md) gives a mode-independent placement error bound with certified site intervals, a three-trial dual and a separate degree-22 improvement of the reference stress and site exclusions. Exact general coordinates and the full contact boundary remain open.
+
 [Stage 37 — Transport and quadratic placement bounds](docs/37_QUADRATIC_PLACEMENT.md) proves semiconcavity of the continuum site stress for all modeled stiffnesses, gives a three-slope optimality test and reduces a finite upper placement envelope to line intersections. Equation (37.6) transfers adaptive contact compression to a direct stress bound under a single low mode and finite dual masses. General finite closed-form placement is still open.
 
 [Stage 36 — Positive contact quadrature](docs/36_POSITIVE_CONTACT_QUADRATURE.md) gives a finite matrix stress certificate conditional on continuum response entries. For finite positive pressure it proves a squared support error bound of order $N^{-2}$ with at most $33N$ nodes per direction. The general finite closed-form optimum remains open.
@@ -30,7 +32,7 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 
 [Stage 26 — General one-bolt theorem](docs/26_GENERAL_ONE_BOLT.md) applies to arbitrary dimensions and thickness ratios in the fully overlapping rectangular family. It proves a strict common-sector ceiling for unequal thickness, eliminates the common field across its first pole and gives inverse stiffness tests even with multiple negative individual-plate modes. Spatial contact and general optimal coordinates still require a continuum calculation.
 
-The strongest current placement bounds are in [Stage 23](docs/23_ONE_BOLT_COMMON_POLE.md). For the reference plates and normal stiffness at least 100000 N/mm and axial shear stiffness at least 500000 N/mm, including hard limits, the optimum stress lies strictly between 0.523 and 0.583 MPa. Every optimal point has 195 < x < 388 mm and |y| < 61 mm. The site (325,0) is a lower-bound witness only.
+The strongest current reference bounds are in [Stage 38](docs/38_ENVELOPE_PLACEMENT.md), extending [Stage 23](docs/23_ONE_BOLT_COMMON_POLE.md). For the reference plates and normal stiffness at least 100000 N/mm and axial shear stiffness at least 500000 N/mm, including hard limits, the optimum stress lies strictly between 0.523 and 0.582 MPa. Every optimal point has 196 < x < 388 mm and |y| < 60 mm. The site (325,0) is a lower-bound witness only.
 
 [Stage 24](docs/24_ONE_BOLT_SERIES.md) gives exact series for box stresses, optimizer coordinates with ties, and signed critical fields. These involve infinite limits. The finite closed-form continuum optimizer, the evaluated hard-pin contact boundary and the full weak-jump root classification are still open. No uniqueness is assumed.
 
@@ -62,6 +64,7 @@ The strongest current placement bounds are in [Stage 23](docs/23_ONE_BOLT_COMMON
 - [Stage 22 — Common-mode compliance and optimal placement](docs/22_COMMON_MODE_PLACEMENT.md): closed shear elimination for both contact signs, an inverse placement law and sharper strong-stiffness bounds of 191 < x < 392 mm, |y| < 66 mm and 0.523 < optimal stress < 0.590 MPa.
 - [Stage 23 — One bolt at the common stress](docs/23_ONE_BOLT_COMMON_POLE.md): common-stress shear threshold, finite-face stiffness paths, critical-ray count and sharper placement exclusions.
 - [Stage 24 — One-bolt series](docs/24_ONE_BOLT_SERIES.md): root-free stress series, coordinate selection, all tied locations and contact-field reconstruction.
+- [Stage 38 — Envelope placement](docs/38_ENVELOPE_PLACEMENT.md), [interval placement calculator](verification/envelope38.py) and [reference checker](verification/refine38.py).
 - [Stage 37 — Quadratic placement bounds](docs/37_QUADRATIC_PLACEMENT.md) and [rational vertex calculator](verification/placement37.py).
 - [Stage 36 — Positive contact quadrature](docs/36_POSITIVE_CONTACT_QUADRATURE.md) and [rational recombination code](verification/pressure36.py).
 - [Stage 35 — Finite expansions and shear tail](docs/35_FINITE_RANK_OBSTRUCTION.md) and [checks](verification/rank35.py).
@@ -100,6 +103,6 @@ The strongest current placement bounds are in [Stage 23](docs/23_ONE_BOLT_COMMON
 - [Cell transfer checks](verification/cell_transfer_checks.py): executed symbolic and numerical identities for the radial cell and explicit dual bound.
 - [Singular and site checks](verification/singular_site_checks.py): symbolic configurational integral and rational nineteen-harmonic expansion / Bernstein tests (requires SymPy).
 
-These are research notes reconstructed from the two preceding chat stages, not verbatim UI transcripts or independently peer-reviewed theorems. Equations and numerical tables are retained; interactive figures are represented by their underlying formulas. Stages 3–37 extend the original notes; their final sections distinguish closed formulas, exact convergent solutions and remaining open classifications.
+These are research notes reconstructed from the two preceding chat stages, not verbatim UI transcripts or independently peer-reviewed theorems. Equations and numerical tables are retained; interactive figures are represented by their underlying formulas. Stages 3–38 extend the original notes; their final sections distinguish closed formulas, exact convergent solutions and remaining open classifications.
 
 Related earlier project: [analytical-1](https://github.com/alirezaazimi593-cyber/analytical-1). The partially overlapping periodic model in that repository is distinct from this finite, fully overlapping model.
