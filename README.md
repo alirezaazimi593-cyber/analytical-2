@@ -6,6 +6,8 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 
 ## One-bolt status
 
+[Stage 37 — Transport and quadratic placement bounds](docs/37_QUADRATIC_PLACEMENT.md) proves semiconcavity of the continuum site stress for all modeled stiffnesses, gives a three-slope optimality test and reduces a finite upper placement envelope to line intersections. Equation (37.6) transfers adaptive contact compression to a direct stress bound under a single low mode and finite dual masses. General finite closed-form placement is still open.
+
 [Stage 36 — Positive contact quadrature](docs/36_POSITIVE_CONTACT_QUADRATURE.md) gives a finite matrix stress certificate conditional on continuum response entries. For finite positive pressure it proves a squared support error bound of order $N^{-2}$ with at most $33N$ nodes per direction. The general finite closed-form optimum remains open.
 
 [Stage 35 — Finite expansions and the shear tail](docs/35_FINITE_RANK_OBSTRUCTION.md) proves strict stress error for every fixed polynomial trial space. Nonzero axial shear requires infinite separation rank at patch corners, and an active normal force obstructs finite gap rank at the bolt. Equations (35.2)–(35.3) bound omitted bending energy. These results leave general finite closed-form placement open.
@@ -60,6 +62,7 @@ The strongest current placement bounds are in [Stage 23](docs/23_ONE_BOLT_COMMON
 - [Stage 22 — Common-mode compliance and optimal placement](docs/22_COMMON_MODE_PLACEMENT.md): closed shear elimination for both contact signs, an inverse placement law and sharper strong-stiffness bounds of 191 < x < 392 mm, |y| < 66 mm and 0.523 < optimal stress < 0.590 MPa.
 - [Stage 23 — One bolt at the common stress](docs/23_ONE_BOLT_COMMON_POLE.md): common-stress shear threshold, finite-face stiffness paths, critical-ray count and sharper placement exclusions.
 - [Stage 24 — One-bolt series](docs/24_ONE_BOLT_SERIES.md): root-free stress series, coordinate selection, all tied locations and contact-field reconstruction.
+- [Stage 37 — Quadratic placement bounds](docs/37_QUADRATIC_PLACEMENT.md) and [rational vertex calculator](verification/placement37.py).
 - [Stage 36 — Positive contact quadrature](docs/36_POSITIVE_CONTACT_QUADRATURE.md) and [rational recombination code](verification/pressure36.py).
 - [Stage 35 — Finite expansions and shear tail](docs/35_FINITE_RANK_OBSTRUCTION.md) and [checks](verification/rank35.py).
 - [Stage 34 — Joint solution test](docs/34_JOINT_SOLUTION_TEST.md) and [rational plate probe checks](verification/probes34.py).
@@ -97,6 +100,6 @@ The strongest current placement bounds are in [Stage 23](docs/23_ONE_BOLT_COMMON
 - [Cell transfer checks](verification/cell_transfer_checks.py): executed symbolic and numerical identities for the radial cell and explicit dual bound.
 - [Singular and site checks](verification/singular_site_checks.py): symbolic configurational integral and rational nineteen-harmonic expansion / Bernstein tests (requires SymPy).
 
-These are research notes reconstructed from the two preceding chat stages, not verbatim UI transcripts or independently peer-reviewed theorems. Equations and numerical tables are retained; interactive figures are represented by their underlying formulas. Stages 3–36 extend the original notes; their final sections distinguish closed formulas, exact convergent solutions and remaining open classifications.
+These are research notes reconstructed from the two preceding chat stages, not verbatim UI transcripts or independently peer-reviewed theorems. Equations and numerical tables are retained; interactive figures are represented by their underlying formulas. Stages 3–37 extend the original notes; their final sections distinguish closed formulas, exact convergent solutions and remaining open classifications.
 
 Related earlier project: [analytical-1](https://github.com/alirezaazimi593-cyber/analytical-1). The partially overlapping periodic model in that repository is distinct from this finite, fully overlapping model.
