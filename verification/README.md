@@ -174,3 +174,8 @@ Run `python verification/one_bolt_93_95_checks.py` (SymPy, standard-library Frac
 ## Stages 96–98
 
 Run `python verification/one_bolt_96_98_checks.py` (SymPy and mpmath). The corresponding local execution passed 16 symbolic identities (free-edge Fourier ODE, moment and shear traces, centered-difference coefficient, two end-weight limits, ten Bernstein identities), and evaluated the fixed circle-probe upper expression at 65-digit working precision. The budget has the independent exact proof in Stage 98; its displayed decimal and the upper decimal are not outward-rounded intervals. These tests are algebraic checks, not a continuum plate solve, proof of global end regularity, or independent review of the analytic theorems. Historical tests were not rerun.
+
+
+## Stages 123–125
+
+Run `python verification/one_bolt_123_125.py` (SymPy, Fraction). Local execution passed 86 checks (five symbolic identities and 81 rational square-completion cases). They check the ratio 3, outer profile coefficient, interval quadratic and missing-opening band algebra, not the continuum projection, the earlier classification theorems, the existence of a zero-flux obstruction, or independent proof review. Historical tests were not rerun. The general degenerate zero-flux uniqueness remains open.

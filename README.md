@@ -6,6 +6,11 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 
 ## One-bolt status
 
+[Stage 125 — Inverse-scale completeness of fixed-load projections](docs/125_PROJECTED_ENDPOINTS.md) · [Stage 124 — Outer pressure-cluster profile and nearby singularity](docs/124_CLUSTER_PROFILE.md) · [Stage 123 — Actual coexistence](docs/123_PRESSURE_AND_PLACEMENT.md) · [Checks](verification/one_bolt_123_125.py)
+
+در شاخه شار غیرصفر، تمرکز فشار و افت تنش ناشی از انتقال نقطه نرمال به نزدیک‌ترین تماس هم‌زمان رخ می‌دهند و نسبت افت به افت فنر به ۳ می‌رسد؛ وجود یک خانواده واقعی با سختی برشی مثبت نیز اثبات شده است. در شاخه شار صفر با واکنش سخت مثبت، شکل بیرونی خوشه فشار و کران شار در نقاط جابه‌جاشده استخراج شد. مرحله ۱۲۵ نمایش هر دو حد بالا و پایین ضریب معکوس را به خانواده مسائل محدب نیروی ثابت با پارامترهای متناهی کاهش می‌دهد، با خطای مطلق صفر در مقیاس معکوس. عدم یکتایی مستلزم مؤلفه‌های منفی جدا از هم و شکاف در مقیاس بازشدگی است. اثبات حذف این حالت برای تمام ورق‌های ناهم‌ضخامت هنوز باز است. هیچ شرط جواب بسته در این مراحل اعمال نشده است.
+
+
 [Stage 122 — Plate contact at a fixed excess load](docs/122_FIXED_LOAD_CONTACT.md) · [Symbolic checks](verification/fixed_contact122.py)
 
 از معادلهٔ موضعی ورق، رابطهٔ فاصلهٔ نزدیک‌ترین تماس و در حالت واکنش سخت مثبت، توان کاهش قطر مجموعهٔ تماس استخراج شد. بخش چهارم کران تازه‌ای برای ضریب مجانبی می‌دهد. اثبات یکتایی برای همهٔ هندسه‌ها همچنان باز است.
