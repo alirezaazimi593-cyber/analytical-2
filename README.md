@@ -6,6 +6,16 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 
 ## One-bolt status
 
+[Stage 59 — Inverse-stiffness coefficient and cluster values](docs/59_INVERSE_CLUSTER.md) proves the inverse law at every index under quadratic growth about the whole hard critical set. It gives a finite-saturation result under that condition, integral tests for growth and the force supremum, and unconditional formulas for both endpoints of the coefficient's cluster interval. Equality of those endpoints for every plate remains unproved.
+
+[Stage 58 — Contact geometry and pressure](docs/58_PRESSURE_MEASURE.md) gives the full relative contact boundary, interior pressure measure on open rectangles, and signed shear and supporting normal reactions for each mode, including singular pressure. These are quadratures with exact comparisons.
+
+[Stage 57 — One-parameter trial](docs/57_UNIVERSAL_TRIAL.md) replaces the Stage 45 trial series by fixed definite integrals using zeta universality and an irrational frequency curve. Equations (57.2) and (57.3) give stress and maximizing coordinates for arbitrary rectangular dimensions with normal and physical shear stiffness. Section 6 gives an option using elementary integrands alone.
+
+[Checks for 57–59](verification/universal57_59.py) exercise trial derivatives, constraints, kernel integrals, line pressure, interval identities and synthetic tied modes. The proofs are research drafts. The integral expressions require exact zero tests and give neither a conventional quadrature-free closed form nor a practical finite-precision solver.
+
+### Stages 54–56
+
 [Stage 56 — Joint site and stiffness limit](docs/56_JOINT_SITE_LIMIT.md) gives the simultaneous first variation for a moving bolt, normal compliance and physical shear compliance. It gives the reoptimized leading loss for sharp hard maxima (a dual with at most three active modes) or equal losses at each maximizing site. The base sites still require evaluation.
 
 [Stage 55 — Moving hard comparison](docs/55_MOVING_HARD_COMPARISON.md) derives the matching fixed-site square-root stress coefficient at every spectral index, including ties, physical shear and the common pole. It gives the opening, normal force and, for positive coefficient, the nearest-contact release distance. A zero coefficient leaves a finer-scale problem.
@@ -16,7 +26,7 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 
 ### Earlier results in chronological context
 
-Open statements below describe the scope at each earlier stage. Stages 54–56 supersede the corresponding scale, classification and transfer qualifications.
+Open statements below describe the scope at each earlier stage. Stages 54–59 supersede the corresponding scale, classification and transfer qualifications.
 
 [Stage 53 — Sharp slit transfer with physical shear](docs/53_SHEAR_SLIT_TRANSFER.md) completes the matching upper transfer in the one-negative-free-mode interval under a nonzero strong slit hypothesis. It handles either carrier sign and ties when every active ray is classified as a slit or finite-force ray, gives the sharp normal deficit coefficient including physical shear, and the universal local release length. The scale bound and higher-index upper transfer remain open.
 
