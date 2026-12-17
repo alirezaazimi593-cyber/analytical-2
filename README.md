@@ -6,6 +6,12 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 
 ## One-bolt status
 
+[Stage 100 — Countable contact](docs/100_COUNTABLE_CONTACT.md) proves the bilateral equation for countable strip contact without an end margin. One such hard field gives an isolated pin and the inverse law at any index. For finite ordinary contact, nonidentically zero slopes on both supported ends suffice for the finite matrix reduction.
+
+[Stage 99 — Supported ends](docs/99_SUPPORTED_END.md) eliminates supported-end reaction measures without assuming boundary smoothness. A reflected plate kernel and a three-dimensional spherical average give a weighted pressure bound and an end expansion away from corners. [Checks](verification/end99.py) test the kernel identities. The general distributed-contact eigenproblem, unrestricted inverse coefficient, optimal site and full disk constant remain open.
+
+### Stages 96–98
+
 [Stage 98 — Circle-probe disk upper certificate](docs/98_CIRCLE_PROBE_DISK.md) uses affine-annihilating paired observations on the actual release circle and a finite concave quadratic dual. The new exact upper expression evaluates to approximately 0.7888339346 (previous 0.8001539429); the Stage 95 lower expression remains. The decimal upper evaluation is not outward rounded.
 
 [Stage 97 — Free-edge contact](docs/97_FREE_EDGE_CONTACT.md) derives the local half-plane free-edge Green symbol and excludes ordinary positive pressure atoms on the open free edges for all stiffnesses and indices, including away from infinite-force hard pins. It extends Stage 93's finite-contact matrix certificate to free-edge zeros under the stated end margin and gives another pressure-free criterion under C² end regularity. A global weighted-zero-set reduction explicitly retains the possible end slope constraints. A single pressure-free hard field with isolated pin gives the all-index inverse law. Universal end regularity and contact topology are not asserted.
