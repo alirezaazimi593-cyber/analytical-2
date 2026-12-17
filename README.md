@@ -6,6 +6,12 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 
 ## One-bolt status
 
+[Stage 109 — Physical circle work](docs/109_PHYSICAL_CIRCLE.md) derives both one-sided radius derivatives at ties and proves uniform convergence of the circle work over all signed-disk winners.
+
+[Stage 108 — Shape derivative](docs/108_RELEASE_SHAPE.md) gives the first variation for arbitrary smooth deformations of the unit release disk. Positive nonatomic pressure must occur on the circle. [Stage 107 — Global balances](docs/107_DISK_BALANCES.md) identifies total reaction, pressure tails and energy partition. [Checks](verification/shape107_108.py) cover transport signs and scaling. The cell constant is represented by circle work but remains unevaluated. General finite closed-form deformation, free boundary, optimum placement and unrestricted zero-flux inverse uniqueness remain open.
+
+### Stages 105–106
+
 [Stage 105 — Pinned index](docs/105_PINNED_INDEX.md) proves the inverse law at zero flux for one negative direction on the pinned space in the absence of feasible full neutral modes, with further sign and neutral cases. This includes a two-negative-direction full-space test and its singular compression endpoint.
 
 [Stage 106 — Eight displacement samples](docs/106_EIGHT_SAMPLES.md) derives a finite inverse formula for the width root on a symmetric physical subfamily. It transfers the Stage 69 mixed-tower exclusion to any universal forward displacement formula in that class. [Checks](verification/pinned105_106.py) test the comparison identities and sample reconstruction. General forward field and boundary evaluation, unrestricted inverse uniqueness, optimum placement and the full disk constant remain open.
