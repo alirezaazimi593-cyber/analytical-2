@@ -61,11 +61,11 @@ certifies strict improvement at **every** greater intensity, including the hard 
 
 ## 3. A necessary displacement of plateau modes
 
-At any finite positive plateau, $m_2<m_1\le0$ is mandatory in the gap orientation. Moreover
+At a finite positive intensity with the same stress at a strictly lower intensity, $m_2<m_1\le0$ is mandatory in the gap orientation. Moreover
 $$
 \frac{m_1}{m_2}=\frac{r_2(a_2\mu-\lambda)}{r_1(\lambda-\lambda_T)}\in[0,1).
 $$
-Thus a computed plateau attributed to a mode with positive first thin-sheet coefficient contradicts this model on the stated scaling ray. This provides a mechanical check independent of the small-stiffness estimate.
+Thus a computed plateau attributed to a mode with positive first thin-sheet coefficient contradicts this model on the stated scaling ray. At the first point of the plateau the argument guarantees at least one such winner by carrying a later winner back. For a claim about every tied winner there, check the left derivative as in [Stage 211](211_SATURATION_PROFILE.md). This provides a mechanical check independent of the small-stiffness estimate.
 
 ## 4. Final winning sets also nest for unequal sheets
 

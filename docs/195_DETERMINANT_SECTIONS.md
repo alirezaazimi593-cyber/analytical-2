@@ -22,6 +22,8 @@ For two competing sites or arrays with such admissible modes at the same z, impo
 
 ## A stiffness formula for one independently varied row
 
+This formula assumes the remaining work is exactly $s l^2$ with l and the base independent of s. For one variable physical transverse weight after translation elimination use the effective coefficient and inverse in [Stage 211](211_SATURATION_PROFILE.md). With other finite transverse weights of total B positive the coefficient of the difference from their weighted mean is $sB/(s+B)$.
+
 Absorb all other rows into the base A and restrict the hard equalities first. With one remaining reading l, scalar stiffness s and a simple new base winner V, put $b=lV$, $a=lR_zl^*$ and $\Delta=z-\lambda_0>0$. The scalar condition is
 $$
 \boxed{s=\Delta/(b^2-\Delta a)}

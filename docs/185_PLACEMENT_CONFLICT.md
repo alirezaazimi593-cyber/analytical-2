@@ -30,7 +30,7 @@ b_P[v+h]\ge
 \left[\sqrt{m(P)}\sqrt{G[v]}-\sqrt C r\right]_+^2
 \ge m(P)(1-r^2/\alpha)-2\sqrt{C m(P)}r.
 $$
-Minimize the resulting quadratic in $r$. This proves the estimate without assuming the winning mode is differentiable or isolated. Since $m\le C\alpha$, $t C\le\delta/2$ gives a uniform error at most $2t^2C^2\alpha/\delta$. In particular sites with $m(P)<\max m-2t C^2\alpha/\delta$ cannot be optimal. Use the full Stage 184 hierarchy outside this range.
+Minimize the resulting quadratic in $r$. This proves the estimate without assuming the winning mode is differentiable or isolated. Since $m\le C\alpha$, $t C\le\delta/2$ gives a uniform error at most $2t^2C^2\alpha/\delta$. In particular, for $t>0$, sites with $m(P)<\max m-2t C^2\alpha/\delta$ cannot be optimal. Use the full Stage 184 hierarchy outside this range.
 
 ## 2. The cost of committing to an order
 

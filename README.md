@@ -1,8 +1,24 @@
-# Analytical-2 — Buckling of fully overlapping plates
+# Analytical-2 — Unilateral buckling of overlapping plates
 
-A new research track for two coincident rectangular plates of equal plan dimensions and potentially unequal thickness, under longitudinal compression, simply supported transverse ends (hinge/roller in plane) and free longitudinal edges.
+The main model uses two coincident rectangular plates of equal plan dimensions and potentially unequal thickness, under longitudinal compression, simply supported transverse ends (hinge/roller in plane) and free longitudinal edges.
 
 The work retains the full plate fields, frictionless unilateral contact and strictly interior discrete connectors. It uses classical linear Kirchhoff–Love buckling with prescribed common axial stress, not a postbuckling or ultimate-strength model.
+
+## General overlaps, stiffness thresholds and the dense limit
+
+[راهنمای فارسی نتایج جدید](docs/GENERAL_LIMIT_FA.md) · [Manuscript](docs/STIFFNESS_SATURATION.md) · [Offline proofs](docs/STIFFNESS_SATURATION.html) · [Symbolic checks](verification/analytical_210_215.py)
+
+| Question | Analytical result |
+|---|---|
+| How can the actual overlap enter the solution? | [210 — General supported domains and contact](docs/210_GENERAL_DOMAIN.md) |
+| Which combinations of normal and shear stiffness meet a target? | [211 — Work envelope, forces and inverse limits](docs/211_SATURATION_PROFILE.md) |
+| Why can rigid fasteners fail in the dense limit? | [212 — Two-sided logarithmic footprint criterion](docs/212_SHRINKING_PATCHES.md) |
+| How many sites are needed and when can a changing cap suffice? | [213 — First success and optimal count limits](docs/213_COUNT_CERTIFICATES.md) |
+| Can finite total normal stiffness suffice at equal thickness? | [214 — Limiting distribution and linear programs](docs/214_EQUAL_OPTIMAL_DENSITY.md) |
+| Where does cooperative gain first change sign? | [215 — Weak transverse restraint and the first reversal](docs/215_COOPERATION_BOUNDARY.md) |
+
+Stage 210 permits partial overlaps with the specified extension and support assumptions. The sharp dense-limit criteria use the rectangular bonded lift. Stage 215 gives a local asymptotic switch under explicit sign conditions. Stage 211 tests inverse uniqueness for given data. Universal uniqueness in the singular zero-flux case remains unproved. Earlier entries below describe the status at their respective stages.
+
 
 ## Layout decisions with overlapping stress brackets
 
