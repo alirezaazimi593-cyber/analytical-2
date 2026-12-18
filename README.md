@@ -4,6 +4,14 @@ The main model uses two coincident rectangular plates of equal plan dimensions a
 
 The work retains the full plate fields, frictionless unilateral contact and strictly interior discrete connectors. It uses classical linear Kirchhoff–Love buckling with prescribed common axial stress, not a postbuckling or ultimate-strength model.
 
+## Normal and shear inverse limits and optimal spending
+
+[راهنمای فارسی](docs/INVERSE_BUDGET_FA.md) · [Article](docs/STIFFNESS_SATURATION.md) · [Download offline proofs](https://github.com/alirezaazimi593-cyber/analytical-2/raw/refs/heads/main/docs/STIFFNESS_SATURATION.html) · [Exact checks](verification/analytical_222_228.py)
+
+- [222 — Sharp transport](docs/222_SHARP_TRANSPORT.md) and [223 — Matched-scale drop](docs/223_QUADRATIC_PROFILE.md) relate a zero-reaction pin to displaced hard stresses. The matched-scale formula requires the specified local profiles.
+- [224 — Fixed-center shear sensitivity](docs/224_FIXED_SITE_SHEAR.md) and [225 — Finite spectral probes](docs/225_FINITE_PROBES.md) provide sufficient uniqueness tests. The unconditional normal inverse conjecture at exceptional physical pins remains open.
+- [226 — Exact shear release](docs/226_SHEAR_INVERSE.md), [227 — Joint normal and shear peaks](docs/227_INVERSE_ALLOCATION.md) and [228 — Adaptive budget](docs/228_ADAPTIVE_BUDGET.md) cover general supported overlaps. The shear-only coefficient exists for every fixed normal restraint under the row hypotheses. The joint formulas keep both contributions attached to the same mode.
+
 ## Stationary hard pins and optimal design on partial overlaps
 
 [راهنمای فارسی](docs/INVERSE_AND_GENERAL_BOND_FA.md) · [Updated article](docs/STIFFNESS_SATURATION.md) · [Offline proofs](docs/STIFFNESS_SATURATION.html) · [Exact checks](verification/analytical_216_221.py)

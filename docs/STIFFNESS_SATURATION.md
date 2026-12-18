@@ -4,7 +4,7 @@
 
 ## Abstract
 
-An increase in fastener stiffness can transfer most of the deformation work to the connected sheets. The resulting stiffness fraction does not determine the critical stress, and the gain from two fasteners need not equal the sum of their individual gains. We study fully overlapping Kirchhoff–Love plates under common longitudinal stress, with unilateral contact, discrete normal springs and two shear components measured over finite patches. Scaling the normal and shear stiffnesses by different powers of total thickness gives an exact dimensionless formulation. For separated opening and shear channels the identity of the dominant energy contribution can change three times as stiffness increases. The critical ratio of channel scales for this behavior is $17+12\sqrt2$. For unequal sheets we prove that the same pair of positive-stiffness fasteners can exhibit positive interaction at low stiffness and negative interaction at a larger common multiplier. A mixed Monge–Ampère formula quantifies the interaction through changes of critical mode. For a small divisible stiffness budget and unrestricted selection of feasible subsets, at most two funded sites suffice at first order for unequal sheets, and at most three for equal sheets. For shrinking shear patches we derive a necessary and sufficient convergence test for the best unequal-sheet array and a limiting density criterion at equal thickness. We distinguish placement loss, remaining stiffness loss and the shortfall that no admissible layout can remove. For partial overlaps we obtain an optimality criterion in terms of the active squared gaps. The formulas are variational limits and algebraic boundary tests. They describe linear bifurcation under the specified restraints.
+An increase in fastener stiffness can transfer most of the deformation work to the connected sheets. The resulting stiffness fraction does not determine the critical stress, and the gain from two fasteners need not equal the sum of their individual gains. We study fully overlapping Kirchhoff–Love plates under common longitudinal stress, with unilateral contact, discrete normal springs and two shear components measured over finite patches. Scaling the normal and shear stiffnesses by different powers of total thickness gives an exact dimensionless formulation. For separated opening and shear channels the identity of the dominant energy contribution can change three times as stiffness increases. The critical ratio of channel scales for this behavior is $17+12\sqrt2$. For unequal sheets we prove that the same pair of positive-stiffness fasteners can exhibit positive interaction at low stiffness and negative interaction at a larger common multiplier. A mixed Monge–Ampère formula quantifies the interaction through changes of critical mode. For a small divisible stiffness budget and unrestricted selection of feasible subsets, at most two funded sites suffice at first order for unequal sheets, and at most three for equal sheets. For shrinking shear patches we derive a necessary and sufficient convergence test for the best unequal-sheet array and a limiting density criterion at equal thickness. We distinguish placement loss, remaining stiffness loss and the shortfall that no admissible layout can remove. For partial overlaps we obtain an optimality criterion in terms of the active squared gaps. We derive the inverse stress coefficient for shear stiffening at fixed normal restraints and a budget rule for tied modes. The formulas are variational limits and algebraic boundary tests. They describe linear bifurcation under the specified restraints.
 
 **Keywords** — unilateral contact, thin plates, discrete connectors, stiffness allocation, mixed Monge–Ampère measures, mode switching.
 
@@ -127,13 +127,31 @@ $$
 
 At a positive finite limiting normal scale a design is optimal exactly when it maximizes the integral of a uniform limit of convex combinations of its own active squared gaps. With an area density cap this fills the region above a suitable level of that function and allocates any remaining mass on the level set. [Stage 221](221_OPTIMALITY_CERTIFICATE.md) derives this condition, a dual formula for the least scale at target and a transport bound for the loss from approximating the design measure.
 
+### 6.5. What determines the inverse coefficient?
+
+At a zero-reaction mode the quadratic hard drop equals one quarter of the upper limit of squared material flux divided by the pinned source margin. [Stage 222](222_SHARP_TRANSPORT.md) estimates the first transport derivative as a linear functional on variations. Under the additional flat-direction profile conditions of [Stage 223](223_QUADRATIC_PROFILE.md), with all reactions zero and bounded quadratic drop, the scaled deficit at normal stiffness n equals
+$$
+ n\max_{|y|=\sqrt{2\pi D_r/(3n)}}[H_0-H_y]_++o(1),
+$$
+where $D_r$ is the relative bending rigidity. This compares corresponding scales even if the coefficient oscillates. [Stage 224](224_FIXED_SITE_SHEAR.md) gives a fixed-center test using actual axial shear. [Stage 225](225_FINITE_PROBES.md) gives a finite list of auxiliary spectral directions with a limiting second-difference test. These are sufficient routes to uniqueness under their own hypotheses.
+
+### 6.6. Shear release and expenditure at high stiffness
+
+For arbitrary supported layouts with independent shear rows, let tD be the added shear stiffness. Let H be the stress after imposing those rows exactly, E its normalized winners and f the shear reactions. At fixed normal restraints [Stage 226](226_SHEAR_INVERSE.md) proves
+$$
+ \lim_{t\to\infty} t(H-\lambda(t))=\max_{U\in E} f(U)^TD^{-1}f(U).
+$$
+The reactions include the common transverse balance. Under simultaneous stiffening [Stage 227](227_INVERSE_ALLOCATION.md) adds a mode-local normal peak before maximizing. Taking separate worst normal and shear modes could overestimate the deficit.
+
+For independent shear rows of unit costs $c_i$ the optimal high-budget expenditure shares are proportional to $\sqrt{c_i\langle f_i^2\rangle}$ for a maximizing mixture of hard winners, subject to the zero-share convention of [Stage 228](228_ADAPTIVE_BUDGET.md). That result also gives the exact budget to reach a prescribed stress for arbitrary independent normal and shear purchases, including cases where the inverse tail is described by an interval.
+
 ## 7. Scope and verification
 
 All formulas retain both normal and shear behavior. The main model covers arbitrary positive length, width and thicknesses within the stated rectangular family, with the same material in each plate. The three-crossover classification, weak-budget support bounds and existence of a sign reversal each have their own hypotheses. The global solution uses ordered analytical limits of finite polynomial extrema, as specified in [Stage 168](168_MINIMUM_COUNT.md). It does not posit finite termination at exact equalities.
 
 The model does not supply screw failure strength, bearing, tilting, clearance, preload, friction or postbuckling capacity. A local attachment stiffness measured with surrounding sheets must not be inserted again into a model already resolving those sheets. The [verification script](../verification/design_map_178_183.py) checks identities, real-root counts, interaction bounds and allocation certificates. It supplies no experimental validation and does not replace the continuum proofs.
 
-[Further symbolic checks](../verification/analytical_210_215.py) cover the new stiffness, capacity, counting and reversal identities. [Additional checks](../verification/analytical_216_221.py) cover moving-pin identities and finite mass allocation. Universal uniqueness at exceptional stationary pins remains unsettled.
+[Further symbolic checks](../verification/analytical_210_215.py) cover the new stiffness, capacity, counting and reversal identities. [Additional checks](../verification/analytical_216_221.py) cover moving-pin identities and finite mass allocation. [Inverse and budget checks](../verification/analytical_222_228.py) cover the new algebra and finite allocation examples. The physical single-pin inverse conjecture remains unresolved when none of the growth, transport or profile tests establishes a unique coefficient.
 
 ## 8. Conclusions
 
