@@ -4,6 +4,12 @@ A new research track for two coincident rectangular plates of equal plan dimensi
 
 The work retains the full plate fields, frictionless unilateral contact and strictly interior discrete connectors. It uses classical linear Kirchhoff–Love buckling with prescribed common axial stress, not a postbuckling or ultimate-strength model.
 
+## Four switch outputs and a finite zero-gain test
+
+[راهنمای فارسی حدود محاسبهٔ متناهی](docs/FOUR_SWITCH_FA.md) · [199 — Width recovery from four switch families](docs/199_FOUR_SWITCH_OBSTRUCTION.md) · [200 — Exact activation and geometric winner tests](docs/200_EXACT_ACTIVATION.md)
+
+A four-sample inverse transfers the width obstruction to explicit switching ratios under the differential and specialization hypotheses of Stages 67 and 69. A separate finite test classifies zero gain for any count with all channels active. General positive-gain comparisons remain open for bounded special-function evaluation.
+
 ## Scalar switch predicates without a contact projection
 
 [راهنمای فارسی حذف عملگر تماس](docs/SCALAR_SWITCH_FA.md) · [196 — Strict stress certificate](docs/196_SCALAR_CONTACT.md) · [197 — Explicit scalar formula generator](docs/197_SCALAR_SWITCH.md) · [198 — Integer witnesses and hard shear repair](docs/198_INTEGER_WITNESS.md)
