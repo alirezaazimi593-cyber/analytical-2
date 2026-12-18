@@ -204,3 +204,8 @@ Run `python verification/one_bolt_135_137.py` (SymPy, Fraction). Local execution
 ## Stages 138–140
 
 Run `python verification/one_bolt_138_140.py` (SymPy, Fraction). Local execution passed 89 checks: eight symbolic identities and 81 exact deviatoric-matrix shift checks. These check the logarithmic-square obstruction coefficient, the kernel Hessian, spring scale, mass renormalization and curvature identities; they are not a continuum solve, independent verification of previous classification results, or proof of general inverse uniqueness. Historical tests were not rerun.
+
+
+## Stages 141–143
+
+Run `python verification/one_bolt_141_143.py` with SymPy. Local execution passed 13 symbolic checks and 275 exact scalar tangent checks. These cover the compensated gradient and virial cancellations, Gaussian finite part, convexity, tail calculus, spring scaling and axial condensation. They do not prove the compactness, symmetry or inverse-limit arguments. Earlier suites were not rerun.
