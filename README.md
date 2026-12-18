@@ -4,6 +4,12 @@ A new research track for two coincident rectangular plates of equal plan dimensi
 
 The work retains the full plate fields, frictionless unilateral contact and strictly interior discrete connectors. It uses classical linear Kirchhoff–Love buckling with prescribed common axial stress, not a postbuckling or ultimate-strength model.
 
+## Optimal bolt locations from one to n
+
+[راهنمای فارسی انتخاب مختصات و ترتیب نصب](docs/PLACEMENT_FA.md) · [184 — Independent and ordered layouts](docs/184_ORDERED_PLACEMENT.md) · [185 — Finite stiffness bounds and a strict placement conflict](docs/185_PLACEMENT_CONFLICT.md) · [186 — Site balance at pitch constraints and mode ties](docs/186_SITE_BALANCE.md)
+
+Recover complete optimal coordinate sets under positive center setbacks and minimum pair spacing. If earlier bolts must stay fixed, a separate maximin ratio measures the cost of using one installation order. An analytical family shows that an optimal single site may block every second bolt and even exceed the best feasible pair in critical stress.
+
 ## Stiffness Saturation and Cooperative Effects of Discrete Fasteners in the Unilateral Buckling of Overlapping Thin Plates
 
 [Analytical manuscript](docs/STIFFNESS_SATURATION.md) · [Download the offline manuscript with proofs](https://github.com/alirezaazimi593-cyber/analytical-2/raw/refs/heads/main/docs/STIFFNESS_SATURATION.html) · [راهنمای فارسی نقشهٔ طراحی](docs/DESIGN_MAP_FA.md) · [Analytical diagram](docs/energy_map_179.svg) · [Checks](verification/design_map_178_183.py)
