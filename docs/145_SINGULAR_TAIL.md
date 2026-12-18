@@ -91,10 +91,10 @@ Every sequence of geometric zeros with radii tending to infinity has direction t
 
 Write $C=3a_*$. For $q>1/2$, integration by parts using the tail gives
 
-$
+$$
 R^{1/2-q}\int_{|z|\le R}|z|^q\,d\nu\ \to\ \frac{C}{2q-1},\qquad
 \frac{\int_{|z|\le R}|z|^{1/2}\,d\nu}{\log R}\ \to\ \frac C2 .
-$
+$$
 
 Indeed subtract $R^qT(R)$ from $q\int_0^R t^{q-1}T(t)\,dt$. Taking $q=1$ and using directional concentration gives $d_R/\sqrt R\to C e$ for the truncated dipole of Stage 141. No untruncated dipole is used.
 

@@ -214,3 +214,8 @@ Run `python verification/one_bolt_141_143.py` with SymPy. Local execution passed
 ## Stages 144–146
 
 Run `python verification/one_bolt_144_146.py` with SymPy. The 20 exact checks cover the compensated kernel, cylinder dissipation on an angular mode, the one- and two-ray boundary determinants, slit jump, translation flux, annular mass, Stage 11 normalization and both bolt slope factors. The three preceding suites covering Stages 135–143 were also rerun with 464 checks passing. These checks verify algebra and constants. They do not independently verify compactness, continuum pressure convergence or optimality of any numerical site.
+
+
+## Stages 147–150
+
+Run `python verification/one_bolt_147_150.py` with SymPy. All 27 symbolic checks passed locally, covering slit boundary conditions, the linearized flux, transverse trace exponents, normalization, the repair expansion and contact scaling. The 20 checks of Stages 144–146 also passed on rerun. These tests do not certify the analytic compactness and uniqueness arguments or replace a physical validation.
