@@ -6,6 +6,10 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 
 ## One-bolt status
 
+[راهنمای فارسی](docs/ONE_BOLT_FA.md) · [165 — Curve contact](docs/165_CURVE_TILT.md) · [164 — Pressure curvature](docs/164_PRESSURE_CURVATURE.md) · [163 — Exterior growth](docs/163_EXTERIOR_GROWTH.md) · [162 — Inverse scales](docs/162_EXTERIOR_ENVELOPE.md) · [161 — Signed disk](docs/161_SIGNED_TILT.md) · [Checks](verification/one_bolt_161_165.py)
+
+در شاخهٔ شار بیشینهٔ صفر، هزینهٔ اصلی بازگرداندن تماس نزدیک پیچ برای واکنش مثبت محاسبه شد. اگر همهٔ واکنش‌های صلب مثبت باشند، برابری نسبت ۱۶۲٫۱ با یک برای دست‌کم یک مود شرط لازم و کافی نامحدود شدن نیرو است. مرحلهٔ ۱۶۴ سهم فشار تماس را در کران پایین تغییرات مرتبهٔ دوم، بدون فرض همواری مرز تماس، مشخص می‌کند. مراحل ۱۶۳ و ۱۶۵ شرایط کافی دیگری برای همگرایی نیرو و ضریب معکوس می‌دهند. برقراری همیشگی این شرایط و حل بی‌قیدوشرط دو پرسش کرانداری و یکتایی برای تمام هندسه‌های مجاز هنوز اثبات نشده است.
+
 [راهنمای فارسی](docs/ONE_BOLT_FA.md) · [Stage 160 — Joint forces and both inverse endpoints](docs/160_JOINT_GERM.md) · [Stage 159 — Hard stress profile](docs/159_HARD_PROFILE.md) · [Stage 158 — Logarithmic drop](docs/158_LOG_DROP.md) · [Checks](verification/one_bolt_158_160.py)
 
 برای سختی نرمال متناهی، رابطهٔ ۱۶۰٫۱ تمام زوج‌های هم‌زمان نیروی نرمال و برشی را از یک مجموعهٔ مستقل از سختی نرمال استخراج می‌کند. رابطهٔ ۱۶۰٫۲ هر دو حد ضریب معکوس را از مرز مقعر یک مجموعهٔ دوبعدی به دست می‌دهد. رابطهٔ ۱۶۰٫۴ وجود حد یکتا را به مشتق‌پذیری اپی مرتبهٔ دوم تابع هزینهٔ بازشدگی مرتبط می‌کند. برای واکنش صلب مثبت مشترک، روابط ۱۵۸٫۵ و ۱۵۹٫۵ حد بالا و آزمون وجود حد متناهی را با تنش صلب نقاط مجاور بیان می‌کنند. اثبات کرانداری نیرو و یکتایی ضریب برای همهٔ هندسه‌های شاخهٔ شار صفر همچنان باز است.

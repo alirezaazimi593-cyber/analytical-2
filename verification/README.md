@@ -233,3 +233,7 @@ Run `python verification/one_bolt_155_157.py` with SymPy. The 20 exact checks co
 ## Stages 158–160
 
 Run `python verification/one_bolt_158_160.py` with SymPy. The local run passed 13 identities, 100 exact polygon segments and 950 synthetic joint selection and secant cases including 454 ties. The five suites for Stages 141–157 also passed. These tests check algebra and selection on prescribed data. They do not establish continuum estimates or exhibit an exceptional rectangular plate.
+
+## Stages 161–165
+
+Run `python verification/one_bolt_161_165.py` with SymPy. The local run passed 15 symbolic identities, 583 exact load cases, 1,008 rank-one pressure curvature cases and three exponent checks. The three preceding suites for Stages 151–160 also passed. The tests cover cutoff energy, the sharp tilt price and release, the dual load floor, scale matching, the singular matrix price and error exponents. They do not verify continuum regularity, establish global applicability of a test or produce a plate counterexample.
