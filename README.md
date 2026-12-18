@@ -4,6 +4,12 @@ A new research track for two coincident rectangular plates of equal plan dimensi
 
 The work retains the full plate fields, frictionless unilateral contact and strictly interior discrete connectors. It uses classical linear Kirchhoff–Love buckling with prescribed common axial stress, not a postbuckling or ultimate-strength model.
 
+## Operator switch test and limits of algebraic formulas
+
+[راهنمای فارسی](docs/FINITE_SWITCH_FA.md) · [193 — Fixed-size operator test](docs/193_FINITE_OPERATOR_SWITCH.md) · [194 — Algebraic obstruction](docs/194_ALGEBRAIC_OBSTRUCTION.md) · [195 — Determinant sections](docs/195_DETERMINANT_SECTIONS.md)
+
+A single coercive contact projection gives a sign test without a refinement sequence. The projection remains a continuum operation. A positive-stiffness one-bolt switch family rules out a universal semialgebraic formula in the physical inputs. This leaves open representations using more general transcendental functions.
+
 ## Explicit switch equations across stiffness and geometry
 
 [راهنمای فارسی روابط مرزها](docs/SWITCH_FA.md) · [190 — Work coefficients](docs/190_WORK_CELLS.md) · [191 — Switch equations and interval endpoints](docs/191_SWITCH_FORMULAS.md) · [192 — Coordinate sets and active constraints](docs/192_LAYOUT_LABELS.md)
