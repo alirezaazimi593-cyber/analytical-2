@@ -4,6 +4,12 @@ A new research track for two coincident rectangular plates of equal plan dimensi
 
 The work retains the full plate fields, frictionless unilateral contact and strictly interior discrete connectors. It uses classical linear Kirchhoff–Love buckling with prescribed common axial stress, not a postbuckling or ultimate-strength model.
 
+## Explicit switch equations across stiffness and geometry
+
+[راهنمای فارسی روابط مرزها](docs/SWITCH_FA.md) · [190 — Work coefficients](docs/190_WORK_CELLS.md) · [191 — Switch equations and interval endpoints](docs/191_SWITCH_FORMULAS.md) · [192 — Coordinate sets and active constraints](docs/192_LAYOUT_LABELS.md)
+
+For each count from one to n, generate affine strict-winner certificates from two finite work lists. The exact direct boundary is a zero of two capped distances given by decreasing limits. Along a stiffness line the certificate endpoints are explicit ratios. The construction includes zero and hard rows and does not require a weak-spring approximation or a known critical mode.
+
 ## Dimensionless layout map and transition boundaries
 
 [راهنمای فارسی نقشهٔ بی‌بعد و مرزهای تغییر آرایش](docs/ATLAS_FA.md) · [187 — Global map and stiffness sections](docs/187_DIMENSIONLESS_ATLAS.md) · [188 — Transition sets and stability regions](docs/188_TRANSITION_SETS.md) · [189 — Explicit weak-stiffness sections and error bands](docs/189_WEAK_PHASES.md)
