@@ -4,6 +4,12 @@ A new research track for two coincident rectangular plates of equal plan dimensi
 
 The work retains the full plate fields, frictionless unilateral contact and strictly interior discrete connectors. It uses classical linear Kirchhoff–Love buckling with prescribed common axial stress, not a postbuckling or ultimate-strength model.
 
+## Dimensionless layout map and transition boundaries
+
+[راهنمای فارسی نقشهٔ بی‌بعد و مرزهای تغییر آرایش](docs/ATLAS_FA.md) · [187 — Global map and stiffness sections](docs/187_DIMENSIONLESS_ATLAS.md) · [188 — Transition sets and stability regions](docs/188_TRANSITION_SETS.md) · [189 — Explicit weak-stiffness sections and error bands](docs/189_WEAK_PHASES.md)
+
+For each count from one to n, distinguish packing loss, a switch of globally winning layouts, a change of active clearance constraints and a change of winning count. The general boundaries use ordered analytical limits. Explicit one-site and central-row formulas describe the leading weak-stiffness design, with a separate exclusion bound at positive stiffness.
+
 ## Optimal bolt locations from one to n
 
 [راهنمای فارسی انتخاب مختصات و ترتیب نصب](docs/PLACEMENT_FA.md) · [184 — Independent and ordered layouts](docs/184_ORDERED_PLACEMENT.md) · [185 — Finite stiffness bounds and a strict placement conflict](docs/185_PLACEMENT_CONFLICT.md) · [186 — Site balance at pitch constraints and mode ties](docs/186_SITE_BALANCE.md)
