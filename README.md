@@ -4,6 +4,12 @@ A new research track for two coincident rectangular plates of equal plan dimensi
 
 The work retains the full plate fields, frictionless unilateral contact and strictly interior discrete connectors. It uses classical linear Kirchhoff–Love buckling with prescribed common axial stress, not a postbuckling or ultimate-strength model.
 
+## Unequal sheets: finite placement exclusions and limits of nonlinear formulas
+
+[راهنمای فارسی ورق‌های نامساوی](docs/UNEQUAL_SWITCH_FA.md) · [203 — Growth and plateau entry](docs/203_UNEQUAL_ARRAYS.md) · [204 — Finite comparison of positive-gain competitors](docs/204_FINITE_PAIR_EXCLUSION.md) · [205 — Nonlinear formulas with poles and cancellations](docs/205_PAINLEVE_SWITCH.md)
+
+A direct inequality excludes entire competing layout families when its stress bounds separate. A rational example certifies a winning count over a range of positive normal and shear stiffnesses. Overlapping bounds remain inconclusive. The nonlinear obstruction is for the specified function class only.
+
 ## Nonlinear special functions and final optimal layouts
 
 [راهنمای فارسی نتایج](docs/ARRAY_PLATEAU_FA.md) · [201 — Nonlinear tower obstruction including Painlevé I](docs/201_NONLINEAR_TOWER.md) · [202 — Entry thresholds for equal-sheet arrays](docs/202_ARRAY_PLATEAU.md)

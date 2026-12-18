@@ -1,0 +1,30 @@
+# 205 — Nonlinear switch formulas with poles and cancellations
+
+[Four switching ratios](199_FOUR_SWITCH_OBSTRUCTION.md) · [Polynomial differential steps](201_NONLINEAR_TOWER.md)
+
+This note treats explicit return values of switching ratios for the unequal pair in Stage 199. A limit in an impossibility proof below is not an evaluation algorithm.
+
+## 1. A second nonlinear family
+
+Extend Stage 201 by fixed branches of
+$$
+P_{\rm II}(\alpha):\quad Y''=2Y^3+sY+\alpha,\qquad
+\alpha\in\mathbb C\setminus(1/2+\mathbb Z).
+$$
+Here $\alpha$ is a fixed equation parameter, unrelated to bolt stiffness. At a nonconstant earlier argument s, rescale the width derivation to $\partial=D/(Ds)$. The two coordinates $(Y,Y')$ then obey a polynomial system. By [Nagloo, Geometric triviality of the strongly minimal second Painlevé equations](https://arxiv.org/pdf/1302.4338), a solution satisfying a first-order algebraic differential equation over an extension of $\mathbb C(s)$ is algebraic over that differential field for these parameter values. Hence either the pair adds nothing over an algebraically closed earlier field or it is algebraically independent. In the latter situation an invariant irreducible divisor in the two-coordinate polynomial ring would supply a solution of transcendence degree one on its fraction field, which the same theorem forbids. Thus Stage 201 applies. A constant argument at an ordinary value only contributes constants. No assertion here covers the exceptional half-integers.
+
+## 2. A finite-jet specialization that permits intermediate poles
+
+Let $t>0$ be the small common intensity in Stage 199 and use width as the differential variable. Consider finite expressions for the crossing outputs built from width and t by field operations, fixed rational powers on selected local branches, and fixed one-variable meromorphic special functions. For the latter admit Painlevé I and the above Painlevé II on meromorphic branches and their derivatives. One can also use fixed linear-system solutions with rational coefficients at ordinary arguments, and fixed meromorphic scalar first-order functions whose derivatives at regular earlier arguments belong to the scalar towers of Stage 69. For regularity of higher jets in the last case require that all the needed argument derivatives belong to that same tower, as happens by implicit differentiation off singular branches.
+
+Require that at each function call the **argument** has a finite limit as $t\downarrow0$ on a common open width interval. The resulting function value may have a pole. The chosen meromorphic function must have a germ at the limiting argument. A pole reached identically for positive t is not a defined call. Use ordinary linear-system points for nonconstant limiting arguments after shrinking the interval. For fixed constant limiting arguments the meromorphic Laurent coefficients are just complex constants. Allow finite branch comparisons on real-valued expressions of this kind. Work locally on a subinterval on which the expressions are defined for sufficiently small t. We do not allow arbitrary t-dependent initial data hidden in the definition of the special functions.
+
+**Claim.** Every finite limiting output belongs as a width germ to the enlarged Stage 201 tower, even if direct substitution at t equal to zero produces undefined quotients or intermediate poles.
+
+Indeed after taking a common positive rational power of t as local parameter, each intermediate expression has a convergent Laurent expansion with a finite principal part. Every prescribed finite segment of its coefficients belongs to a finite tower over the width field. Prove this inductively, shrinking the width interval away from zeros of nonzero leading analytic coefficients as needed. Field operations use formal series division by a nonzero leading coefficient. Taking a rational power factors out the leading monomial, adjoins the appropriate algebraic root and uses the ordinary binomial expansion at one, enlarging the common denominator if needed. Identically zero expressions are treated separately. At a nonconstant limiting argument the function is locally regular after restriction. Its Taylor coefficients there are supplied by its value and derivatives. For the two Painlevé families all higher derivatives are polynomials in the argument, the two solution coordinates and constants by repeated differentiation. At a constant limiting argument use the fixed Taylor or Laurent expansion and compose with the argument difference of positive order. Each required output coefficient uses only finitely many earlier coefficients, even after division by a positive-order zero. Analytic convergence follows locally from these operations. Nonzero comparison expressions have a leading coefficient of fixed sign after restriction, so finite comparisons select one branch on a smaller interval. A finite output limit has no nonzero negative powers and equals its constant coefficient. This proof is existential about the first nonzero coefficient and supplies no runtime bound for detecting cancellations.
+
+## 3. Apply the four-switch inverse
+
+A universal expression for all counts must return the four actual positive-stiffness crossings of Stage 199 when restricted to that slice. Section 2 would put their four finite limiting coefficients in the enlarged tower. The inverse (199.1), involving only arithmetic, positive algebraic branches and a logarithm, would put the free dispersion root in it, contradicting Stage 201 and Section 1. This strengthens the regular-substitution test to the stated Laurent class. It does not rely on a numerical failure to fit a curve.
+
+The argument leaves open divergent special-function arguments, irregular or essential singularities in intensity, other nonlinear systems and unrestricted function libraries. It does not preclude finite tests for some pairs of competitors, such as [Stage 204](204_FINITE_PAIR_EXCLUSION.md). It neither computes nor proves general nonexistence of an explicit finite-call boundary for every possible library.
