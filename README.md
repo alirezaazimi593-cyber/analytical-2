@@ -4,6 +4,12 @@ A new research track for two coincident rectangular plates of equal plan dimensi
 
 The work retains the full plate fields, frictionless unilateral contact and strictly interior discrete connectors. It uses classical linear Kirchhoff–Love buckling with prescribed common axial stress, not a postbuckling or ultimate-strength model.
 
+## Scalar switch predicates without a contact projection
+
+[راهنمای فارسی حذف عملگر تماس](docs/SCALAR_SWITCH_FA.md) · [196 — Strict stress certificate](docs/196_SCALAR_CONTACT.md) · [197 — Explicit scalar formula generator](docs/197_SCALAR_SWITCH.md) · [198 — Integer witnesses and hard shear repair](docs/198_INTEGER_WITNESS.md)
+
+For fixed maximum count, exact winner and boundary predicates can be written with finitely many scalar quantifiers and no unknown fields. These formulas use unbounded arithmetic witnesses. Finite syntax does not imply bounded evaluation or a closed-form plate response.
+
 ## Operator switch test and limits of algebraic formulas
 
 [راهنمای فارسی](docs/FINITE_SWITCH_FA.md) · [193 — Fixed-size operator test](docs/193_FINITE_OPERATOR_SWITCH.md) · [194 — Algebraic obstruction](docs/194_ALGEBRAIC_OBSTRUCTION.md) · [195 — Determinant sections](docs/195_DETERMINANT_SECTIONS.md)
