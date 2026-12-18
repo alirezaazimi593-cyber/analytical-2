@@ -4,6 +4,12 @@ A new research track for two coincident rectangular plates of equal plan dimensi
 
 The work retains the full plate fields, frictionless unilateral contact and strictly interior discrete connectors. It uses classical linear Kirchhoff–Love buckling with prescribed common axial stress, not a postbuckling or ultimate-strength model.
 
+## Nonlinear special functions and final optimal layouts
+
+[راهنمای فارسی نتایج](docs/ARRAY_PLATEAU_FA.md) · [201 — Nonlinear tower obstruction including Painlevé I](docs/201_NONLINEAR_TOWER.md) · [202 — Entry thresholds for equal-sheet arrays](docs/202_ARRAY_PLATEAU.md)
+
+For equal sheets and fixed shear the final plateau admits a nested optimal set and a conditional matrix threshold at any count. A separate differential argument extends the width obstruction to certain nonlinear calls, subject to regular specialization for the switch outputs. General bounded-call evaluation remains open.
+
 ## Four switch outputs and a finite zero-gain test
 
 [راهنمای فارسی حدود محاسبهٔ متناهی](docs/FOUR_SWITCH_FA.md) · [199 — Width recovery from four switch families](docs/199_FOUR_SWITCH_OBSTRUCTION.md) · [200 — Exact activation and geometric winner tests](docs/200_EXACT_ACTIVATION.md)
