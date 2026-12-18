@@ -6,6 +6,10 @@ The work retains the full plate fields, frictionless unilateral contact and stri
 
 ## One-bolt status
 
+[Stage 157 — Normal force and shear balance](docs/157_FORCE_TRANSITION.md) · [Stage 156 — Pinned cutoff](docs/156_PINNED_CUTOFF.md) · [Stage 155 — Moving loads](docs/155_MOVING_LOAD.md) · [Checks](verification/one_bolt_155_157.py)
+
+در شاخهٔ شار بیشینهٔ صفر، مرحلهٔ ۱۵۵ بازشدگی را برای بار کمکی واگرا از میدان مقید تعیین می‌کند. مرحلهٔ ۱۵۶ نیاز به حل جداگانهٔ مسئلهٔ آستانه روی مخروط را در آزمون حد پایین برطرف می‌کند. مرحلهٔ ۱۵۷ برای دنباله‌های بحرانی با نیروی نامحدود، قانون گذار نیروی نرمال و شرط تعادل با سهم برشی را به دست می‌دهد. این نتایج برای ابعاد و ضخامت‌های دلخواه در مدل مستطیلی مخزن‌اند. وجود یا عدم وجود چنین دنباله‌هایی در کل خانواده و برابری همیشگی دو حد با مربع بیشترین واکنش مقید هنوز اثبات نشده است.
+
 [Stage 154 — A single-load peak and placement test](docs/154_PEAK_PLACEMENT.md) · [Stage 153 — Lower inverse endpoint and scale matching](docs/153_INVERSE_SCALES.md) · [Stage 152 — Necessary and sufficient force bound](docs/152_FORCE_BOUND.md) · [Stage 151 — Hard-field response curves](docs/151_HARD_RESPONSE.md) · [Checks](verification/one_bolt_151_154.py)
 
 در شاخهٔ شار نرمال صفر، با استفاده از میدان تصویر مقید، شار انتقالی آن و میانگین فاصله روی یک دایره، معیار لازم و کافی کرانداری نیروی نرمال برای همهٔ مودهای حاکم به دست آمد. این معیار واکنش‌های صلب صفر و مثبت را هم‌زمان پوشش می‌دهد. پاسخ به بار نقطه‌ای اضافی از میدان مقید استخراج شده و برای هر دو حد ضریب معکوس فرمول‌های تحلیلی ارائه شده‌اند. برای حد بالای متناهی و استثنایی، برابری دو حد با شرط پوشش مقیاس‌ها در یک بار کمکی معین معادل است. در محل بهینهٔ داخلی با شیب فعال یکتا، نرخ و جهت لازم برای خنثی شدن سهم نرمال توسط سهم برشی نیز تعیین شد.
