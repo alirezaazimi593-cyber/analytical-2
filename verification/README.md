@@ -209,3 +209,8 @@ Run `python verification/one_bolt_138_140.py` (SymPy, Fraction). Local execution
 ## Stages 141–143
 
 Run `python verification/one_bolt_141_143.py` with SymPy. Local execution passed 13 symbolic checks and 275 exact scalar tangent checks. These cover the compensated gradient and virial cancellations, Gaussian finite part, convexity, tail calculus, spring scaling and axial condensation. They do not prove the compactness, symmetry or inverse-limit arguments. Earlier suites were not rerun.
+
+
+## Stages 144–146
+
+Run `python verification/one_bolt_144_146.py` with SymPy. The 20 exact checks cover the compensated kernel, cylinder dissipation on an angular mode, the one- and two-ray boundary determinants, slit jump, translation flux, annular mass, Stage 11 normalization and both bolt slope factors. The three preceding suites covering Stages 135–143 were also rerun with 464 checks passing. These checks verify algebra and constants. They do not independently verify compactness, continuum pressure convergence or optimality of any numerical site.
