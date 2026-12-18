@@ -10,7 +10,7 @@ Use the normalized unequal sheets of Stage 203. Set
 $$
 U_0=a_1\pi^2,\qquad
 L_+=\min\left\{
-a_2(1-\nu^2)\pi^2,\ 
+a_2(1-\nu^2)\pi^2,
 4a_1(1-\nu^2)\pi^2,\
 a_1[(1-\nu^2)\pi^2+2(1-\nu)\pi^2/B^2]\right\}.
 $$
