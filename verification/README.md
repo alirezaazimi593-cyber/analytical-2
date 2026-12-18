@@ -219,3 +219,8 @@ Run `python verification/one_bolt_144_146.py` with SymPy. The 20 exact checks co
 ## Stages 147–150
 
 Run `python verification/one_bolt_147_150.py` with SymPy. All 27 symbolic checks passed locally, covering slit boundary conditions, the linearized flux, transverse trace exponents, normalization, the repair expansion and contact scaling. The 20 checks of Stages 144–146 also passed on rerun. These tests do not certify the analytic compactness and uniqueness arguments or replace a physical validation.
+
+
+## Stages 151–154
+
+Run `python verification/one_bolt_151_154.py` with SymPy. Local execution passed 23 symbolic identities and 600 rational ray cases. The checks cover the two scalings, slit coefficient, fixed-load derivative, optimal scale, square completion, endpoint comparisons and the positive-ray elimination. The five preceding suites for Stages 135–150 also passed on rerun (511 checks). These checks concern the algebra. They do not prove compactness, convergence of the full contact fields or automatic satisfaction of the inverse criteria.
