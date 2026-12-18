@@ -4,6 +4,14 @@ A new research track for two coincident rectangular plates of equal plan dimensi
 
 The work retains the full plate fields, frictionless unilateral contact and strictly interior discrete connectors. It uses classical linear Kirchhoff–Love buckling with prescribed common axial stress, not a postbuckling or ultimate-strength model.
 
+## Two bolts, arbitrary arrays and continuous bonding
+
+[راهنمای فارسی و فرمول کمترین تعداد](docs/MULTI_BOLT_FA.md) · [166 — Two bolts and arrays](docs/166_TWO_TO_MANY.md) · [167 — Perfect bond](docs/167_CONTINUOUS_BOND.md) · [168 — Minimum count and sites](docs/168_MINIMUM_COUNT.md) · [169 — Dense limit](docs/169_DENSE_LIMIT.md) · [170 — Sufficient count](docs/170_PAIR_CERTIFICATE.md) · [171 — Coupled lower bound](docs/171_COUNT_SCREEN.md) · [Checks](verification/multi_bolt_166_171.py)
+
+در مدل حاضر هیچ تعداد متناهی پیچ با سطح برشی مستطیلی به تنش بحرانی اتصال کامل سرتاسری نمی‌رسد. مرحلهٔ ۱۶۸ کمترین تعداد برای هر تلرانس و نزدیک‌ترین حالت قابل دستیابی را با قیود فاصله از لبه و بین پیچ‌ها تعیین می‌کند. از دو پیچ به بعد، مجموع برش‌های عرضی صفر است و هر پیچ می‌تواند برش عرضی غیرصفر داشته باشد. برای اتصال پیوستهٔ الاستیک با سختی محدود در واحد سطح، معیار متفاوت بخش چهارم مرحلهٔ ۱۶۹ به کار می‌رود.
+
+The array results use the full variational model and are independent of the outstanding one-bolt inverse asymptotic questions. The exact count is a function of the plate, hardware, clearances and tolerance. The sufficient grid and necessary screens are separate from the optimization over all feasible layouts.
+
 ## One-bolt status
 
 [راهنمای فارسی](docs/ONE_BOLT_FA.md) · [165 — Curve contact](docs/165_CURVE_TILT.md) · [164 — Pressure curvature](docs/164_PRESSURE_CURVATURE.md) · [163 — Exterior growth](docs/163_EXTERIOR_GROWTH.md) · [162 — Inverse scales](docs/162_EXTERIOR_ENVELOPE.md) · [161 — Signed disk](docs/161_SIGNED_TILT.md) · [Checks](verification/one_bolt_161_165.py)

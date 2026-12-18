@@ -237,3 +237,7 @@ Run `python verification/one_bolt_158_160.py` with SymPy. The local run passed 1
 ## Stages 161–165
 
 Run `python verification/one_bolt_161_165.py` with SymPy. The local run passed 15 symbolic identities, 583 exact load cases, 1,008 rank-one pressure curvature cases and three exponent checks. The three preceding suites for Stages 151–160 also passed. The tests cover cutoff energy, the sharp tilt price and release, the dual load floor, scale matching, the singular matrix price and error exponents. They do not verify continuum regularity, establish global applicability of a test or produce a plate counterexample.
+
+## Stages 166–171
+
+Run `python verification/multi_bolt_166_171.py` with SymPy. The exact checks compare the condensed and unreduced systems for 50 synthetic shear arrays of one to five bolts, with finite and hard shear, including the two-bolt Schur formula. They also cover 15 identities (transverse reconstruction, composite rigidity, work, signed tents, rigid means and chord expansion), 9,720 allocation cases against direct determinant maximization, and 125 sufficient count thresholds. These are algebraic checks. No structural simulation or assumed plate geometry supplies the count. The complete polynomial quantifier and limit hierarchy is an analytical construction, not an implemented design optimizer.
