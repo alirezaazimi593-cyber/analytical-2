@@ -241,3 +241,7 @@ Run `python verification/one_bolt_161_165.py` with SymPy. The local run passed 1
 ## Stages 166–171
 
 Run `python verification/multi_bolt_166_171.py` with SymPy. The exact checks compare the condensed and unreduced systems for 50 synthetic shear arrays of one to five bolts, with finite and hard shear, including the two-bolt Schur formula. They also cover 15 identities (transverse reconstruction, composite rigidity, work, signed tents, rigid means and chord expansion), 9,720 allocation cases against direct determinant maximization, and 125 sufficient count thresholds. These are algebraic checks. No structural simulation or assumed plate geometry supplies the count. The complete polynomial quantifier and limit hierarchy is an analytical construction, not an implemented design optimizer.
+
+## Stages 172–177
+
+Run `python verification/stiffness_172_177.py` with SymPy. The local run passed 45 symbolic checks, 2,205 exact mixed-direction tests and 1,944 exact finite-field target tests. These include the annular biharmonic equation and four traces, direct radial bending energy, membrane Navier equations and integrated traction, series laws, pair pricing and tolerance conversion. The Stage 166–171 suite also passed on rerun. The tests check the algebra of the stated idealizations. They do not identify physical hole bearing or verify the earlier continuum asymptotic theorems independently.

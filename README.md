@@ -4,6 +4,14 @@ A new research track for two coincident rectangular plates of equal plan dimensi
 
 The work retains the full plate fields, frictionless unilateral contact and strictly interior discrete connectors. It uses classical linear Kirchhoff–Love buckling with prescribed common axial stress, not a postbuckling or ultimate-strength model.
 
+## Effective stiffness and the choice between upgrading and adding a bolt
+
+[راهنمای فارسی سختی مؤثر پیچ](docs/STIFFNESS_FA.md) · [172 — Sheet ceilings](docs/172_SHEET_STIFFNESS.md) · [173 — Mixed directions](docs/173_MIXED_STIFFNESS.md) · [174 — Local region](docs/174_LOCAL_REGION.md) · [175 — Upgrade or add](docs/175_UPGRADE_OR_ADD.md) · [176 — Pair complementarity](docs/176_PAIR_COMPLEMENTARITY.md) · [177 — Two tolerances](docs/177_TWO_TOLERANCES.md) · [Checks](verification/stiffness_172_177.py)
+
+در آزمایش تک‌جهته با سایر سختی‌های ثابت، برای رسیدن به ۹۵٪ سقف سختی مجموعه باید سختی خود پیچ ۱۹ برابر سختی معادل ورق‌ها باشد. این نسبت برای بار کمانش تضمین عمومی نمی‌دهد. مراحل ۱۷۲ تا ۱۷۷ سقف ایستا، پاسخ ترکیبی، تغییرشکل ناحیهٔ مهارشده، حداقل سختی برای تنش هدف و شرط برتری افزودن پیچ دوم را جداگانه تعیین می‌کنند. در یک خانوادهٔ واقعی از مدل ورق‌ها بازده افزودن پیچ دوم از بازده همان پیچ به‌تنهایی بیشتر است.
+
+The static series test, the optional clamped attachment region and the full buckling model have different displacement references. Keep the shank and sheet compliances separate to avoid counting the same deformation twice.
+
 ## Two bolts, arbitrary arrays and continuous bonding
 
 [راهنمای فارسی و فرمول کمترین تعداد](docs/MULTI_BOLT_FA.md) · [166 — Two bolts and arrays](docs/166_TWO_TO_MANY.md) · [167 — Perfect bond](docs/167_CONTINUOUS_BOND.md) · [168 — Minimum count and sites](docs/168_MINIMUM_COUNT.md) · [169 — Dense limit](docs/169_DENSE_LIMIT.md) · [170 — Sufficient count](docs/170_PAIR_CERTIFICATE.md) · [171 — Coupled lower bound](docs/171_COUNT_SCREEN.md) · [Checks](verification/multi_bolt_166_171.py)
