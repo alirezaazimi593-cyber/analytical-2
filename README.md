@@ -4,6 +4,14 @@ A new research track for two coincident rectangular plates of equal plan dimensi
 
 The work retains the full plate fields, frictionless unilateral contact and strictly interior discrete connectors. It uses classical linear Kirchhoff–Love buckling with prescribed common axial stress, not a postbuckling or ultimate-strength model.
 
+## Stiffness Saturation and Cooperative Effects of Discrete Fasteners in the Unilateral Buckling of Overlapping Thin Plates
+
+[Analytical manuscript](docs/STIFFNESS_SATURATION.md) · [Download the offline manuscript with proofs](https://github.com/alirezaazimi593-cyber/analytical-2/raw/refs/heads/main/docs/STIFFNESS_SATURATION.html) · [راهنمای فارسی نقشهٔ طراحی](docs/DESIGN_MAP_FA.md) · [Analytical diagram](docs/energy_map_179.svg) · [Checks](verification/design_map_178_183.py)
+
+The dimensionless map separates energy sharing, cooperative gain, the choice between adding and strengthening, and the remaining gap to a continuous bond. A single pair can change interaction sign at fixed sites as all stiffnesses scale together. The initial response to a divisible stiffness budget admits an optimum supported on at most two sites for unequal plates and three for equal plates. Finite target counts use the separate placement hierarchy.
+
+[178 — Similarity](docs/178_SIMILARITY.md) · [179 — Energy crossovers](docs/179_ENERGY_MAP.md) · [180 — Sign reversal](docs/180_COOPERATION.md) · [181 — Interaction measures](docs/181_INTERACTION_MEASURE.md) · [182 — Weak investment](docs/182_SPARSE_DESIGN.md) · [183 — Design decisions](docs/183_DESIGN_MAP.md)
+
 ## Effective stiffness and the choice between upgrading and adding a bolt
 
 [راهنمای فارسی سختی مؤثر پیچ](docs/STIFFNESS_FA.md) · [172 — Sheet ceilings](docs/172_SHEET_STIFFNESS.md) · [173 — Mixed directions](docs/173_MIXED_STIFFNESS.md) · [174 — Local region](docs/174_LOCAL_REGION.md) · [175 — Upgrade or add](docs/175_UPGRADE_OR_ADD.md) · [176 — Pair complementarity](docs/176_PAIR_COMPLEMENTARITY.md) · [177 — Two tolerances](docs/177_TWO_TOLERANCES.md) · [Checks](verification/stiffness_172_177.py)

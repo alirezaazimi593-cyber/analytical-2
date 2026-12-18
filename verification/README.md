@@ -245,3 +245,11 @@ Run `python verification/multi_bolt_166_171.py` with SymPy. The exact checks com
 ## Stages 172–177
 
 Run `python verification/stiffness_172_177.py` with SymPy. The local run passed 45 symbolic checks, 2,205 exact mixed-direction tests and 1,944 exact finite-field target tests. These include the annular biharmonic equation and four traces, direct radial bending energy, membrane Navier equations and integrated traction, series laws, pair pricing and tolerance conversion. The Stage 166–171 suite also passed on rerun. The tests check the algebra of the stated idealizations. They do not identify physical hole bearing or verify the earlier continuum asymptotic theorems independently.
+
+## Stages 178–183
+
+Run `python verification/design_map_178_183.py` with SymPy. The local run passed 17 symbolic identities, 792 exact polynomial root classifications, 217 piecewise-affine interaction boxes and 400 two-site allocation checks. The boxes use integration of one-sided slopes at rational breakpoints. The tests verify algebra and reduced examples, not physical experiments or new continuum eigenvalues.
+
+Run `python verification/energy_map_179.py` to redraw the analytical energy diagram from (179.4) using only the Python standard library. Its lines sample the explicit boundary functions for display. No fitted data enter the formulas.
+
+Run `python verification/build_design_manuscript.py` with Pandoc on PATH, or pass the path to the Pandoc executable as the first argument. The local build used Pandoc 3.9. It collects the main Markdown manuscript and Appendices A–F, embeds the diagram and renders equations as native MathML. Save the HTML file locally and open in a modern browser. The manuscript, equations, diagram and appendices can be read offline; external references and links to earlier stages require a connection.

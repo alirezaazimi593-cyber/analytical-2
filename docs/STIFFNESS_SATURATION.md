@@ -1,0 +1,102 @@
+# Stiffness Saturation and Cooperative Effects of Discrete Fasteners in the Unilateral Buckling of Overlapping Thin Plates
+
+**Analytical research manuscript** · Dimensionless formulation, design boundaries and proofs
+
+## Abstract
+
+An increase in fastener stiffness can transfer most of the deformation work to the connected sheets. The resulting stiffness fraction does not determine the critical stress, and the gain from two fasteners need not equal the sum of their individual gains. We study fully overlapping Kirchhoff–Love plates under common longitudinal stress, with unilateral contact, discrete normal springs and two shear components measured over finite patches. Scaling the normal and shear stiffnesses by different powers of total thickness gives an exact dimensionless formulation. For separated opening and shear channels the identity of the dominant energy contribution can change three times as stiffness increases. The critical ratio of channel scales for this behavior is $17+12\sqrt2$. For unequal sheets we prove that the same pair of positive-stiffness fasteners can exhibit positive interaction at low stiffness and negative interaction at a larger common multiplier. A mixed Monge–Ampère formula quantifies the interaction through changes of critical mode. For a small divisible stiffness budget and unrestricted selection of feasible subsets, at most two funded sites suffice at first order for unequal sheets, and at most three for equal sheets. Finally we distinguish placement loss, remaining stiffness loss and the shortfall that no admissible layout can remove. The formulas are variational limits and algebraic boundary tests. They describe linear bifurcation under the specified restraints.
+
+**Keywords** — unilateral contact; thin plates; discrete connectors; stiffness allocation; mixed Monge–Ampère measures; mode switching.
+
+## 1. Research question
+
+Suppose a connected pair has a known critical stress. Would it be better to stiffen the fastener, move it, or install a second fastener? A stiffness measurement alone cannot answer all three questions. In particular one free transverse translation removes one shear reading, even when the corresponding fastener is very stiff. A second site can engage that direction.
+
+Discrete fasteners with adjustable stiffness already occur in [GBT-based buckling analysis of cold-formed steel built-up section columns](https://www.sciencedirect.com/science/article/pii/S0263823125006020). The present problem concerns two overlapping plate fields with a sign constraint on their relative displacement. We focus on explicit interaction inequalities and on the distinction between the energy of an individual connection and stability of the entire assembly. Our use of nonlinear convex analysis draws on [second-order sensitivity analysis of contact](https://doi.org/10.1007/s00245-024-10156-z) and the [mixed Monge–Ampère framework](https://arxiv.org/abs/2111.05648). The plate arguments and their assumptions are given below. Historical priority for any application is not assumed.
+
+## 2. Nondimensional plate problem
+
+Two coincident rectangles of length $L$ and width $b$ have thicknesses $t_1,t_2>0$, common Young modulus $E$ and common $0<\nu<1/2$. Both plates are simply supported in transverse displacement at the ends and free on the long sides. Their axial displacement increments vanish independently at the hinged end; relative transverse translation is free. The member is subject to a prescribed common compressive stress. There is no frictional work on the contact set. The pre-buckling stress distribution is held fixed as the connectors change.
+
+Let $T=t_1+t_2$, $r_i=t_i/T$, $\Omega_*=(0,1)\times(0,b/L)$. Scale transverse deflections by $L$ and in-plane displacements by $T$. With the bending and membrane energy $\mathcal E_*$ and geometric work $G_*$ specified in [Appendix A](178_SIMILARITY.md), the normalized stress is
+$$
+\Lambda=\frac{\lambda L^2}{ET^2}=
+\min_{G_*=1,\ W_1-W_2\ge0}
+\left[\mathcal E_*+\sum_j
+(\alpha_j g_j^2+\beta_{jX}S_{jX}^2+\beta_{jY}S_{jY}^2)\right].
+$$
+Here $g_j$ is the point opening and $S_j$ the patch mean of $U_1-U_2+(r_1\nabla W_1+r_2\nabla W_2)/2$. The normal group is $\alpha_j=n_jL^2/(ET^3)$, and the two shear groups are $\beta_{j\gamma}=k_{j\gamma}/(ET)$. Infinite stiffness enforces zero reading. The energy space is $H^2$ for deflection and $H^1$ for in-plane displacement, so the shear patch must have positive area. The cone condition holds throughout the plate. A common rigid translation is fixed by a gauge.
+
+This scaling shows why comparing plates at a fixed physical ratio of normal to shear stiffness can confound two effects. At fixed plan a thickness multiplier $c$ requires a multiplier $c^3$ in normal stiffness and $c$ in shear for similar behavior. In the following, the plan shape, site coordinates, footprint sizes, clearances and pitch are dimensionless. No aspect or thickness ratio is prescribed.
+
+## 3. Energy map and the definition of saturation
+
+A static mismatch test commands displacements $d$ at the springs. Let $J(x)$ be the minimum sheet work for achieved readings $x$ under the same contact constraint, without prestress. Scale the positive spring matrix $K$ by $t>0$. With twice-energy conventions,
+$$
+E(t)=\min_x\{J(x)+t\|d-x\|_K^2\},\qquad
+\phi=\frac{d\log E}{d\log t}.
+$$
+For $0<J(d)<\infty$, $\phi$ is exactly the spring fraction of total work; the sheet fraction is $1-\phi$. Thus the energy boundary is $\phi=1/2$. By contrast, saturation to fraction $r$ requires $E(t)\ge rJ(d)$. In a single scalar channel, sheet stiffness $K_p$ and spring stiffness $tk$ give $K_{\mathrm{eff}}=tkK_p/(tk+K_p)$. The energy crossover is $tk=K_p$ and 95% of the static ceiling requires $tk=19K_p$.
+
+**Theorem 1.** With two separated active channels, order $p_i=K_i/k_i$ by $p_1\le p_2$, where $K_i$ are the sheet stiffnesses. Let $R=p_2/p_1$ and $w=K_2d_2^2/(K_1d_1^2)$. Three sign changes of $\phi-1/2$ occur exactly when
+$$
+R>17+12\sqrt2,\qquad f_R(z_+)<w<f_R(z_-),
+$$
+$$
+f_R(z)=\frac{(z-1)(R+z)^2}{(R-z)(1+z)^2},\qquad
+z_\pm=\frac{R+1\pm\sqrt{R^2-34R+1}}6 .
+$$
+The branches meet where the derivative of $f_R$ has a double zero. The graph follows directly from these expressions with no modal sampling.
+
+![Figure 1. Energy dominance boundaries. The shaded set has three sign changes and the smooth bounding branches have one crossing and a tangency.](energy_map_179.svg)
+
+The proof in [Appendix B](179_ENERGY_MAP.md) reduces the crossover condition to $w=f_R(t/p_1)$. The separated case is exact for equal-thickness plates in the one-site static test. The existence of three changes persists at some unequal thickness ratios by continuity. These are changes in how work is divided; the measured stiffness remains monotone. In the coupled problem (179.1) is the general boundary condition.
+
+The buckling threshold must instead use the critical stress. If $A$ is current twice work and $b$ the incremental work pattern, a target $\tau$ requires
+$$
+t_{\min}=\sup_{G_*=1,\ b>0}\frac{[\tau-A]_+}{b}
+$$
+provided every admissible field with $b=0$ already meets the target. In the singular normal-flux branch of [Stage 177](177_TWO_TOLERANCES.md), the stiffness required for a small relative stress error scales as the inverse square of that error, whereas the static requirement scales as its inverse first power. The boundary construction here uses the exact quotient and requires no conjecture about the remaining zero-flux cases.
+
+## 4. Cooperation and reversal
+
+Let $F(x,y)$ denote stress when two specified packages are given multipliers $x,y$. Measure their joint gain above the sum of isolated gains by
+$$
+\mathcal C=F(x,y)-F(x,0)-F(0,y)+F(0,0).
+$$
+The sign compares four configurations with the same prestate and base constraints. Positive cooperation does not imply that a new site is the best use of a given budget.
+
+**Theorem 2.** For unequal thicknesses and arbitrary positive aspect ratio there are admissible distinct sites and strictly positive spring patterns for which $\mathcal C(t,t)>0$ for all sufficiently small $t>0$ and $\mathcal C(t_2,t_2)<0$ at some finite $t_2$.
+
+The mechanism has two parts. For readings $u_i$ before a free transverse shift, the minimum of $\sum b_i(u_i+z)^2$ is their weighted variance. For two weak sites the interaction to first order is $t b_1b_2(u_1-u_2)^2/(b_1+b_2)$ evaluated on the unique oriented free mode. This term is positive for distinct transverse readings. At finite stiffness, two nearly coincident normal springs can duplicate one another's effect. The single-site stress is strictly below its tangent at zero, so doubling the normal stiffness gives less than twice the original gain. Continuity allows distinct sites and small but strictly positive shear stiffnesses. [Appendix C](180_COOPERATION.md) establishes both inequalities on one proportional stiffness path.
+
+**Theorem 3.** For any fixed admissible layout the interaction on an intensity rectangle $R$ is the signed difference of the mixed Monge–Ampère measures of $-F$ with $(x+y)^2/2$ and $(x-y)^2/2$. Its magnitude is bounded by $\sqrt{L_xL_y}$, where $L_x,L_y$ are the integrated losses of marginal stress return along the coordinate sweeps. [Appendix D](181_INTERACTION_MEASURE.md) proves the formula including singular contributions at branch crossings. At a smooth transverse mode switch the omitted line density in a classical second-derivative calculation would be $-h_xh_y/|\nabla h|$, where $h$ is the difference of branch stresses. The four-value interaction includes this term automatically.
+
+## 5. How many sites should receive the first increment?
+
+**Theorem 4.** For an initially unconnected pair, a small divisible linear stiffness budget with freely selectable feasible subsets admits a first-order optimum on at most two sites for unequal plates and at most three for equal plates. Both bounds can be attained in the stated package class.
+
+For unequal plates the optimal first-order coefficient on a fixed list is $\min_z\max_i\{A_i+b_i(u_i+z)^2\}$, where $A_i$ is the isolated normal and axial work per unit expenditure. At the minimizing shift, at most two active derivatives are needed to bracket zero. For equal plates the free common and relative bending sectors compete, adding one scalar requirement. Fixing the optimizing shift leaves a linear program with at most three funded sites at an optimum. [Appendix E](182_SPARSE_DESIGN.md) gives the pair allocation, the compatible-site search and the sharpness examples. The result concerns the initial derivative with respect to a divisible budget. It cannot be used as an integer count bound at a finite target.
+
+## 6. Design decisions and the continuous limit
+
+For each selected layout let $H_P$ be its stress after hardening the designated rows and $H_{\mathrm{best}}$ the best such stress over admissible layouts. Let $\Lambda_B$ be the perfect full-area bond reference of [Stage 167](167_CONTINUOUS_BOND.md). It includes zero axial slope at the hinged end as a consequence of zero slip. The shortfall splits exactly as
+$$
+\frac{\Lambda_B-\Lambda}{\Lambda_B}
+=\frac{\Lambda_B-H_{\mathrm{best}}}{\Lambda_B}
++\frac{H_{\mathrm{best}}-H_P}{\Lambda_B}
++\frac{H_P-\Lambda}{\Lambda_B}.
+$$
+The first term is unavoidable in the allowed family. The second is a layout or count loss. The last is the only part removable by increasing the designated stiffnesses in place. With fixed positive pitch, a bounded rectangle and finite rectangular footprints, the first term is positive. A target exceeding $H_P$ cannot be met by stiffening that layout.
+
+For a fixed expenditure, [Appendix F](183_DESIGN_MAP.md) compares pure strengthening, pure addition and an optimal split, accounting for installation cost, edge clearance and pitch. At an interior split, the smallest and largest active differences of returns per cost must bracket zero. This remains valid when the governing mode changes. The four physical descriptions form overlapping sets. A sheet-dominated connection may still be far below the bonded target if the layout loss is large.
+
+## 7. Scope and verification
+
+All formulas retain both normal and shear behavior. The main model covers arbitrary positive length, width and thicknesses within the stated rectangular family, with the same material in each plate. The three-crossover classification, weak-budget support bounds and existence of a sign reversal each have their own hypotheses. The global solution uses ordered analytical limits of finite polynomial extrema, as specified in [Stage 168](168_MINIMUM_COUNT.md). It does not posit finite termination at exact equalities.
+
+The model does not supply screw failure strength, bearing, tilting, clearance, preload, friction or postbuckling capacity. A local attachment stiffness measured with surrounding sheets must not be inserted again into a model already resolving those sheets. The [verification script](../verification/design_map_178_183.py) checks identities, real-root counts, interaction bounds and allocation certificates. It supplies no experimental validation and does not replace the continuum proofs.
+
+## 8. Conclusions
+
+There is no universal ordering of the four design descriptions as fasteners stiffen. Even a separated two-channel measurement can pass the energy boundary three times. In the buckling problem a pair can move from positive interaction to diminishing returns while its layout and normal-to-shear ratios remain fixed. At low investment the number of sites needed to capture the entire first-order gain is bounded independently of the packing count under the specified budget model. At finite investment the relevant comparison is the best feasible stress under equal expenditure, together with the layout and stiffness parts of the bond shortfall.
