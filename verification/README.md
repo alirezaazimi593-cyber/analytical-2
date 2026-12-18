@@ -229,3 +229,7 @@ Run `python verification/one_bolt_151_154.py` with SymPy. Local execution passed
 ## Stages 155–157
 
 Run `python verification/one_bolt_155_157.py` with SymPy. The 20 exact checks cover flux scaling, the moving response, dual completion of the square, both cutoff minima, endpoint force powers and energy factors. They do not verify the continuum compactness estimates or establish realization of exceptional sources.
+
+## Stages 158–160
+
+Run `python verification/one_bolt_158_160.py` with SymPy. The local run passed 13 identities, 100 exact polygon segments and 950 synthetic joint selection and secant cases including 454 ties. The five suites for Stages 141–157 also passed. These tests check algebra and selection on prescribed data. They do not establish continuum estimates or exhibit an exceptional rectangular plate.
