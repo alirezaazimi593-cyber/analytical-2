@@ -4,6 +4,14 @@ The main model uses two coincident rectangular plates of equal plan dimensions a
 
 The work retains the full plate fields, frictionless unilateral contact and strictly interior discrete connectors. It uses classical linear Kirchhoff–Love buckling with prescribed common axial stress, not a postbuckling or ultimate-strength model.
 
+## Stationary hard pins and optimal design on partial overlaps
+
+[راهنمای فارسی](docs/INVERSE_AND_GENERAL_BOND_FA.md) · [Updated article](docs/STIFFNESS_SATURATION.md) · [Offline proofs](docs/STIFFNESS_SATURATION.html) · [Exact checks](verification/analytical_216_221.py)
+
+- [216 — Vanishing transport cost at zero reaction](docs/216_ZERO_REACTION_TRANSPORT.md) and [217 — Density and holes in stationary pin positions](docs/217_STATIONARY_PINS.md) prove inverse uniqueness under a flat lower support of the displaced hard stress. The almost-everywhere result holds on the stationary set for a fixed shear patch. Exceptional prescribed pins remain a separate question.
+- [218 — General bond and count tests](docs/218_GENERAL_BOND_TEST.md) uses common load directions with a uniform observation error. [219 — Partial-overlap density limit](docs/219_GENERAL_DENSITY.md) and [220 — Component necessity and a periodic counterexample](docs/220_COMPONENT_TESTS.md) extend the dense-limit analysis under explicit support and activity hypotheses.
+- [221 — Dual threshold and optimal density](docs/221_OPTIMALITY_CERTIFICATE.md) gives an active-mode criterion, a spatial error bound and the least limiting normal scale at a given target.
+
 ## General overlaps, stiffness thresholds and the dense limit
 
 [راهنمای فارسی نتایج جدید](docs/GENERAL_LIMIT_FA.md) · [Manuscript](docs/STIFFNESS_SATURATION.md) · [Offline proofs](docs/STIFFNESS_SATURATION.html) · [Symbolic checks](verification/analytical_210_215.py)
