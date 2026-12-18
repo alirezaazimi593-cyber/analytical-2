@@ -4,6 +4,12 @@ The main model uses two coincident rectangular plates of equal plan dimensions a
 
 The work retains the full plate fields, frictionless unilateral contact and strictly interior discrete connectors. It uses classical linear Kirchhoff–Love buckling with prescribed common axial stress, not a postbuckling or ultimate-strength model.
 
+## Independent normal and shear stiffnesses on general overlaps
+
+[راهنمای فارسی](docs/ARRAY_INVERSE_FA.md) · [Article §6.8](docs/STIFFNESS_SATURATION.md) · [Offline proofs](docs/STIFFNESS_SATURATION.html) · [Exact checks](verification/analytical_236_240.py)
+
+[236 — Individual reactions](docs/236_ARRAY_REACTIONS.md) and [237 — Second variation along tied modes](docs/237_MOVING_GROWTH.md) lead to [238 — Independent rates, saturation and budget](docs/238_ARRAY_INVERSE.md). The result allows partial overlaps and arbitrary ratios of normal and shear compliances under the stated growth condition. [240 — Exact comparison](docs/240_ALL_RATIO_TEST.md) gives a necessary and sufficient test without that condition. For the analytic single-pin branch, [239 — Second-order resonance](docs/239_RESONANCE_TEST.md) gives an additional exclusion at zero reaction. The universal force law remains open.
+
 ## Moving contact curves and the single-pin inverse limit
 
 [راهنمای فارسی](docs/CONTACT_CURVE_FA.md) · [Manuscript §6.7](docs/STIFFNESS_SATURATION.md) · [Symbolic checks](verification/analytical_229_235.py)
