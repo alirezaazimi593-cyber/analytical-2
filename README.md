@@ -4,6 +4,12 @@ A new research track for two coincident rectangular plates of equal plan dimensi
 
 The work retains the full plate fields, frictionless unilateral contact and strictly interior discrete connectors. It uses classical linear Kirchhoff–Love buckling with prescribed common axial stress, not a postbuckling or ultimate-strength model.
 
+## Layout decisions with overlapping stress brackets
+
+[راهنمای فارسی](docs/OVERLAP_FA.md) · [206 — Root-free spectral separation](docs/206_ROOT_FREE_GAP.md) · [207 — Shared-field comparisons](docs/207_SHARED_WORK.md) · [208 — Two overlapping cases](docs/208_OVERLAP_REGIONS.md) · [209 — Exact count switches in a certified region](docs/209_PACKING_SWITCH.md) · [Checks](verification/overlap206_209.py)
+
+Direct work differences can separate competitors whose individual brackets overlap. A sufficient condition at each count cap makes the packing thresholds exact winning-count boundaries. The tests can still be inconclusive outside these regions.
+
 ## Unequal sheets: finite placement exclusions and limits of nonlinear formulas
 
 [راهنمای فارسی ورق‌های نامساوی](docs/UNEQUAL_SWITCH_FA.md) · [203 — Growth and plateau entry](docs/203_UNEQUAL_ARRAYS.md) · [204 — Finite comparison of positive-gain competitors](docs/204_FINITE_PAIR_EXCLUSION.md) · [205 — Nonlinear formulas with poles and cancellations](docs/205_PAINLEVE_SWITCH.md)
