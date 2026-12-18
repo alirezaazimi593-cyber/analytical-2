@@ -4,6 +4,12 @@ The main model uses two coincident rectangular plates of equal plan dimensions a
 
 The work retains the full plate fields, frictionless unilateral contact and strictly interior discrete connectors. It uses classical linear Kirchhoff–Love buckling with prescribed common axial stress, not a postbuckling or ultimate-strength model.
 
+## Moving contact curves and the single-pin inverse limit
+
+[راهنمای فارسی](docs/CONTACT_CURVE_FA.md) · [Manuscript §6.7](docs/STIFFNESS_SATURATION.md) · [Symbolic checks](verification/analytical_229_235.py)
+
+For smooth closed pressure curves away from shear patch edges, the [change of coordinates](docs/229_CONTACT_COORDINATES.md) and [local inversion](docs/230_CURVE_INVERSION.md) yield a [force threshold](docs/231_CURVE_INVERSE.md) at positive reaction. At zero reaction with positive curvature, [stationary reduction](docs/232_ZERO_SIGN.md) settles the case of at most one extra null direction. Any remaining failure under these analytic assumptions requires [logarithmic matching](docs/233_LOG_RESONANCE.md), [tilt alignment](docs/234_TILT_DIRECTION.md) and a [two-sided scale bound](docs/235_CORE_WINDOW.md). The general single-pin coefficient remains open.
+
 ## Normal and shear inverse limits and optimal spending
 
 [راهنمای فارسی](docs/INVERSE_BUDGET_FA.md) · [Article](docs/STIFFNESS_SATURATION.md) · [Download offline proofs](https://github.com/alirezaazimi593-cyber/analytical-2/raw/refs/heads/main/docs/STIFFNESS_SATURATION.html) · [Exact checks](verification/analytical_222_228.py)
