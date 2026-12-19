@@ -4,6 +4,14 @@ The main model uses two coincident rectangular plates of equal plan dimensions a
 
 The work retains the full plate fields, frictionless unilateral contact and strictly interior discrete connectors. It uses classical linear Kirchhoff–Love buckling with prescribed common axial stress, not a postbuckling or ultimate-strength model.
 
+## Optimal locations, row changes and joint purchases
+
+[راهنمای فارسی مکان‌یابی](docs/OPTIMAL_PLACEMENT_FA.md) · [Download separate proof collection](https://github.com/alirezaazimi593-cyber/analytical-2/raw/refs/heads/main/docs/PLACEMENT_RESULTS_241_248.html) · [Exact checks](verification/placement_241_248.py)
+
+- [241 — Uniform transport through rigid stiffness](docs/241_UNIFORM_TRANSPORT.md), [242 — Coordinate and count formulas](docs/242_COORDINATE_FORMULA.md) and [243 — Rows, symmetry and relocation](docs/243_ROW_AND_SYMMETRY.md) apply to general supported overlaps under the stated clearance and reading assumptions.
+- [244 — Persistence at positive stiffness](docs/244_PERSISTENT_SITES.md), [245 — A unique two-site row transition](docs/245_TWO_SITE_SWITCH.md) and [246 — Exact regular and irregular trains](docs/246_EXACT_TRAINS.md) give explicit parameter regions. The examples distinguish when adding a bolt preserves the old optimum and when moving it is compulsory.
+- [247 — Leading position correction](docs/247_MOVING_OPTIMUM.md) and [248 — Joint placement and budget](docs/248_JOINT_LOCATION_BUDGET.md) balance mode forces and position derivatives at sharp rigid optima. The finite target-cost test in 248 does not require the sharpness assumption.
+
 ## Independent normal and shear stiffnesses on general overlaps
 
 [راهنمای فارسی](docs/ARRAY_INVERSE_FA.md) · [Article §6.8](docs/STIFFNESS_SATURATION.md) · [Offline proofs](docs/STIFFNESS_SATURATION.html) · [Exact checks](verification/analytical_236_240.py)
