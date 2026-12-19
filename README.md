@@ -4,6 +4,14 @@ The main model uses two coincident rectangular plates of equal plan dimensions a
 
 The work retains the full plate fields, frictionless unilateral contact and strictly interior discrete connectors. It uses classical linear Kirchhoff–Love buckling with prescribed common axial stress, not a postbuckling or ultimate-strength model.
 
+## Singular normal release and independent shear rates
+
+[راهنمای فارسی](docs/SINGULAR_ARRAY_FA.md) · [Standalone proofs 266–273](https://github.com/alirezaazimi593-cyber/analytical-2/raw/refs/heads/main/docs/SINGULAR_RESULTS_266_273.html) · [Exact algebra checks](verification/singular_266_273.py)
+
+- [266 — Local flux](docs/266_LOCAL_FLUX.md) and [267 — Joint array law](docs/267_ARRAY_SLIT_LAW.md) extend the single-point slit comparison to finitely many separated interior pins on general supported overlaps. The leading scale is the largest square root of normal compliance or shear compliance in fixed units.
+- [268 — Optimal expenditure](docs/268_SINGULAR_BUDGET.md) and [269 — Moving arrays](docs/269_SINGULAR_POSITION.md) treat positive singular coefficients, with separate shear purchase and placement conclusions. Vanishing singular coefficients require a finer scale.
+- [270 — Rough pressure supports](docs/270_ROUGH_SUPPORT.md), [271 — Dual pressure tests](docs/271_PRESSURE_DUAL.md), [272 — Second-order endpoints](docs/272_SECOND_ENVELOPES.md) and [273 — Extra null directions](docs/273_DEGENERATE_CHART.md) give approximation and comparison tests. Universal coincidence of the higher-order endpoints is not established.
+
 ## Contact at fasteners and extra zero directions
 
 [راهنمای فارسی](docs/CONTACT_AT_PINS_FA.md) · [Independent proofs 258–265](https://github.com/alirezaazimi593-cyber/analytical-2/raw/refs/heads/main/docs/CONTACT_RESULTS_258_265.html) · [Exact algebra checks](verification/contact_258_265.py)
