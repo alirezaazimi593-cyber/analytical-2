@@ -4,6 +4,14 @@ The main model uses two coincident rectangular plates of equal plan dimensions a
 
 The work retains the full plate fields, frictionless unilateral contact and strictly interior discrete connectors. It uses classical linear Kirchhoff–Love buckling with prescribed common axial stress, not a postbuckling or ultimate-strength model.
 
+## Contact at fasteners and extra zero directions
+
+[راهنمای فارسی](docs/CONTACT_AT_PINS_FA.md) · [Independent proofs 258–265](https://github.com/alirezaazimi593-cyber/analytical-2/raw/refs/heads/main/docs/CONTACT_RESULTS_258_265.html) · [Exact algebra checks](verification/contact_258_265.py)
+
+- [258 — Contact reaching a pin](docs/258_PIN_CONTACT.md), [259 — Arc junctions and area contact](docs/259_JUNCTION_COST.md) and [260 — Force and budget consequences](docs/260_ATTACHED_RELEASE.md) extend the contact calculation to pins on the pressure support under explicit hypotheses.
+- [261 — Moving pressure](docs/261_MOVING_PRESSURE.md), [262 — Families of hard modes](docs/262_MODE_FAMILIES.md) and [263 — Further zero directions](docs/263_NULL_DIRECTIONS.md) give a moving-mode bound, a second coefficient for regular families and a separate test for additional zero directions.
+- [264 — Radial endpoints](docs/264_RAY_TEST.md) and [265 — Second coefficient test](docs/265_SECOND_TEST.md) separate upper endpoints from full limits. These criteria do not establish an unconditional normal-force law at every singular pin.
+
 ## Contact, relocation and the second stiffness coefficient
 
 [راهنمای فارسی](docs/SECOND_ORDER_PLACEMENT_FA.md) · [Standalone proofs 249–257](https://github.com/alirezaazimi593-cyber/analytical-2/raw/refs/heads/main/docs/PLACEMENT_RESULTS_249_257.html) · [Exact checks](verification/placement_249_257.py)
