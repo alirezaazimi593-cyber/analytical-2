@@ -4,6 +4,14 @@ The main model uses two coincident rectangular plates of equal plan dimensions a
 
 The work retains the full plate fields, frictionless unilateral contact and strictly interior discrete connectors. It uses classical linear Kirchhoff–Love buckling with prescribed common axial stress, not a postbuckling or ultimate-strength model.
 
+## Contact, relocation and the second stiffness coefficient
+
+[راهنمای فارسی](docs/SECOND_ORDER_PLACEMENT_FA.md) · [Standalone proofs 249–257](https://github.com/alirezaazimi593-cyber/analytical-2/raw/refs/heads/main/docs/PLACEMENT_RESULTS_249_257.html) · [Exact checks](verification/placement_249_257.py)
+
+- [249 — Line and area contact](docs/249_CONTACT_COST.md), [250 — Second layout derivatives](docs/250_SECOND_TRANSPORT.md) and [251 — Joint stress expansion](docs/251_LOCAL_EXPANSION.md) give a local linear solve for the relaxed quadratic coefficient under explicit contact and stability hypotheses.
+- [252 — Quadratic and mixed placement losses](docs/252_QUADRATIC_PLACEMENT.md) and [253 — Purchases at ties](docs/253_BALANCED_BUDGET.md) treat moving optima beyond linear loss. [254 — Flat optima](docs/254_FLAT_PLACEMENT.md) gives a separate comparison without a placement exponent. [255 — General endpoints](docs/255_GENERAL_ENDPOINTS.md) tests arbitrary decay powers and target prices without assuming a unique normal coefficient.
+- [256 — Second coefficient and drift](docs/256_SECOND_COEFFICIENT.md) gives the leading correction to a smooth rigid optimum. [257 — Zero-reaction components](docs/257_INACTIVE_PURCHASES.md) determines the finite expenditure problem for those components under the single-mode assumptions. The universal normal-force law at exceptional contact is still open.
+
 ## Optimal locations, row changes and joint purchases
 
 [راهنمای فارسی مکان‌یابی](docs/OPTIMAL_PLACEMENT_FA.md) · [Download separate proof collection](https://github.com/alirezaazimi593-cyber/analytical-2/raw/refs/heads/main/docs/PLACEMENT_RESULTS_241_248.html) · [Exact checks](verification/placement_241_248.py)
