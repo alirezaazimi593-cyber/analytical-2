@@ -4,6 +4,14 @@ The main model uses two coincident rectangular plates of equal plan dimensions a
 
 The work retains the full plate fields, frictionless unilateral contact and strictly interior discrete connectors. It uses classical linear Kirchhoff–Love buckling with prescribed common axial stress, not a postbuckling or ultimate-strength model.
 
+## Joint normal and shear stiffness limits
+
+[گزارش فارسی](docs/JOINT_LIMITS_FA.md) · [Standalone proofs 280–285](https://github.com/alirezaazimi593-cyber/analytical-2/raw/refs/heads/main/docs/JOINT_LIMITS_280_285.html) · [Exact algebra checks](verification/joint_280_285.py)
+
+- [280 — Hard patch](docs/280_HARD_PATCH.md) and [281 — Joint limits](docs/281_JOINT_PHASES.md) show that for every prescribed positive pair of shear ratios, linked supports can give distinct saturation endpoints even when all three stiffnesses grow together and both rigid shear reactions are nonzero.
+- [282 — Conventional supports](docs/282_END_SUPPORTS.md) gives a convergent common-mode expansion for equal thickness and the exact sector rule. [283 — Two-sided tests](docs/283_BLOCK_LIMITS.md) covers arbitrary thickness ratios, optimized layouts and the useful stiffness threshold. Universal endpoint equality for the conventional supports remains unresolved.
+- [284 — Scalar slope criterion](docs/284_GENERAL_RAYS.md) treats all positive hardware ratios on general supported domains. [285 — Finite stiffness increments](docs/285_INCREMENT_TEST.md) tests higher coefficients without computing the rigid stress.
+
 ## Saturation coefficients need not converge
 
 [راهنمای فارسی](docs/PLATE_COUNTEREXAMPLES_FA.md) · [Standalone proofs 274–279](https://github.com/alirezaazimi593-cyber/analytical-2/raw/refs/heads/main/docs/COUNTEREXAMPLES_274_279.html) · [Exact algebra checks](verification/limits_274_279.py)
