@@ -4,6 +4,12 @@ The main model uses two coincident rectangular plates of equal plan dimensions a
 
 The work retains the full plate fields, frictionless unilateral contact and strictly interior discrete connectors. It uses classical linear Kirchhoff–Love buckling with prescribed common axial stress, not a postbuckling or ultimate-strength model.
 
+## Worked example with one to four fasteners
+
+[گزارش فارسی](docs/286_FA.md) · [1000 by 500 mm plates with 2 and 3 mm thicknesses](docs/286_LAYOUTS.md) · [Interval checks](verification/example_286.py)
+
+For the assumed springs and original supports the four listed layouts are within 0.75%, 0.45%, 0.33% and 0.29% of their respective global optima in first buckling stress. A single central fastener suffices for 99% of the best stress across these four counts.
+
 ## Joint normal and shear stiffness limits
 
 [گزارش فارسی](docs/JOINT_LIMITS_FA.md) · [Standalone proofs 280–285](https://github.com/alirezaazimi593-cyber/analytical-2/raw/refs/heads/main/docs/JOINT_LIMITS_280_285.html) · [Exact algebra checks](verification/joint_280_285.py)
